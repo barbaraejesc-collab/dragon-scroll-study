@@ -6,9 +6,11 @@ const learned = new Set(audit.learnedWords);
 const numerals = new Set(audit.numeralUnits.map((unit) => unit.hanzi));
 
 describe('Phrase vocabulary audit', () => {
-  test('keeps the original 84 phrases and all additions distinct', () => {
-    expect(audit.phrases).toHaveLength(116);
-    expect(new Set(audit.phrases.map((phrase) => phrase.id)).size).toBe(116);
+  test('keeps 146 historical phrases and 70 consolidated contexts distinct', () => {
+    expect(audit.phrases).toHaveLength(216);
+    expect(new Set(audit.phrases.map((phrase) => phrase.id)).size).toBe(216);
+    expect(audit.phrases.filter((phrase) => phrase.is_active)).toHaveLength(70);
+    expect(audit.phrases.filter((phrase) => !phrase.is_active)).toHaveLength(146);
   });
 
   test('distinguishes learned 只 zhǐ only from 只 zhī animal classifier', () => {
@@ -71,7 +73,7 @@ describe('Phrase vocabulary audit', () => {
   });
 
   test('composed numerals use only learned components without expanding the vocabulary', () => {
-    expect(audit.numeralUnits.map((unit) => unit.hanzi)).toEqual(['十二', '七十九', '一九九八', '十四']);
+    expect(audit.numeralUnits.map((unit) => unit.hanzi)).toEqual(['十二', '七十九', '一九九八', '十四', '一块钱', '十毛钱', '一毛钱', '十分钱', '一百']);
     for (const unit of audit.numeralUnits) {
       expect(unit.components.join('')).toBe(unit.hanzi);
       expect(unit.components.every((component) => learned.has(component))).toBe(true);

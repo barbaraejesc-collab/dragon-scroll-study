@@ -8,7 +8,7 @@ const hanziOnly = (text: string) => text.replace(/[^\u3400-\u9fff]/g, '');
 
 describe('Literal phrase explanations', () => {
   test('covers every existing phrase in its original word order', () => {
-    expect(Object.keys(entries)).toHaveLength(116);
+    expect(Object.keys(entries)).toHaveLength(216);
     for (const phrase of audit.phrases) {
       const item = entries[phrase.id];
       expect(item?.hanzi).toBe(phrase.hanzi);
@@ -68,7 +68,9 @@ describe('Literal phrase explanations', () => {
   });
 
   test('never splits a learned compound across consecutive explanation segments', () => {
-    const words = new Set(audit.learnedWords.filter((word) => /^[\u3400-\u9fff]{2,}$/.test(word)));
+    // A learned sentence is not a lexical compound: its words still receive individual glosses.
+    const expressions = new Set(['我给你钱']);
+    const words = new Set(audit.learnedWords.filter((word) => /^[\u3400-\u9fff]{2,}$/.test(word) && !expressions.has(word)));
     for (const entry of Object.values(entries)) {
       for (let start = 0; start < entry.segments.length; start++) {
         for (let end = start + 2; end <= entry.segments.length; end++) {

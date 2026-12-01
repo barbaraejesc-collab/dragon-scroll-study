@@ -69,6 +69,7 @@
     "一月",
     "一点儿",
     "一百多个",
+    "一起",
     "七",
     "七月",
     "三",
@@ -89,6 +90,7 @@
     "中午",
     "中国",
     "中文",
+    "中药",
     "中餐",
     "为什么",
     "乘",
@@ -97,11 +99,14 @@
     "也",
     "书",
     "买",
+    "事儿",
     "二",
     "二月",
     "五",
     "五块钱",
     "五月",
+    "亲爱",
+    "人",
     "什么",
     "什么时候",
     "今天",
@@ -110,10 +115,13 @@
     "介绍人",
     "他",
     "们",
+    "件",
     "份",
     "企业家",
+    "休息",
     "会",
     "位",
+    "住院",
     "体育馆",
     "作家",
     "你",
@@ -127,6 +135,8 @@
     "兄弟姐妹",
     "先生",
     "光盘",
+    "全",
+    "全身",
     "八",
     "八月",
     "公",
@@ -147,9 +157,12 @@
     "到",
     "刻",
     "前",
+    "办",
     "功夫",
     "加",
     "包",
+    "包括",
+    "化验",
     "医生",
     "医院",
     "十",
@@ -158,9 +171,14 @@
     "十月",
     "半",
     "卖",
+    "卧室",
     "厕所",
+    "厨房",
     "去",
+    "去年",
     "参加",
+    "发炎",
+    "发烧",
     "口",
     "只",
     "叫",
@@ -168,18 +186,24 @@
     "可以",
     "可以便宜吗？",
     "可口",
+    "可是",
     "可爱",
+    "可能",
     "台",
     "号",
     "司机",
     "吃",
     "吃素",
     "吃饭",
+    "合适",
     "名字",
     "名片",
+    "吧",
     "听",
+    "听说",
     "听音乐",
     "吸烟",
+    "告诉",
     "员",
     "呢",
     "和",
@@ -195,12 +219,15 @@
     "商店",
     "啊",
     "啤酒",
+    "喂",
     "喜欢",
     "喝",
+    "嗓子",
     "嗯",
     "四",
     "四月",
     "回",
+    "回信",
     "回答",
     "因为",
     "困",
@@ -217,10 +244,13 @@
     "多少",
     "多少钱？",
     "大",
+    "大便",
     "天",
     "天气",
     "太",
     "太贵了！",
+    "头",
+    "套",
     "女儿",
     "奶奶",
     "她",
@@ -228,6 +258,7 @@
     "妈妈",
     "妹妹",
     "姐姐",
+    "姑娘",
     "姓",
     "孙女",
     "孙子",
@@ -236,12 +267,14 @@
     "学生",
     "学院",
     "孩子",
+    "客厅",
     "家",
     "容易",
     "宿舍",
     "对不起",
     "寿面",
     "小",
+    "小便",
     "小姐",
     "少",
     "尺子",
@@ -250,43 +283,60 @@
     "岁",
     "岁数",
     "工作",
+    "巧",
     "差",
     "巴西",
     "帅",
     "师傅",
+    "帮助",
     "常常",
     "年",
     "应该",
     "店",
     "开",
+    "开刀",
     "开车",
     "弟弟",
     "张",
     "当然",
+    "影",
     "很",
     "律师",
+    "得",
     "忙",
     "快",
     "快乐",
     "怎么",
     "怎么样",
     "恐怕",
+    "想",
+    "感冒",
+    "愿意",
     "我",
     "我给你钱",
+    "房子",
+    "房租",
     "手机",
+    "才",
+    "打电话",
     "打的",
+    "打针",
+    "找",
     "找我钱",
     "找钱",
     "报纸",
     "抱歉",
     "拍照",
     "拜拜",
+    "挂号",
     "支",
     "教",
     "教授",
     "散步",
     "数",
     "斤",
+    "新",
+    "方便",
     "早上",
     "时候",
     "时间",
@@ -307,6 +357,7 @@
     "有",
     "有名",
     "有意思",
+    "有点儿",
     "朋友",
     "本",
     "本子",
@@ -316,8 +367,11 @@
     "杯子",
     "果汁",
     "橡皮",
+    "步",
+    "每",
     "毛钱",
     "气",
+    "水电费",
     "汉堡",
     "汉字",
     "汉语",
@@ -330,11 +384,13 @@
     "漂亮",
     "点钟",
     "热",
+    "热心",
     "热狗",
     "照片",
     "爱",
     "爷爷",
     "爸爸",
+    "牙",
     "牛",
     "牛奶",
     "狗",
@@ -345,12 +401,19 @@
     "瓶子",
     "生",
     "生日",
+    "生活",
+    "电",
+    "电影",
     "电脑",
+    "电话",
     "男朋友",
+    "疼",
+    "病",
     "百",
     "的",
     "看",
     "看电影",
+    "看病",
     "真",
     "睡",
     "睡觉",
@@ -358,6 +421,9 @@
     "礼物",
     "祝你生日快乐",
     "祝贺",
+    "租",
+    "租房公司",
+    "穿",
     "笔",
     "笔袋",
     "第",
@@ -369,26 +435,37 @@
     "累",
     "红",
     "红葡萄酒",
+    "练习",
+    "经理",
     "给",
     "美",
     "老师",
+    "耐心",
     "聚会",
+    "肚子",
     "能",
+    "舒服",
     "英语",
     "苹果",
     "茶",
+    "药",
     "葡萄",
     "蛋",
     "蛋糕",
+    "血",
     "行",
+    "衣服",
     "表",
+    "西药",
     "西餐",
     "要",
     "认识",
+    "让",
     "记者",
     "该",
     "语言",
     "说",
+    "请假条",
     "请问",
     "读",
     "课",
@@ -401,10 +478,14 @@
     "跟",
     "路",
     "跳舞",
+    "身",
+    "身体",
     "车",
     "辆",
     "过",
+    "过去",
     "还",
+    "还是",
     "这",
     "这个多少钱？",
     "这儿",
@@ -419,13 +500,16 @@
     "里",
     "钱",
     "银行",
+    "锻炼",
     "问",
     "问题",
+    "间",
     "除",
     "难",
     "零",
     "面",
     "面包",
+    "颜色",
     "餐厅",
     "饭馆",
     "饿",
@@ -434,53 +518,7 @@
     "鱼",
     "鸭",
     "鸭蛋",
-    "学习",
-    "颜色",
-    "耐心",
-    "事儿",
-    "人",
-    "全身",
-    "全",
-    "身",
-    "舒服",
-    "每",
-    "锻炼",
-    "头",
-    "疼",
-    "嗓子",
-    "想",
-    "看病",
-    "病",
-    "身体",
-    "吧",
-    "还是",
-    "一起",
-    "穿",
-    "衣服",
-    "休息",
-    "挂号",
-    "有点儿",
-    "发炎",
-    "发烧",
-    "感冒",
-    "住院",
-    "药",
-    "愿意",
-    "中药",
-    "西药",
-    "开刀",
-    "化验",
-    "血",
-    "大便",
-    "小便",
-    "牙",
-    "肚子",
-    "生活",
-    "打针",
-    "请假条",
-    "可是",
-    "才",
-    "练习"
+    "学习"
   ],
   "learnedWordSenses": [
     {
@@ -494,28 +532,71 @@
       "pinyin": "zhǐ",
       "sense": "only",
       "cardId": "f3c5480b-c4ae-4ec9-9faa-8c7e26c3e1a2"
+    },
+    {
+      "hanzi": "得",
+      "pinyin": "děi",
+      "sense": "obligation",
+      "cardId": "59cbe25d-5e80-4244-83e0-9c6f16765028"
+    },
+    {
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "sense": "want",
+      "cardId": "3b8fcbb4-981b-4b12-900f-e18a16ddf15b"
+    },
+    {
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "sense": "miss",
+      "cardId": "3b8fcbb4-981b-4b12-900f-e18a16ddf15b"
+    },
+    {
+      "hanzi": "找",
+      "pinyin": "zhǎo",
+      "sense": "search",
+      "cardId": "bfb5413f-7ff8-4c21-b0b5-b42978094d0b"
+    },
+    {
+      "hanzi": "找",
+      "pinyin": "zhǎo",
+      "sense": "give-change",
+      "cardId": "bfb5413f-7ff8-4c21-b0b5-b42978094d0b"
+    },
+    {
+      "hanzi": "数",
+      "pinyin": "shù",
+      "sense": "number",
+      "cardId": "e88c7aac-7be6-414a-b1d9-51270bff189b"
+    },
+    {
+      "hanzi": "数",
+      "pinyin": "shǔ",
+      "sense": "count",
+      "cardId": "e88c7aac-7be6-414a-b1d9-51270bff189b"
     }
   ],
   "phrases": [
     {
-      "category": "Frases",
-      "hanzi": "我只喝茶。",
       "id": "bd4a6b36-7dcf-47df-a297-376357bd68bc",
-      "meaning": "Eu só bebo chá.",
+      "hanzi": "我只喝茶。",
       "pinyin": "Wǒ zhǐ hē chá.",
+      "meaning": "Eu só bebo chá.",
+      "is_active": false,
       "tokens": [
         "我",
         "只",
         "喝",
         "茶"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "这家商店的包有很多颜色。",
       "id": "335ca943-5a14-42f0-b1af-5869a7f903e7",
-      "meaning": "As bolsas desta loja têm muitas cores.",
+      "hanzi": "这家商店的包有很多颜色。",
       "pinyin": "Zhè jiā shāngdiàn de bāo yǒu hěn duō yánsè.",
+      "meaning": "As bolsas desta loja têm muitas cores.",
+      "is_active": false,
       "tokens": [
         "这",
         "家",
@@ -526,54 +607,58 @@
         "很",
         "多",
         "颜色"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "老师很有耐心。",
       "id": "f22d524a-b77a-4a71-9314-333b770ac3fb",
-      "meaning": "A professora tem muita paciência.",
+      "hanzi": "老师很有耐心。",
       "pinyin": "Lǎoshī hěn yǒu nàixīn.",
+      "meaning": "A professora tem muita paciência.",
+      "is_active": false,
       "tokens": [
         "老师",
         "很",
         "有",
         "耐心"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "你有什么事儿？",
       "id": "90694af3-e86a-49cc-80f5-f12f31ad1b0f",
-      "meaning": "Qual é o assunto? / Do que você precisa?",
+      "hanzi": "你有什么事儿？",
       "pinyin": "Nǐ yǒu shénme shìr?",
+      "meaning": "Qual é o assunto? / Do que você precisa?",
+      "is_active": false,
       "tokens": [
         "你",
         "有",
         "什么",
         "事儿"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "一共多少钱？五块钱，不用找钱。",
       "id": "adeafe26-402a-4e62-aa2a-484d71a71ad0",
-      "meaning": "Quanto é no total? Cinco yuan, não precisa de troco.",
+      "hanzi": "一共多少钱？五块钱，不用找钱。",
       "pinyin": "Yígòng duōshao qián? Wǔ kuài qián, búyòng zhǎo qián.",
+      "meaning": "Quanto é no total? Cinco yuan, não precisa de troco.",
+      "is_active": false,
       "tokens": [
         "一共",
         "多少",
         "钱",
         "五块钱",
         "不用找钱"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "一斤苹果多少钱？两块五毛钱。",
       "id": "de12861b-40b3-4c2e-bec6-8ce93a0466df",
-      "meaning": "Quanto custa um jin de maçã? Dois yuan e cinquenta.",
+      "hanzi": "一斤苹果多少钱？两块五毛钱。",
       "pinyin": "Yì jīn píngguǒ duōshao qián? Liǎng kuài wǔ máo qián.",
+      "meaning": "Quanto custa um jin de maçã? Dois yuan e cinquenta.",
+      "is_active": false,
       "tokens": [
         "一",
         "斤",
@@ -581,14 +666,15 @@
         "多少",
         "钱",
         "两块五毛钱"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "一月、二月、五月很热，六月、七月、八月很冷。",
       "id": "8b8a0b13-ebf6-4020-a804-e9f051edf6e5",
-      "meaning": "Janeiro, fevereiro e maio são quentes; junho, julho e agosto são frios.",
+      "hanzi": "一月、二月、五月很热，六月、七月、八月很冷。",
       "pinyin": "Yīyuè, èryuè, wǔyuè hěn rè, liùyuè, qīyuè, bāyuè hěn lěng.",
+      "meaning": "Janeiro, fevereiro e maio são quentes; junho, julho e agosto são frios.",
+      "is_active": false,
       "tokens": [
         "一月",
         "二月",
@@ -600,27 +686,29 @@
         "八月",
         "很",
         "冷"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "一百多个学生参加聚会。",
       "id": "ba7386e2-02fb-40f9-b215-875ca4e4b999",
+      "hanzi": "一百多个学生参加聚会。",
+      "pinyin": "Yìbǎi duō ge xuésheng cānjiā jùhuì.",
       "meaning": "Mais de cem estudantes participam da festa.",
-      "pinyin": "Yìbǎi duō ge xuésheng cānjiāle jùhuì.",
+      "is_active": false,
       "tokens": [
         "一百多个",
         "学生",
         "参加",
         "聚会"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "下午两点钟我回宿舍睡觉。",
       "id": "c23300d7-81da-49a6-85ed-e070eca7c037",
+      "hanzi": "下午两点钟我回宿舍睡觉。",
+      "pinyin": "Xiàwǔ liǎng diǎnzhōng wǒ huí sùshè shuìjiào.",
       "meaning": "Às duas da tarde, volto ao dormitório para dormir.",
-      "pinyin": "Xiàwǔ liǎng diǎn bàn wǒ huí sùshè shuìjiào.",
+      "is_active": false,
       "tokens": [
         "下午",
         "两",
@@ -629,14 +717,15 @@
         "回",
         "宿舍",
         "睡觉"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "九月、十月、十一月、十二月我都去中国。",
       "id": "938d641d-985d-44d8-8e5e-ce7c045f38cd",
-      "meaning": "Em setembro, outubro, novembro e dezembro eu vou para a China.",
+      "hanzi": "九月、十月、十一月、十二月我都去中国。",
       "pinyin": "Jiǔyuè, shíyuè, shíyīyuè, shí'èryuè wǒ dōu qù Zhōngguó.",
+      "meaning": "Em setembro, outubro, novembro e dezembro eu vou para a China.",
+      "is_active": false,
       "tokens": [
         "九月",
         "十月",
@@ -646,14 +735,15 @@
         "都",
         "去",
         "中国"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "二乘四等于八，十除二等于五。",
       "id": "2ee581fa-7b97-498b-b169-6c294915bbdf",
-      "meaning": "Dois vezes quatro é igual a oito, dez dividido por dois é igual a cinco.",
+      "hanzi": "二乘四等于八，十除二等于五。",
       "pinyin": "Èr chéng sì děngyú bā, shí chú èr děngyú wǔ.",
+      "meaning": "Dois vezes quatro é igual a oito, dez dividido por dois é igual a cinco.",
+      "is_active": false,
       "tokens": [
         "二",
         "乘",
@@ -665,42 +755,45 @@
         "二",
         "等于",
         "五"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "今天天气怎么样？很冷。",
       "id": "193e49cc-bdb2-4ae0-bb51-336a00ad10d2",
-      "meaning": "Como está o tempo hoje? Muito frio.",
+      "hanzi": "今天天气怎么样？很冷。",
       "pinyin": "Jīntiān tiānqì zěnmeyàng? Hěn lěng.",
+      "meaning": "Como está o tempo hoje? Muito frio.",
+      "is_active": false,
       "tokens": [
         "今天",
         "天气",
         "怎么样",
         "很",
         "冷"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "他卖很多东西。",
       "id": "0af32b04-5800-47eb-a778-c845e13baf73",
+      "hanzi": "他卖很多东西。",
+      "pinyin": "Tā mài hěn duō dōngxi.",
       "meaning": "Ele vende muitas coisas.",
-      "pinyin": "Tā mài dōngxi, màile hěn duō.",
+      "is_active": false,
       "tokens": [
         "他",
         "卖",
         "很",
         "多",
         "东西"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "他喜欢喝可乐和啤酒，我喜欢喝果汁。",
       "id": "d339169a-fa3c-4866-9e59-59c1e2399e2f",
-      "meaning": "Ele gosta de coca-cola e cerveja, eu gosto de suco.",
+      "hanzi": "他喜欢喝可乐和啤酒，我喜欢喝果汁。",
       "pinyin": "Tā xǐhuan hē kělè hé píjiǔ, wǒ xǐhuan hē guǒzhī.",
+      "meaning": "Ele gosta de coca-cola e cerveja, eu gosto de suco.",
+      "is_active": false,
       "tokens": [
         "他",
         "喜欢",
@@ -712,28 +805,30 @@
         "喜欢",
         "喝",
         "果汁"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "他常常去体育馆游泳。",
       "id": "37863d78-a033-41cd-9a08-bd4c854f34c4",
-      "meaning": "Ele vai sempre ao ginásio nadar.",
+      "hanzi": "他常常去体育馆游泳。",
       "pinyin": "Tā chángcháng qù tǐyùguǎn yóuyǒng.",
+      "meaning": "Ele vai sempre ao ginásio nadar.",
+      "is_active": false,
       "tokens": [
         "他",
         "常常",
         "去",
         "体育馆",
         "游泳"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "他的孙子、孙女、外孙和外孙女都在家。",
       "id": "cbf7b878-71e3-48d1-8d7c-322d5bc8d40f",
-      "meaning": "Os netos e netas dele estão todos em casa.",
+      "hanzi": "他的孙子、孙女、外孙和外孙女都在家。",
       "pinyin": "Tā de sūnzi, sūnnǚ, wàisūn hé wàisūnnǚ dōu zài jiā.",
+      "meaning": "Os netos e netas dele estão todos em casa.",
+      "is_active": false,
       "tokens": [
         "他",
         "的",
@@ -745,14 +840,15 @@
         "都",
         "在",
         "家"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "他看报纸，我看光盘。",
       "id": "18a1b979-3c37-41e8-b468-243e3a5d7c04",
-      "meaning": "Ele lê o jornal, eu vejo um CD.",
+      "hanzi": "他看报纸，我看光盘。",
       "pinyin": "Tā kàn bàozhǐ, wǒ kàn guāngpán.",
+      "meaning": "Ele lê o jornal, eu vejo um CD.",
+      "is_active": false,
       "tokens": [
         "他",
         "看",
@@ -760,14 +856,15 @@
         "我",
         "看",
         "光盘"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "你什么时候来？我下午两点钟到。",
       "id": "96b8766f-a9ab-4c0a-bfb9-e79596a45321",
+      "hanzi": "你什么时候来？我下午两点钟到。",
+      "pinyin": "Nǐ shénme shíhou lái? Wǒ xiàwǔ liǎng diǎnzhōng dào.",
       "meaning": "Quando você vem? Chego às duas da tarde.",
-      "pinyin": "Nǐ shénme shíhou lái? Wǒ xiàwǔ liǎng diǎn dào.",
+      "is_active": false,
       "tokens": [
         "你",
         "什么时候",
@@ -777,14 +874,15 @@
         "两",
         "点钟",
         "到"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "你几岁？我六岁，我属狗。",
       "id": "a5d65565-1767-4e9c-baa6-5693173fdea9",
-      "meaning": "Quantos anos você tem? Tenho seis, sou do signo do cão.",
+      "hanzi": "你几岁？我六岁，我属狗。",
       "pinyin": "Nǐ jǐ suì? Wǒ liù suì, wǒ shǔ gǒu.",
+      "meaning": "Quantos anos você tem? Tenho seis, sou do signo do cão.",
+      "is_active": false,
       "tokens": [
         "你",
         "几",
@@ -795,14 +893,15 @@
         "我",
         "属",
         "狗"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "你吸烟不吸烟？我不吸烟。",
       "id": "794d7508-2c14-4939-afe8-b13c8e5eb18f",
+      "hanzi": "你吸烟不吸烟？我不吸烟。",
+      "pinyin": "Nǐ xīyān bù xīyān? Wǒ bù xīyān.",
       "meaning": "Você fuma? Eu não fumo.",
-      "pinyin": "Nǐ xīyān ma? Bù, wǒ bù xīyān.",
+      "is_active": false,
       "tokens": [
         "你",
         "吸烟",
@@ -811,14 +910,15 @@
         "我",
         "不",
         "吸烟"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "你喜欢吃什么？我喜欢吃鱼和米饭。",
       "id": "1b9d79f7-0f19-4661-af83-ef0429b80f7c",
+      "hanzi": "你喜欢吃什么？我喜欢吃鱼和米饭。",
+      "pinyin": "Nǐ xǐhuan chī shénme? Wǒ xǐhuan chī yú hé mǐfàn.",
       "meaning": "Do que você gosta de comer? Gosto de peixe e arroz.",
-      "pinyin": "Nǐ xǐhuan chī yú háishi mǐfàn?",
+      "is_active": false,
       "tokens": [
         "你",
         "喜欢",
@@ -830,14 +930,15 @@
         "鱼",
         "和",
         "米饭"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "你多大岁数？我七十九岁。",
       "id": "a22276f2-9aec-452a-9ab0-34ecc00dd1b9",
-      "meaning": "Qual a sua idade? Tenho setenta e nove anos.",
+      "hanzi": "你多大岁数？我七十九岁。",
       "pinyin": "Nǐ duō dà suìshu? Wǒ qīshíjiǔ suì.",
+      "meaning": "Qual a sua idade? Tenho setenta e nove anos.",
+      "is_active": false,
       "tokens": [
         "你",
         "多大",
@@ -845,14 +946,15 @@
         "我",
         "七十九",
         "岁"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "你好，你叫什么名字？",
       "id": "9d1fcd3e-a932-4511-a5c9-1dbfe2ad697e",
+      "hanzi": "你好，你叫什么名字？",
+      "pinyin": "Nǐ hǎo, nǐ jiào shénme míngzi?",
       "meaning": "Olá, como você se chama?",
-      "pinyin": "Nǐ hǎo, nǐ jiào shénme míngzi? Wǒ jiào Xiǎohóng.",
+      "is_active": false,
       "tokens": [
         "你",
         "好",
@@ -860,14 +962,15 @@
         "叫",
         "什么",
         "名字"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "你应该打的去，不该开车。",
       "id": "070052c7-ccf2-4c5d-ba8c-9853dbe9b96e",
-      "meaning": "Você deveria ir de táxi, não dirigir.",
+      "hanzi": "你应该打的去，不该开车。",
       "pinyin": "Nǐ yīnggāi dǎdī qù, bù gāi kāichē.",
+      "meaning": "Você deveria ir de táxi, não dirigir.",
+      "is_active": false,
       "tokens": [
         "你",
         "应该",
@@ -876,28 +979,30 @@
         "不",
         "该",
         "开车"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "你的生日是什么时候？",
       "id": "6066f425-1d19-4a0c-bce4-126e83a145c0",
+      "hanzi": "你的生日是什么时候？",
+      "pinyin": "Nǐ de shēngrì shì shénme shíhou?",
       "meaning": "Quando é seu aniversário?",
-      "pinyin": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+      "is_active": false,
       "tokens": [
         "你",
         "的",
         "生日",
         "是",
         "什么时候"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "兄弟姐妹聚会，他们都很高兴。",
       "id": "6b4545f0-727d-4e97-9097-c906fee4f64d",
+      "hanzi": "兄弟姐妹聚会，他们都很高兴。",
+      "pinyin": "Xiōngdì jiěmèi jùhuì, tāmen dōu hěn gāoxìng.",
       "meaning": "Os irmãos se reúnem e todos ficam muito felizes.",
-      "pinyin": "Xiōngdì jiěmèi jùhuì, dàjiā dōu hěn gāoxìng.",
+      "is_active": false,
       "tokens": [
         "兄弟姐妹",
         "聚会",
@@ -906,14 +1011,15 @@
         "都",
         "很",
         "高兴"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "公园里有两只鸭。",
       "id": "35f2d984-a5f4-44e1-b722-301d0c5bbb53",
+      "hanzi": "公园里有两只鸭。",
+      "pinyin": "Gōngyuán lǐ yǒu liǎng zhī yā.",
       "meaning": "No parque há dois patos.",
-      "pinyin": "Gōngyuán lǐ yǒu liǎng zhī yāzi.",
+      "is_active": false,
       "tokens": [
         "公园",
         "里",
@@ -921,14 +1027,15 @@
         "两",
         "只",
         "鸭"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "厕所在哪儿？在三层。",
       "id": "bb012c41-b3b1-4914-97b0-ddf34c74b653",
-      "meaning": "Onde fica o banheiro? No terceiro andar.",
+      "hanzi": "厕所在哪儿？在三层。",
       "pinyin": "Cèsuǒ zài nǎr? Zài sān céng.",
+      "meaning": "Onde fica o banheiro? No terceiro andar.",
+      "is_active": false,
       "tokens": [
         "厕所",
         "在",
@@ -936,14 +1043,15 @@
         "在",
         "三",
         "层"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "商店里有一台电脑和一辆车。",
       "id": "cc8da405-31a3-4774-a23f-ad56d057afd7",
-      "meaning": "Na loja há um computador e um carro.",
+      "hanzi": "商店里有一台电脑和一辆车。",
       "pinyin": "Shāngdiàn lǐ yǒu yì tái diànnǎo hé yí liàng chē.",
+      "meaning": "Na loja há um computador e um carro.",
+      "is_active": false,
       "tokens": [
         "商店",
         "里",
@@ -955,39 +1063,42 @@
         "一",
         "辆",
         "车"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "嗯，这个很美。",
       "id": "77e0d63d-656e-4d0e-92b0-cdadb7262ec5",
-      "meaning": "Aham, isto é muito bonito.",
+      "hanzi": "嗯，这个很美。",
       "pinyin": "Ńg, zhège hěn měi.",
+      "meaning": "Aham, isto é muito bonito.",
+      "is_active": false,
       "tokens": [
         "嗯",
         "这",
         "个",
         "很",
         "美"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "太贵了！可以便宜吗？",
       "id": "4861d905-7b3e-4c6f-883e-9f058fb7c125",
+      "hanzi": "太贵了！可以便宜吗？",
+      "pinyin": "Tài guì le! Kěyǐ piányi ma?",
       "meaning": "Está caro demais! Pode fazer mais barato?",
-      "pinyin": "Tài guì le! Kěyǐ piányi yìdiǎnr ma?",
+      "is_active": false,
       "tokens": [
         "太贵了！",
         "可以便宜吗？"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "她在商场买一个很漂亮的包。",
       "id": "407c7ad6-fc27-473c-8f00-9e86039acb7b",
+      "hanzi": "她在商场买一个很漂亮的包。",
+      "pinyin": "Tā zài shāngchǎng mǎi yí ge hěn piàoliang de bāo.",
       "meaning": "Ela compra uma bolsa muito bonita no shopping.",
-      "pinyin": "Tā zài shāngchǎng mǎile yí ge bāo, hěn piàoliang.",
+      "is_active": false,
       "tokens": [
         "她",
         "在",
@@ -999,14 +1110,15 @@
         "漂亮",
         "的",
         "包"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "她姓什么？她是谁？",
       "id": "735095e0-145a-496b-a9e4-6831fa4fb808",
-      "meaning": "Qual é o sobrenome dela? Quem é ela?",
+      "hanzi": "她姓什么？她是谁？",
       "pinyin": "Tā xìng shénme? Tā shì shéi?",
+      "meaning": "Qual é o sobrenome dela? Quem é ela?",
+      "is_active": false,
       "tokens": [
         "她",
         "姓",
@@ -1014,14 +1126,15 @@
         "她",
         "是",
         "谁"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "她弟弟是司机，妹妹是售货员。",
       "id": "3ad2ccd4-f344-4375-a37b-c7725ea73d45",
-      "meaning": "O irmão mais novo dela é motorista, a irmã mais nova é vendedora.",
+      "hanzi": "她弟弟是司机，妹妹是售货员。",
       "pinyin": "Tā dìdi shì sījī, mèimei shì shòuhuòyuán.",
+      "meaning": "O irmão mais novo dela é motorista, a irmã mais nova é vendedora.",
+      "is_active": false,
       "tokens": [
         "她",
         "弟弟",
@@ -1030,14 +1143,15 @@
         "妹妹",
         "是",
         "售货员"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "她男朋友是企业家，很帅。",
       "id": "fb780770-9ae1-4569-bd32-a3154c054cc3",
-      "meaning": "O namorado dela é empresário, é muito bonito.",
+      "hanzi": "她男朋友是企业家，很帅。",
       "pinyin": "Tā nánpéngyou shì qǐyèjiā, hěn shuài.",
+      "meaning": "O namorado dela é empresário, é muito bonito.",
+      "is_active": false,
       "tokens": [
         "她",
         "男朋友",
@@ -1045,14 +1159,15 @@
         "企业家",
         "很",
         "帅"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "学中文容易不容易？不太容易。",
       "id": "593c2425-21c0-4b02-b03a-013f60d76ffc",
+      "hanzi": "学中文容易不容易？不太容易。",
+      "pinyin": "Xué Zhōngwén róngyì bù róngyì? Bú tài róngyì.",
       "meaning": "Aprender chinês é fácil? Não é muito fácil.",
-      "pinyin": "Xué Zhōngwén róngyì ma? Bú tài róngyì.",
+      "is_active": false,
       "tokens": [
         "学",
         "中文",
@@ -1062,14 +1177,15 @@
         "不",
         "太",
         "容易"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "寿面很可口，蛋糕也很可口。",
       "id": "ff0341b8-b2cf-4725-9982-71219ed7fee3",
+      "hanzi": "寿面很可口，蛋糕也很可口。",
+      "pinyin": "Shòumiàn hěn kěkǒu, dàngāo yě hěn kěkǒu.",
       "meaning": "O macarrão da longevidade é delicioso, e o bolo também.",
-      "pinyin": "Shòumiàn hěn kěkǒu, dàngāo yě hěn hǎochī.",
+      "is_active": false,
       "tokens": [
         "寿面",
         "很",
@@ -1078,14 +1194,15 @@
         "也",
         "很",
         "可口"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "师傅，我们去医院，这条路怎么样？",
       "id": "505ce6d7-2814-4ba5-aa5b-03e38e7289fd",
+      "hanzi": "师傅，我们去医院，这条路怎么样？",
+      "pinyin": "Shīfu, wǒmen qù yīyuàn, zhè tiáo lù zěnmeyàng?",
       "meaning": "Motorista, vamos ao hospital. Que tal esta rua?",
-      "pinyin": "Shīfu, wǒmen qù yīyuàn, zhè tiáo lù duì ma?",
+      "is_active": false,
       "tokens": [
         "师傅",
         "我",
@@ -1096,14 +1213,15 @@
         "条",
         "路",
         "怎么样"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我一九九八年三月十四号出生。",
       "id": "14e5a9da-33b6-47c1-8ec1-d5f572333e0e",
+      "hanzi": "我一九九八年三月十四号出生。",
+      "pinyin": "Wǒ yī jiǔ jiǔ bā nián sānyuè shísì hào chūshēng.",
       "meaning": "Nasci em 14 de março de 1998.",
-      "pinyin": "Wǒ yī jiǔ jiǔ bā nián sān yuè shísì rì chūshēng.",
+      "is_active": false,
       "tokens": [
         "我",
         "一九九八",
@@ -1112,14 +1230,15 @@
         "十四",
         "号",
         "出生"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我上午九点钟上课，中午十二点钟吃饭。",
       "id": "a534ba1d-5c60-4877-af20-bbf897b57b47",
+      "hanzi": "我上午九点钟上课，中午十二点钟吃饭。",
+      "pinyin": "Wǒ shàngwǔ jiǔ diǎnzhōng shàngkè, zhōngwǔ shíèr diǎnzhōng chīfàn.",
       "meaning": "Tenho aula às nove da manhã e como ao meio-dia.",
-      "pinyin": "Wǒ shàngwǔ jiǔ diǎn shàngkè, zhōngwǔ shí'èr diǎn chīfàn.",
+      "is_active": false,
       "tokens": [
         "我",
         "上午",
@@ -1130,14 +1249,15 @@
         "十二",
         "点钟",
         "吃饭"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我买一支笔、一个本子和一本书。",
       "id": "dbbe78bd-8530-40e8-9465-6784fe6471ed",
+      "hanzi": "我买一支笔、一个本子和一本书。",
+      "pinyin": "Wǒ mǎi yì zhī bǐ, yí ge běnzi hé yì běn shū.",
       "meaning": "Compro uma caneta, um caderno e um livro.",
-      "pinyin": "Wǒ mǎile yì zhī bǐ, yì zhāng zhǐ hé yì běn shū.",
+      "is_active": false,
       "tokens": [
         "我",
         "买",
@@ -1151,14 +1271,15 @@
         "一",
         "本",
         "书"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我介绍一下，这是我的朋友。",
       "id": "bb78e5ae-6d46-4fb3-aa94-bb3c63403fc3",
-      "meaning": "Deixa eu apresentar, este é meu amigo.",
+      "hanzi": "我介绍一下，这是我的朋友。",
       "pinyin": "Wǒ jièshào yíxià, zhè shì wǒ de péngyou.",
+      "meaning": "Deixa eu apresentar, este é meu amigo.",
+      "is_active": false,
       "tokens": [
         "我",
         "介绍",
@@ -1168,14 +1289,15 @@
         "我",
         "的",
         "朋友"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我们去公园散步，怎么样？",
       "id": "0bcdee64-703d-4aa6-96ea-08ce9da5ee39",
+      "hanzi": "我们去公园散步，怎么样？",
+      "pinyin": "Wǒmen qù gōngyuán sànbù, zěnmeyàng?",
       "meaning": "Que tal irmos passear no parque?",
-      "pinyin": "Wǒmen qù gōngyuán sànbù, hǎo ma?",
+      "is_active": false,
       "tokens": [
         "我",
         "们",
@@ -1183,14 +1305,15 @@
         "公园",
         "散步",
         "怎么样"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我们去饭馆吃中餐，怎么样？好，我吃素。",
       "id": "7e4c21bf-2575-494f-98ae-c6bcaf9ebe05",
+      "hanzi": "我们去饭馆吃中餐，怎么样？好，我吃素。",
+      "pinyin": "Wǒmen qù fànguǎn chī zhōngcān, zěnmeyàng? Hǎo, wǒ chīsù.",
       "meaning": "Que tal irmos ao restaurante comer comida chinesa? Está bem, eu sou vegetariana.",
-      "pinyin": "Wǒmen qù fànguǎn chī zhōngcān, hǎo ma? Bù, wǒ chīsù.",
+      "is_active": false,
       "tokens": [
         "我",
         "们",
@@ -1202,14 +1325,15 @@
         "好",
         "我",
         "吃素"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我们回家，和爸爸妈妈聚会。",
       "id": "99a4fb6d-8401-49c6-9093-c20912837b89",
+      "hanzi": "我们回家，和爸爸妈妈聚会。",
+      "pinyin": "Wǒmen huí jiā, hé bàba māma jùhuì.",
       "meaning": "Voltamos para casa e nos reunimos com nossos pais.",
-      "pinyin": "Wǒmen huí jiā guònián.",
+      "is_active": false,
       "tokens": [
         "我",
         "们",
@@ -1219,14 +1343,15 @@
         "爸爸",
         "妈妈",
         "聚会"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我们在学校学习，老师教我们写汉字。",
       "id": "9a8e5de5-d73f-4e70-9b24-83cecf19378b",
-      "meaning": "Estudamos na escola, a professora nos ensina a escrever caracteres.",
+      "hanzi": "我们在学校学习，老师教我们写汉字。",
       "pinyin": "Wǒmen zài xuéxiào xuéxí, lǎoshī jiāo wǒmen xiě Hànzì.",
+      "meaning": "Estudamos na escola, a professora nos ensina a escrever caracteres.",
+      "is_active": false,
       "tokens": [
         "我",
         "们",
@@ -1239,28 +1364,30 @@
         "们",
         "写",
         "汉字"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我们开车去玩儿。",
       "id": "cc024a17-1bd1-4b8e-a546-993db59ff121",
-      "meaning": "Vamos de carro passear.",
+      "hanzi": "我们开车去玩儿。",
       "pinyin": "Wǒmen kāichē qù wánr.",
+      "meaning": "Vamos de carro passear.",
+      "is_active": false,
       "tokens": [
         "我",
         "们",
         "开车",
         "去",
         "玩儿"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我们晚上去看电影，好不好？",
       "id": "843fb9f1-7605-4274-8271-1fb434457c6a",
+      "hanzi": "我们晚上去看电影，好不好？",
+      "pinyin": "Wǒmen wǎnshang qù kàn diànyǐng, hǎo bu hǎo?",
       "meaning": "Vamos ver um filme à noite, está bem?",
-      "pinyin": "Wǒmen wǎnshang qù kàn diànyǐng, hǎo ma?",
+      "is_active": false,
       "tokens": [
         "我",
         "们",
@@ -1270,14 +1397,15 @@
         "好",
         "不",
         "好"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我哥哥是老师，姐姐是记者。",
       "id": "52919cf2-2d83-4902-a5a9-fd51ca33694a",
-      "meaning": "Meu irmão mais velho é professor, minha irmã mais velha é jornalista.",
+      "hanzi": "我哥哥是老师，姐姐是记者。",
       "pinyin": "Wǒ gēge shì lǎoshī, jiějie shì jìzhě.",
+      "meaning": "Meu irmão mais velho é professor, minha irmã mais velha é jornalista.",
+      "is_active": false,
       "tokens": [
         "我",
         "哥哥",
@@ -1286,14 +1414,15 @@
         "姐姐",
         "是",
         "记者"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我喜欢唱歌、跳舞，也喜欢听音乐。",
       "id": "f18ed9a7-9970-404c-836a-91816ce10378",
-      "meaning": "Gosto de cantar, dançar e também de ouvir música.",
+      "hanzi": "我喜欢唱歌、跳舞，也喜欢听音乐。",
       "pinyin": "Wǒ xǐhuan chànggē, tiàowǔ, yě xǐhuan tīng yīnyuè.",
+      "meaning": "Gosto de cantar, dançar e também de ouvir música.",
+      "is_active": false,
       "tokens": [
         "我",
         "喜欢",
@@ -1302,14 +1431,15 @@
         "也",
         "喜欢",
         "听音乐"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我在公司工作，你做什么工作？",
       "id": "e847a36f-5648-4bea-8e0a-e257ea390a3d",
-      "meaning": "Trabalho numa empresa, e você, trabalha com quê?",
+      "hanzi": "我在公司工作，你做什么工作？",
       "pinyin": "Wǒ zài gōngsī gōngzuò, nǐ zuò shénme gōngzuò?",
+      "meaning": "Trabalho numa empresa, e você, trabalha com quê?",
+      "is_active": false,
       "tokens": [
         "我",
         "在",
@@ -1319,14 +1449,15 @@
         "做",
         "什么",
         "工作"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我在餐厅前等你。",
       "id": "e6e752fe-059d-42aa-a37d-a23d1e347dfa",
+      "hanzi": "我在餐厅前等你。",
+      "pinyin": "Wǒ zài cāntīng qián děng nǐ.",
       "meaning": "Espero você na frente do restaurante.",
-      "pinyin": "Wǒ zài cāntīng qiánmiàn děng nǐ.",
+      "is_active": false,
       "tokens": [
         "我",
         "在",
@@ -1334,14 +1465,15 @@
         "前",
         "等",
         "你"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我恐怕不能去。对不起！没事儿。",
       "id": "2bda069b-fd4d-4b4f-b448-7d9ca1be5410",
-      "meaning": "Receio que não possa ir. Desculpe! Tudo bem.",
+      "hanzi": "我恐怕不能去。对不起！没事儿。",
       "pinyin": "Wǒ kǒngpà bù néng qù. Duìbuqǐ! Méi shìr.",
+      "meaning": "Receio que não possa ir. Desculpe! Tudo bem.",
+      "is_active": false,
       "tokens": [
         "我",
         "恐怕",
@@ -1350,14 +1482,15 @@
         "去",
         "对不起",
         "没事儿"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我家在巴西，你是哪儿人？",
       "id": "cd4d348a-0972-4cfe-91d4-214c7d974c14",
+      "hanzi": "我家在巴西，你是哪儿人？",
+      "pinyin": "Wǒ jiā zài Bāxī, nǐ shì nǎr rén?",
       "meaning": "Minha casa fica no Brasil; de onde você é?",
-      "pinyin": "Wǒ shì Bāxī rén, nǐ shì nǎr rén?",
+      "is_active": false,
       "tokens": [
         "我",
         "家",
@@ -1366,14 +1499,15 @@
         "你",
         "是",
         "哪儿人"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我有一个儿子和两个女儿，孩子们很可爱。",
       "id": "68a79451-2648-4c72-8f63-767156d34238",
-      "meaning": "Tenho um filho e duas filhas, as crianças são muito fofas.",
+      "hanzi": "我有一个儿子和两个女儿，孩子们很可爱。",
       "pinyin": "Wǒ yǒu yí ge érzi hé liǎng ge nǚ'ér, háizimen hěn kě'ài.",
+      "meaning": "Tenho um filho e duas filhas, as crianças são muito fofas.",
+      "is_active": false,
       "tokens": [
         "我",
         "有",
@@ -1388,14 +1522,15 @@
         "们",
         "很",
         "可爱"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我爱我的猫，也爱我的狗。",
       "id": "253877d4-8e94-4702-9801-c0d33c502e43",
-      "meaning": "Amo meu gato e também meu cachorro.",
+      "hanzi": "我爱我的猫，也爱我的狗。",
       "pinyin": "Wǒ ài wǒ de māo, yě ài wǒ de gǒu.",
+      "meaning": "Amo meu gato e também meu cachorro.",
+      "is_active": false,
       "tokens": [
         "我",
         "爱",
@@ -1407,14 +1542,15 @@
         "我",
         "的",
         "狗"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我爷爷奶奶、外公外婆都很好。",
       "id": "1e378cfc-cd22-49b5-90c4-7eec06bdc53c",
-      "meaning": "Meus avós paternos e maternos estão todos bem.",
+      "hanzi": "我爷爷奶奶、外公外婆都很好。",
       "pinyin": "Wǒ yéye nǎinai, wàigōng wàipó dōu hěn hǎo.",
+      "meaning": "Meus avós paternos e maternos estão todos bem.",
+      "is_active": false,
       "tokens": [
         "我",
         "爷爷",
@@ -1424,14 +1560,15 @@
         "都",
         "很",
         "好"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我爸爸是律师，妈妈是医生。",
       "id": "f4ebd3f7-26e5-4822-85aa-ded8385b550e",
-      "meaning": "Meu pai é advogado, minha mãe é médica.",
+      "hanzi": "我爸爸是律师，妈妈是医生。",
       "pinyin": "Wǒ bàba shì lǜshī, māma shì yīshēng.",
+      "meaning": "Meu pai é advogado, minha mãe é médica.",
+      "is_active": false,
       "tokens": [
         "我",
         "爸爸",
@@ -1440,14 +1577,15 @@
         "妈妈",
         "是",
         "医生"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我的专业是英语，他是中文系的。",
       "id": "a28bd0a7-8353-4e49-b3c9-730d18422543",
-      "meaning": "Minha área é inglês, ele é do departamento de chinês.",
+      "hanzi": "我的专业是英语，他是中文系的。",
       "pinyin": "Wǒ de zhuānyè shì Yīngyǔ, tā shì Zhōngwén xì de.",
+      "meaning": "Minha área é inglês, ele é do departamento de chinês.",
+      "is_active": false,
       "tokens": [
         "我",
         "的",
@@ -1459,14 +1597,15 @@
         "中文",
         "系",
         "的"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我不会功夫，恐怕不行。",
       "id": "0a95956a-b0f8-4350-908d-b9f88c807374",
+      "hanzi": "我不会功夫，恐怕不行。",
+      "pinyin": "Wǒ bú huì gōngfu, kǒngpà bù xíng.",
       "meaning": "Não sei kung fu; receio que não dê certo.",
-      "pinyin": "Wǒ zhēn de hěn pà, yīnwèi wǒ bú huì gōngfu.",
+      "is_active": false,
       "tokens": [
         "我",
         "不",
@@ -1475,27 +1614,29 @@
         "恐怕",
         "不",
         "行"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我知道，当然可以。",
       "id": "6a73c35d-8947-4f68-98e7-a7d72e521b38",
-      "meaning": "Eu sei, claro que pode.",
+      "hanzi": "我知道，当然可以。",
       "pinyin": "Wǒ zhīdào, dāngrán kěyǐ.",
+      "meaning": "Eu sei, claro que pode.",
+      "is_active": false,
       "tokens": [
         "我",
         "知道",
         "当然",
         "可以"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我等你十分钟。很抱歉！没关系。",
       "id": "e2728a47-4e34-4bf3-be81-300a4d8e05a0",
+      "hanzi": "我等你十分钟。很抱歉！没关系。",
+      "pinyin": "Wǒ děng nǐ shí fēnzhōng. Hěn bàoqiàn! Méi guānxi.",
       "meaning": "Espero você por dez minutos. Sinto muito! Não tem problema.",
-      "pinyin": "Wǒ děngle nǐ shí fēnzhōng. Hěn bàoqiàn! Méi guānxi.",
+      "is_active": false,
       "tokens": [
         "我",
         "等",
@@ -1505,14 +1646,15 @@
         "很",
         "抱歉",
         "没关系"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我要一份汉堡和一杯牛奶。",
       "id": "a2c09cc3-342d-45b4-89aa-b0af095e348a",
-      "meaning": "Quero um hambúrguer e um copo de leite.",
+      "hanzi": "我要一份汉堡和一杯牛奶。",
       "pinyin": "Wǒ yào yí fèn hànbǎo hé yì bēi niúnǎi.",
+      "meaning": "Quero um hambúrguer e um copo de leite.",
+      "is_active": false,
       "tokens": [
         "我",
         "要",
@@ -1523,14 +1665,15 @@
         "一",
         "杯",
         "牛奶"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我要一瓶汽水，他要一杯茶。",
       "id": "7b3c23fe-e5c5-4058-acf4-751f2944c378",
+      "hanzi": "我要一瓶汽水，他要一杯茶。",
+      "pinyin": "Wǒ yào yì píng qìshuǐ, tā yào yì bēi chá.",
       "meaning": "Quero uma garrafa de refrigerante; ele quer uma xícara de chá.",
-      "pinyin": "Wǒ yào yì píng shuǐ, tā yào yì bēi chá.",
+      "is_active": false,
       "tokens": [
         "我",
         "要",
@@ -1542,14 +1685,15 @@
         "一",
         "杯",
         "茶"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我要喝汽水，不要喝酒。",
       "id": "0147078b-166c-4cce-a821-4fdee1b168e9",
-      "meaning": "Quero beber refrigerante, não quero bebida alcoólica.",
+      "hanzi": "我要喝汽水，不要喝酒。",
       "pinyin": "Wǒ yào hē qìshuǐ, bú yào hē jiǔ.",
+      "meaning": "Quero beber refrigerante, não quero bebida alcoólica.",
+      "is_active": false,
       "tokens": [
         "我",
         "要",
@@ -1559,14 +1703,15 @@
         "要",
         "喝",
         "酒"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我跟妈妈说，她给我写一个便条。",
       "id": "de3ef1ce-fa24-48d4-b3e5-7bbb7a9cf7e1",
+      "hanzi": "我跟妈妈说，她给我写一个便条。",
+      "pinyin": "Wǒ gēn māma shuō, tā gěi wǒ xiě yí ge biàntiáo.",
       "meaning": "Falo com minha mãe; ela escreve um bilhete para mim.",
-      "pinyin": "Wǒ gēn māma shuō le, tā gěi wǒ xiěle yí ge biàntiáo.",
+      "is_active": false,
       "tokens": [
         "我",
         "跟",
@@ -1579,14 +1724,15 @@
         "一",
         "个",
         "便条"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我很饿，也很渴，还很累，很困。",
       "id": "259f0419-93f6-4514-bd4d-50580eba3472",
+      "hanzi": "我很饿，也很渴，还很累，很困。",
+      "pinyin": "Wǒ hěn è, yě hěn kě, hái hěn lèi, hěn kùn.",
       "meaning": "Estou com fome, sede, cansaço e sono.",
-      "pinyin": "Wǒ è le, yě kě le, hái hěn lèi, hěn kùn.",
+      "is_active": false,
       "tokens": [
         "我",
         "很",
@@ -1599,14 +1745,15 @@
         "累",
         "很",
         "困"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "星期一、星期二、星期四、星期五、星期六我都很忙，星期天不忙。",
       "id": "840879ad-2ce8-4785-9132-2f4707b2d077",
+      "hanzi": "星期一、星期二、星期四、星期五、星期六我都很忙，星期天不忙。",
+      "pinyin": "Xīngqīyī, xīngqīèr, xīngqīsì, xīngqīwǔ, xīngqīliù wǒ dōu hěn máng, xīngqītiān bù máng.",
       "meaning": "Segunda, terça, quinta, sexta e sábado estou ocupada; domingo não.",
-      "pinyin": "Xīngqī yī, èr, sì, wǔ, liù wǒ dōu hěn máng, xīngqītiān bù máng.",
+      "is_active": false,
       "tokens": [
         "星期一",
         "星期二",
@@ -1620,14 +1767,15 @@
         "星期天",
         "不",
         "忙"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "昨天是星期日，明天是星期二。",
       "id": "74949502-7220-469d-b12a-4232080ecf2a",
-      "meaning": "Ontem foi domingo, amanhã é terça-feira.",
+      "hanzi": "昨天是星期日，明天是星期二。",
       "pinyin": "Zuótiān shì xīngqīrì, míngtiān shì xīngqī'èr.",
+      "meaning": "Ontem foi domingo, amanhã é terça-feira.",
+      "is_active": false,
       "tokens": [
         "昨天",
         "是",
@@ -1635,14 +1783,15 @@
         "明天",
         "是",
         "星期二"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我晚上十点钟睡，早上六点钟起床。",
       "id": "d6295123-370b-4199-96f4-f71b25b74a0b",
+      "hanzi": "我晚上十点钟睡，早上六点钟起床。",
+      "pinyin": "Wǒ wǎnshang shí diǎnzhōng shuì, zǎoshang liù diǎnzhōng qǐchuáng.",
       "meaning": "Durmo às dez da noite e me levanto às seis da manhã.",
-      "pinyin": "Wǎnshang wǒ shí diǎn shuì, zǎoshang liù diǎn qǐchuáng.",
+      "is_active": false,
       "tokens": [
         "我",
         "晚上",
@@ -1653,28 +1802,30 @@
         "六",
         "点钟",
         "起床"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "现在几点钟？很晚。",
       "id": "b244aa7d-719e-4199-9270-5a06442e41f8",
+      "hanzi": "现在几点钟？很晚。",
+      "pinyin": "Xiànzài jǐ diǎnzhōng? Hěn wǎn.",
       "meaning": "Que horas são agora? Está tarde.",
-      "pinyin": "Xiànzài jǐ diǎn? Shíjiān bù zǎo le.",
+      "is_active": false,
       "tokens": [
         "现在",
         "几",
         "点钟",
         "很",
         "晚"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "现在几点钟？差一刻八点钟。",
       "id": "ee57cff9-daed-470a-8516-bee0316a8582",
+      "hanzi": "现在几点钟？差一刻八点钟。",
+      "pinyin": "Xiànzài jǐ diǎnzhōng? Chà yí kè bā diǎnzhōng.",
       "meaning": "Que horas são agora? Quinze para as oito.",
-      "pinyin": "Xiànzài jǐ diǎnzhōng? Chà yí kè bā diǎn.",
+      "is_active": false,
       "tokens": [
         "现在",
         "几",
@@ -1684,14 +1835,15 @@
         "刻",
         "八",
         "点钟"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "祝你生日快乐！这是送给你的礼物。",
       "id": "9ec96f06-4a1b-4658-bd06-8fc23a4c1749",
-      "meaning": "Feliz aniversário! Este é o presente para você.",
+      "hanzi": "祝你生日快乐！这是送给你的礼物。",
       "pinyin": "Zhù nǐ shēngrì kuàilè! Zhè shì sòng gěi nǐ de lǐwù.",
+      "meaning": "Feliz aniversário! Este é o presente para você.",
+      "is_active": false,
       "tokens": [
         "祝你生日快乐",
         "这",
@@ -1701,14 +1853,15 @@
         "你",
         "的",
         "礼物"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "祝贺你！你的中文真好啊！",
       "id": "ddecd9d0-4acb-4093-9003-a92fbcf583cc",
-      "meaning": "Parabéns! Seu chinês é muito bom!",
+      "hanzi": "祝贺你！你的中文真好啊！",
       "pinyin": "Zhùhè nǐ! Nǐ de Zhōngwén zhēn hǎo a!",
+      "meaning": "Parabéns! Seu chinês é muito bom!",
+      "is_active": false,
       "tokens": [
         "祝贺",
         "你",
@@ -1718,14 +1871,15 @@
         "真",
         "好",
         "啊"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "第一个问题是这个，第二个呢？",
       "id": "29067d22-d027-4613-9b8f-787f47705ae4",
-      "meaning": "A primeira pergunta é esta, e a segunda?",
+      "hanzi": "第一个问题是这个，第二个呢？",
       "pinyin": "Dì yī ge wèntí shì zhège, dì èr ge ne?",
+      "meaning": "A primeira pergunta é esta, e a segunda?",
+      "is_active": false,
       "tokens": [
         "第",
         "一",
@@ -1738,14 +1892,15 @@
         "二",
         "个",
         "呢"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "苹果、香蕉、葡萄都很便宜。",
       "id": "672cb3f1-5943-4fc6-b559-d5a17508343f",
-      "meaning": "Maçã, banana e uva são todas baratas.",
+      "hanzi": "苹果、香蕉、葡萄都很便宜。",
       "pinyin": "Píngguǒ, xiāngjiāo, pútao dōu hěn piányi.",
+      "meaning": "Maçã, banana e uva são todas baratas.",
+      "is_active": false,
       "tokens": [
         "苹果",
         "香蕉",
@@ -1753,14 +1908,15 @@
         "都",
         "很",
         "便宜"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "认识你很高兴，这是我的名片。",
       "id": "5b2e88f0-a3b4-4a00-a062-19970064f54a",
-      "meaning": "Prazer em te conhecer, este é meu cartão de visita.",
+      "hanzi": "认识你很高兴，这是我的名片。",
       "pinyin": "Rènshi nǐ hěn gāoxìng, zhè shì wǒ de míngpiàn.",
+      "meaning": "Prazer em te conhecer, este é meu cartão de visita.",
+      "is_active": false,
       "tokens": [
         "认识",
         "你",
@@ -1771,14 +1927,15 @@
         "我",
         "的",
         "名片"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "语言很有意思，汉字也不难。",
       "id": "432d6f8a-3b0e-4b96-84e9-917be7e21dd2",
-      "meaning": "Idiomas são interessantes, os caracteres também não são difíceis.",
+      "hanzi": "语言很有意思，汉字也不难。",
       "pinyin": "Yǔyán hěn yǒu yìsi, Hànzì yě bù nán.",
+      "meaning": "Idiomas são interessantes, os caracteres também não são difíceis.",
+      "is_active": false,
       "tokens": [
         "语言",
         "很",
@@ -1787,14 +1944,15 @@
         "也",
         "不",
         "难"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "你读一遍，再回答问题。",
       "id": "18741e74-c0ff-452e-b255-e1c3bf957cc7",
+      "hanzi": "你读一遍，再回答问题。",
+      "pinyin": "Nǐ dú yí biàn, zài huídá wèntí.",
       "meaning": "Leia uma vez e depois responda à pergunta.",
-      "pinyin": "Qǐng nǐ dú yí biàn, zài huídá wèntí.",
+      "is_active": false,
       "tokens": [
         "你",
         "读",
@@ -1803,14 +1961,15 @@
         "再",
         "回答",
         "问题"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "进来坐。你要喝什么？茶？咖啡？",
       "id": "8e52ea77-ee52-48de-b85a-69055aab645f",
+      "hanzi": "进来坐。你要喝什么？茶？咖啡？",
+      "pinyin": "Jìn lái zuò. Nǐ yào hē shénme? Chá? Kāfēi?",
       "meaning": "Entre e sente-se. O que você quer beber? Chá? Café?",
-      "pinyin": "Qǐng jìn, qǐng zuò. Nǐ hē chá háishi hē kāfēi?",
+      "is_active": false,
       "tokens": [
         "进",
         "来",
@@ -1821,28 +1980,30 @@
         "什么",
         "茶",
         "咖啡"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "谢谢你！不用谢。再见！拜拜！",
       "id": "7fecf7f3-5e7d-40af-9d87-9bedd456b33f",
-      "meaning": "Obrigada! De nada. Até logo! Tchau!",
+      "hanzi": "谢谢你！不用谢。再见！拜拜！",
       "pinyin": "Xièxie nǐ! Búyòng xiè. Zàijiàn! Báibái!",
+      "meaning": "Obrigada! De nada. Até logo! Tchau!",
+      "is_active": false,
       "tokens": [
         "谢谢",
         "你",
         "不用谢",
         "再见",
         "拜拜"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "这位先生是作家，那位小姐是教授。",
       "id": "b4e9f2b0-f6a1-4701-a3d2-3cf10d442b4c",
-      "meaning": "Este senhor é escritor, aquela moça é professora universitária.",
+      "hanzi": "这位先生是作家，那位小姐是教授。",
       "pinyin": "Zhè wèi xiānsheng shì zuòjiā, nà wèi xiǎojiě shì jiàoshòu.",
+      "meaning": "Este senhor é escritor, aquela moça é professora universitária.",
+      "is_active": false,
       "tokens": [
         "这",
         "位",
@@ -1854,14 +2015,15 @@
         "小姐",
         "是",
         "教授"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "这是我的尺子和橡皮。",
       "id": "2eca12d4-000d-4fa1-86fa-8727e6b270fc",
-      "meaning": "Esta é minha régua e minha borracha.",
+      "hanzi": "这是我的尺子和橡皮。",
       "pinyin": "Zhè shì wǒ de chǐzi hé xiàngpí.",
+      "meaning": "Esta é minha régua e minha borracha.",
+      "is_active": false,
       "tokens": [
         "这",
         "是",
@@ -1870,14 +2032,15 @@
         "尺子",
         "和",
         "橡皮"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "这是我的照片，我们在这儿拍照。",
       "id": "2c929a8b-d731-47d1-bc23-9aef7710e2c6",
-      "meaning": "Esta é minha foto, tiramos aqui.",
+      "hanzi": "这是我的照片，我们在这儿拍照。",
       "pinyin": "Zhè shì wǒ de zhàopiàn, wǒmen zài zhèr pāizhào.",
+      "meaning": "Esta é minha foto, tiramos aqui.",
+      "is_active": false,
       "tokens": [
         "这",
         "是",
@@ -1889,14 +2052,15 @@
         "在",
         "这儿",
         "拍照"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "那个笔袋很小，是我的。",
       "id": "84af7d3c-1dfc-4297-b8e7-ac0041999e04",
+      "hanzi": "那个笔袋很小，是我的。",
+      "pinyin": "Nà ge bǐdài hěn xiǎo, shì wǒ de.",
       "meaning": "Aquele estojo é pequeno, é meu.",
-      "pinyin": "Nà ge dàizi hěn xiǎo, shì pí de.",
+      "is_active": false,
       "tokens": [
         "那",
         "个",
@@ -1906,14 +2070,15 @@
         "是",
         "我",
         "的"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "那是我的表，很漂亮。",
       "id": "6fd5cb13-8a97-4417-8a50-8998e791bc01",
+      "hanzi": "那是我的表，很漂亮。",
+      "pinyin": "Nà shì wǒ de biǎo, hěn piàoliang.",
       "meaning": "Aquele é meu relógio, muito bonito.",
-      "pinyin": "Nà shì wǒ de shǒubiǎo, hěn hǎokàn.",
+      "is_active": false,
       "tokens": [
         "那",
         "是",
@@ -1922,14 +2087,15 @@
         "表",
         "很",
         "漂亮"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "银行在那儿，学院在这儿。",
       "id": "d4260f9a-6192-4f63-858e-93123929d934",
-      "meaning": "O banco fica ali, a faculdade fica aqui.",
+      "hanzi": "银行在那儿，学院在这儿。",
       "pinyin": "Yínháng zài nàr, xuéyuàn zài zhèr.",
+      "meaning": "O banco fica ali, a faculdade fica aqui.",
+      "is_active": false,
       "tokens": [
         "银行",
         "在",
@@ -1937,14 +2103,15 @@
         "学院",
         "在",
         "这儿"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "零加五等于五，九减四等于五。",
       "id": "b887d34c-7e19-44db-abeb-70c0de120d73",
-      "meaning": "Zero mais cinco é igual a cinco, nove menos quatro é igual a cinco.",
+      "hanzi": "零加五等于五，九减四等于五。",
       "pinyin": "Líng jiā wǔ děngyú wǔ, jiǔ jiǎn sì děngyú wǔ.",
+      "meaning": "Zero mais cinco é igual a cinco, nove menos quatro é igual a cinco.",
+      "is_active": false,
       "tokens": [
         "零",
         "加",
@@ -1956,42 +2123,45 @@
         "四",
         "等于",
         "五"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我要半斤苹果。",
       "id": "00a8de55-4c6c-44ba-a1fc-07913624e3a0",
-      "meaning": "Quero meio jin de maçãs.",
+      "hanzi": "我要半斤苹果。",
       "pinyin": "Wǒ yào bàn jīn píngguǒ.",
+      "meaning": "Quero meio jin de maçãs.",
+      "is_active": false,
       "tokens": [
         "我",
         "要",
         "半",
         "斤",
         "苹果"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "请问，你几点钟起床？",
       "id": "b642cc7a-4d43-4627-b263-08d39e1d5df9",
-      "meaning": "Com licença, a que horas você acorda?",
+      "hanzi": "请问，你几点钟起床？",
       "pinyin": "Qǐngwèn, nǐ jǐ diǎnzhōng qǐchuáng?",
+      "meaning": "Com licença, a que horas você acorda?",
+      "is_active": false,
       "tokens": [
         "请问",
         "你",
         "几",
         "点钟",
         "起床"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我今天很忙，因为我要上课，明天有时间。",
       "id": "e97b5a5e-1dcd-4f71-87a7-cf1e67c5bb41",
-      "meaning": "Hoje estou muito ocupada porque tenho aula; amanhã tenho tempo.",
+      "hanzi": "我今天很忙，因为我要上课，明天有时间。",
       "pinyin": "Wǒ jīntiān hěn máng, yīnwèi wǒ yào shàngkè, míngtiān yǒu shíjiān.",
+      "meaning": "Hoje estou muito ocupada porque tenho aula; amanhã tenho tempo.",
+      "is_active": false,
       "tokens": [
         "我",
         "今天",
@@ -2004,14 +2174,15 @@
         "明天",
         "有",
         "时间"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "你为什么买红葡萄酒？因为我爸爸爱喝。",
       "id": "15f50f1c-b92a-4ec4-95a7-47fcbb750fb2",
-      "meaning": "Por que você compra vinho tinto? Porque meu pai adora beber.",
+      "hanzi": "你为什么买红葡萄酒？因为我爸爸爱喝。",
       "pinyin": "Nǐ wèishénme mǎi hóng pútaojiǔ? Yīnwèi wǒ bàba ài hē.",
+      "meaning": "Por que você compra vinho tinto? Porque meu pai adora beber.",
+      "is_active": false,
       "tokens": [
         "你",
         "为什么",
@@ -2022,14 +2193,15 @@
         "爸爸",
         "爱",
         "喝"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我的手机里有一张她的照片。",
       "id": "d41f8fb7-797c-4768-b05c-553c7a66c28c",
-      "meaning": "No meu celular tem uma foto dela.",
+      "hanzi": "我的手机里有一张她的照片。",
       "pinyin": "Wǒ de shǒujī lǐ yǒu yì zhāng tā de zhàopiàn.",
+      "meaning": "No meu celular tem uma foto dela.",
+      "is_active": false,
       "tokens": [
         "我",
         "的",
@@ -2041,27 +2213,29 @@
         "她",
         "的",
         "照片"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我明天过生日。",
       "id": "916887ff-cf14-4ff3-a317-a8d2836d8c5c",
-      "meaning": "Amanhã eu comemoro meu aniversário.",
+      "hanzi": "我明天过生日。",
       "pinyin": "Wǒ míngtiān guò shēngrì.",
+      "meaning": "Amanhã eu comemoro meu aniversário.",
+      "is_active": false,
       "tokens": [
         "我",
         "明天",
         "过",
         "生日"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我家有五口人：爸爸、妈妈、哥哥、妹妹和我。",
       "id": "2a07ff84-9001-4529-b1ab-15e1cd3ce942",
-      "meaning": "Na minha família somos cinco pessoas: papai, mamãe, irmão mais velho, irmã mais nova e eu.",
+      "hanzi": "我家有五口人：爸爸、妈妈、哥哥、妹妹和我。",
       "pinyin": "Wǒ jiā yǒu wǔ kǒu rén: bàba, māma, gēge, mèimei hé wǒ.",
+      "meaning": "Na minha família somos cinco pessoas: papai, mamãe, irmão mais velho, irmã mais nova e eu.",
+      "is_active": false,
       "tokens": [
         "我",
         "家",
@@ -2075,14 +2249,15 @@
         "妹妹",
         "和",
         "我"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我今天有点儿不舒服，想去医院看病。",
       "id": "7333dde6-6648-452b-9de3-08b4e1dae13c",
-      "meaning": "Hoje estou me sentindo um pouco mal e quero ir ao hospital consultar o médico.",
+      "hanzi": "我今天有点儿不舒服，想去医院看病。",
       "pinyin": "Wǒ jīntiān yǒudiǎnr bù shūfu, xiǎng qù yīyuàn kànbìng.",
+      "meaning": "Hoje estou me sentindo um pouco mal e quero ir ao hospital consultar o médico.",
+      "is_active": false,
       "tokens": [
         "我",
         "今天",
@@ -2093,14 +2268,15 @@
         "去",
         "医院",
         "看病"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我嗓子疼，还有点儿发烧。",
       "id": "f70105cf-cd01-4d7f-82f6-5c53b16f9008",
-      "meaning": "Minha garganta está doendo e ainda estou com um pouco de febre.",
+      "hanzi": "我嗓子疼，还有点儿发烧。",
       "pinyin": "Wǒ sǎngzi téng, hái yǒudiǎnr fāshāo.",
+      "meaning": "Minha garganta está doendo e ainda estou com um pouco de febre.",
+      "is_active": false,
       "tokens": [
         "我",
         "嗓子",
@@ -2108,14 +2284,15 @@
         "还",
         "有点儿",
         "发烧"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "你应该多喝茶，多休息。",
       "id": "72d97f4e-ed08-48d7-b1be-9e022dcb6a6b",
-      "meaning": "Você deveria beber mais chá e descansar mais.",
+      "hanzi": "你应该多喝茶，多休息。",
       "pinyin": "Nǐ yīnggāi duō hē chá, duō xiūxi.",
+      "meaning": "Você deveria beber mais chá e descansar mais.",
+      "is_active": false,
       "tokens": [
         "你",
         "应该",
@@ -2124,14 +2301,15 @@
         "茶",
         "多",
         "休息"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "医生说我恐怕要开刀，还要打针。",
       "id": "5c90e5bb-80b0-453e-8934-5768801fe785",
-      "meaning": "O médico disse que talvez eu precise operar e ainda tomar injeção.",
+      "hanzi": "医生说我恐怕要开刀，还要打针。",
       "pinyin": "Yīshēng shuō wǒ kǒngpà yào kāidāo, hái yào dǎzhēn.",
+      "meaning": "O médico disse que talvez eu precise operar e ainda tomar injeção.",
+      "is_active": false,
       "tokens": [
         "医生",
         "说",
@@ -2142,14 +2320,15 @@
         "还",
         "要",
         "打针"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "他牙疼，不能吃东西。",
       "id": "a83af66f-554b-469c-b3fd-b32b231c0053",
-      "meaning": "Ele está com dor de dente e não consegue comer.",
+      "hanzi": "他牙疼，不能吃东西。",
       "pinyin": "Tā yá téng, bù néng chī dōngxi.",
+      "meaning": "Ele está com dor de dente e não consegue comer.",
+      "is_active": false,
       "tokens": [
         "他",
         "牙",
@@ -2158,14 +2337,15 @@
         "能",
         "吃",
         "东西"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "你想吃中药还是西药？",
       "id": "18510217-c681-4f3a-8ec1-03e6e7ba80c1",
-      "meaning": "Você quer tomar remédio chinês ou remédio ocidental?",
+      "hanzi": "你想吃中药还是西药？",
       "pinyin": "Nǐ xiǎng chī zhōngyào háishi xīyào?",
+      "meaning": "Você quer tomar remédio chinês ou remédio ocidental?",
+      "is_active": false,
       "tokens": [
         "你",
         "想",
@@ -2173,14 +2353,15 @@
         "中药",
         "还是",
         "西药"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我愿意住院，因为我全身都疼。",
       "id": "fac92a20-5279-405e-b392-711cbb45b069",
-      "meaning": "Aceito ficar internado, porque meu corpo inteiro dói.",
+      "hanzi": "我愿意住院，因为我全身都疼。",
       "pinyin": "Wǒ yuànyì zhùyuàn, yīnwèi wǒ quánshēn dōu téng.",
+      "meaning": "Aceito ficar internado, porque meu corpo inteiro dói.",
+      "is_active": false,
       "tokens": [
         "我",
         "愿意",
@@ -2190,14 +2371,15 @@
         "全身",
         "都",
         "疼"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "她每天早上锻炼，身体很好。",
       "id": "7ee3c936-37f3-4d13-9e58-90f33728743b",
-      "meaning": "Ela se exercita toda manhã, então a saúde dela é muito boa.",
+      "hanzi": "她每天早上锻炼，身体很好。",
       "pinyin": "Tā měi tiān zǎoshang duànliàn, shēntǐ hěn hǎo.",
+      "meaning": "Ela se exercita toda manhã, então a saúde dela é muito boa.",
+      "is_active": false,
       "tokens": [
         "她",
         "每",
@@ -2207,14 +2389,15 @@
         "身体",
         "很",
         "好"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "你头有点儿疼，应该多穿衣服。",
       "id": "b0b7ad14-471f-4546-89a8-5f2d4571a4fe",
-      "meaning": "Sua cabeça está doendo um pouco; você deveria vestir mais roupa.",
+      "hanzi": "你头有点儿疼，应该多穿衣服。",
       "pinyin": "Nǐ tóu yǒudiǎnr téng, yīnggāi duō chuān yīfu.",
+      "meaning": "Sua cabeça está doendo um pouco; você deveria vestir mais roupa.",
+      "is_active": false,
       "tokens": [
         "你",
         "头",
@@ -2224,14 +2407,15 @@
         "多",
         "穿",
         "衣服"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "你明天和我一起去看病吧。",
       "id": "5fe756aa-2a76-4e5c-9223-8606b803c579",
-      "meaning": "Amanhã você vai comigo ao médico, combinado?",
+      "hanzi": "你明天和我一起去看病吧。",
       "pinyin": "Nǐ míngtiān hé wǒ yìqǐ qù kànbìng ba.",
+      "meaning": "Amanhã você vai comigo ao médico, combinado?",
+      "is_active": false,
       "tokens": [
         "你",
         "明天",
@@ -2241,14 +2425,15 @@
         "去",
         "看病",
         "吧"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "他肚子不舒服，不能上课，要写请假条。",
       "id": "e42b282f-8999-4571-ac36-d0d9942bf266",
-      "meaning": "Ele está com a barriga ruim, não pode ir à aula e precisa escrever um pedido de licença.",
+      "hanzi": "他肚子不舒服，不能上课，要写请假条。",
       "pinyin": "Tā dùzi bù shūfu, bù néng shàngkè, yào xiě qǐngjiàtiáo.",
+      "meaning": "Ele está com a barriga ruim, não pode ir à aula e precisa escrever um pedido de licença.",
+      "is_active": false,
       "tokens": [
         "他",
         "肚子",
@@ -2260,28 +2445,30 @@
         "要",
         "写",
         "请假条"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "在医院看病要挂号。",
       "id": "f058160e-40ce-4cac-a249-706ac08337fe",
-      "meaning": "Para consultar no hospital, é preciso fazer o registro.",
+      "hanzi": "在医院看病要挂号。",
       "pinyin": "Zài yīyuàn kànbìng yào guàhào.",
+      "meaning": "Para consultar no hospital, é preciso fazer o registro.",
+      "is_active": false,
       "tokens": [
         "在",
         "医院",
         "看病",
         "要",
         "挂号"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我嗓子发炎，不能唱歌。",
       "id": "f65448ac-c6b1-41e0-a1dd-3e719f0c665e",
-      "meaning": "Minha garganta está inflamada e eu não consigo cantar.",
+      "hanzi": "我嗓子发炎，不能唱歌。",
       "pinyin": "Wǒ sǎngzi fāyán, bù néng chànggē.",
+      "meaning": "Minha garganta está inflamada e eu não consigo cantar.",
+      "is_active": false,
       "tokens": [
         "我",
         "嗓子",
@@ -2289,14 +2476,15 @@
         "不",
         "能",
         "唱歌"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "医生要化验我的血、大便和小便。",
       "id": "daaa14ed-6eb4-4d0e-a6aa-c9b73331f904",
-      "meaning": "O médico vai pedir exame do meu sangue, das fezes e da urina.",
+      "hanzi": "医生要化验我的血、大便和小便。",
       "pinyin": "Yīshēng yào huàyàn wǒ de xuè, dàbiàn hé xiǎobiàn.",
+      "meaning": "O médico vai pedir exame do meu sangue, das fezes e da urina.",
+      "is_active": false,
       "tokens": [
         "医生",
         "要",
@@ -2307,56 +2495,60 @@
         "大便",
         "和",
         "小便"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "在中国生活很有意思。",
       "id": "bec3e518-f85e-4c4e-8638-c4c3efc60db9",
-      "meaning": "Viver na China é muito interessante.",
+      "hanzi": "在中国生活很有意思。",
       "pinyin": "Zài Zhōngguó shēnghuó hěn yǒu yìsi.",
+      "meaning": "Viver na China é muito interessante.",
+      "is_active": false,
       "tokens": [
         "在",
         "中国",
         "生活",
         "很",
         "有意思"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我每天中午睡觉。",
       "id": "30cc682b-c0f0-40fa-9ac7-6ad5c0c51395",
-      "meaning": "Eu durmo ao meio-dia todos os dias.",
+      "hanzi": "我每天中午睡觉。",
       "pinyin": "Wǒ měi tiān zhōngwǔ shuìjiào.",
+      "meaning": "Eu durmo ao meio-dia todos os dias.",
+      "is_active": false,
       "tokens": [
         "我",
         "每",
         "天",
         "中午",
         "睡觉"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "这个药有点儿贵。",
       "id": "37c3aade-c473-4ae8-b23a-a2cd59b98cbe",
-      "meaning": "Este remédio é um pouco caro.",
+      "hanzi": "这个药有点儿贵。",
       "pinyin": "Zhège yào yǒudiǎnr guì.",
+      "meaning": "Este remédio é um pouco caro.",
+      "is_active": false,
       "tokens": [
         "这",
         "个",
         "药",
         "有点儿",
         "贵"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "这个医院的医生全都很好。",
       "id": "49279fc6-82ee-465d-aa54-39feb261c3f8",
-      "meaning": "Os médicos deste hospital são todos muito bons.",
+      "hanzi": "这个医院的医生全都很好。",
       "pinyin": "Zhège yīyuàn de yīshēng quán dōu hěn hǎo.",
+      "meaning": "Os médicos deste hospital são todos muito bons.",
+      "is_active": false,
       "tokens": [
         "这",
         "个",
@@ -2367,14 +2559,15 @@
         "都",
         "很",
         "好"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我每天都练习汉字。",
       "id": "46966840-423d-4d8a-bce9-be30cdf71d42",
-      "meaning": "Eu pratico hanzi todos os dias.",
+      "hanzi": "我每天都练习汉字。",
       "pinyin": "Wǒ měitiān dōu liànxí Hànzì.",
+      "meaning": "Eu pratico hanzi todos os dias.",
+      "is_active": false,
       "tokens": [
         "我",
         "每",
@@ -2382,14 +2575,15 @@
         "都",
         "练习",
         "汉字"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "我想去，可是我今天很忙。",
       "id": "178c3624-7968-4aca-8cff-35fa1fb98daa",
-      "meaning": "Eu quero ir, mas hoje estou muito ocupada.",
+      "hanzi": "我想去，可是我今天很忙。",
       "pinyin": "Wǒ xiǎng qù, kěshì wǒ jīntiān hěn máng.",
+      "meaning": "Eu quero ir, mas hoje estou muito ocupada.",
+      "is_active": false,
       "tokens": [
         "我",
         "想",
@@ -2399,21 +2593,2591 @@
         "今天",
         "很",
         "忙"
-      ]
+      ],
+      "category": "Frases"
     },
     {
-      "category": "Frases",
-      "hanzi": "他十点钟才起床。",
       "id": "7226a775-f6d0-4068-ac62-1d008288d670",
-      "meaning": "Ele só se levantou às dez horas.",
+      "hanzi": "他十点钟才起床。",
       "pinyin": "Tā shí diǎnzhōng cái qǐchuáng.",
+      "meaning": "Ele só se levantou às dez horas.",
+      "is_active": false,
       "tokens": [
         "他",
         "十",
         "点钟",
         "才",
         "起床"
-      ]
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "0136774c-b434-4668-b251-3f7cb93a9966",
+      "hanzi": "这儿很方便，也很合适。",
+      "pinyin": "Zhèr hěn fāngbiàn, yě hěn héshì.",
+      "meaning": "Aqui é muito prático e também muito adequado.",
+      "is_active": false,
+      "tokens": [
+        "这儿",
+        "很",
+        "方便",
+        "也",
+        "很",
+        "合适"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "160b6f88-fa49-43c4-81a5-81e6dfbce7af",
+      "hanzi": "星期三上课的时候，老师常常问问题。",
+      "pinyin": "Xīngqīsān shàngkè de shíhou, lǎoshī chángcháng wèn wèntí.",
+      "meaning": "Na aula de quarta-feira, a professora sempre faz perguntas.",
+      "is_active": false,
+      "tokens": [
+        "星期三",
+        "上课",
+        "的",
+        "时候",
+        "老师",
+        "常常",
+        "问",
+        "问题"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "1932d3d6-b24c-4c64-a5d9-03185bbcbb2d",
+      "hanzi": "医生说我的病不难。",
+      "pinyin": "Yīshēng shuō wǒ de bìng bù nán.",
+      "meaning": "O médico disse que a minha doença não é difícil (de tratar).",
+      "is_active": false,
+      "tokens": [
+        "医生",
+        "说",
+        "我",
+        "的",
+        "病",
+        "不",
+        "难"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "24ed2065-d749-4bb4-944e-c31b8b74b435",
+      "hanzi": "你在哪个学校学习？",
+      "pinyin": "Nǐ zài nǎge xuéxiào xuéxí?",
+      "meaning": "Em qual escola você estuda?",
+      "is_active": false,
+      "tokens": [
+        "你",
+        "在",
+        "哪",
+        "个",
+        "学校",
+        "学习"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "299fa83e-4dd0-4247-87e8-1aba56d28019",
+      "hanzi": "商店九点钟开，快来吧！",
+      "pinyin": "Shāngdiàn jiǔ diǎnzhōng kāi, kuài lái ba!",
+      "meaning": "A loja abre às nove horas, venha rápido!",
+      "is_active": false,
+      "tokens": [
+        "商店",
+        "九",
+        "点钟",
+        "开",
+        "快",
+        "来",
+        "吧"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "46538cf0-327c-472c-8823-1c99fe3f1405",
+      "hanzi": "早上我吃面包和鸭蛋，我的杯子很大。",
+      "pinyin": "Zǎoshang wǒ chī miànbāo hé yādàn, wǒ de bēizi hěn dà.",
+      "meaning": "De manhã eu como pão e ovo de pata; a minha caneca é grande.",
+      "is_active": false,
+      "tokens": [
+        "早上",
+        "我",
+        "吃",
+        "面包",
+        "和",
+        "鸭蛋",
+        "我",
+        "的",
+        "杯子",
+        "很",
+        "大"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "5366994b-a64f-4c16-9322-970974b2472c",
+      "hanzi": "我属牛。",
+      "pinyin": "Wǒ shǔ niú.",
+      "meaning": "Eu sou do signo do boi.",
+      "is_active": false,
+      "tokens": [
+        "我",
+        "属",
+        "牛"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "55efcef6-4f14-47f9-a7f7-4fb6db4ae141",
+      "hanzi": "亲爱的妈妈，我很想你！",
+      "pinyin": "Qīn'ài de māma, wǒ hěn xiǎng nǐ!",
+      "meaning": "Querida mamãe, sinto muita saudade de você!",
+      "is_active": false,
+      "tokens": [
+        "亲爱",
+        "的",
+        "妈妈",
+        "我",
+        "很",
+        "想",
+        "你"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "56ca7578-2420-4770-8caa-e330ad2a804c",
+      "hanzi": "你听，他在唱歌。",
+      "pinyin": "Nǐ tīng, tā zài chànggē.",
+      "meaning": "Escuta, ele está cantando.",
+      "is_active": false,
+      "tokens": [
+        "你",
+        "听",
+        "他",
+        "在",
+        "唱歌"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "5c4c0ee8-0747-4d09-a0e9-6d94acd96369",
+      "hanzi": "租房公司可能能帮助你。",
+      "pinyin": "Zūfáng gōngsī kěnéng néng bāngzhù nǐ.",
+      "meaning": "A imobiliária talvez possa te ajudar.",
+      "is_active": false,
+      "tokens": [
+        "租房公司",
+        "可能",
+        "能",
+        "帮助",
+        "你"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "5fe70acf-c418-487b-a6a6-3ff3a3a81292",
+      "hanzi": "这个电影很有意思。",
+      "pinyin": "Zhège diànyǐng hěn yǒu yìsi.",
+      "meaning": "Este filme é muito interessante.",
+      "is_active": false,
+      "tokens": [
+        "这",
+        "个",
+        "电影",
+        "很",
+        "有意思"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "78c700ea-41c9-4bb7-9998-49bdd3b89660",
+      "hanzi": "我一步一步学习汉语。",
+      "pinyin": "Wǒ yí bù yí bù xuéxí Hànyǔ.",
+      "meaning": "Eu estudo chinês passo a passo.",
+      "is_active": false,
+      "tokens": [
+        "我",
+        "一",
+        "步",
+        "一",
+        "步",
+        "学习",
+        "汉语"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "7ba0e446-5b4c-4c51-8d84-b3c16ebdab94",
+      "hanzi": "喂，你好！我想找经理。",
+      "pinyin": "Wèi, nǐ hǎo! Wǒ xiǎng zhǎo jīnglǐ.",
+      "meaning": "Alô, oi! Quero falar com (procuro) o gerente.",
+      "is_active": false,
+      "tokens": [
+        "喂",
+        "你",
+        "好",
+        "我",
+        "想",
+        "找",
+        "经理"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "7eb60fa9-6da1-486b-8153-49503463c33d",
+      "hanzi": "这个外语课很有意思。",
+      "pinyin": "Zhège wàiyǔ kè hěn yǒu yìsi.",
+      "meaning": "Esta aula de língua estrangeira é muito interessante.",
+      "is_active": false,
+      "tokens": [
+        "这",
+        "个",
+        "外语",
+        "课",
+        "很",
+        "有意思"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "8330cacc-0929-4413-9498-c5dafbf401e9",
+      "hanzi": "我会说一点儿汉语，我很快乐。",
+      "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ, wǒ hěn kuàilè.",
+      "meaning": "Eu sei falar um pouco de chinês, estou muito feliz.",
+      "is_active": false,
+      "tokens": [
+        "我",
+        "会",
+        "说",
+        "一点儿",
+        "汉语",
+        "我",
+        "很",
+        "快乐"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "870a0d31-2cf2-4ca1-b405-32749ff71809",
+      "hanzi": "你的电话是多少？",
+      "pinyin": "Nǐ de diànhuà shì duōshao?",
+      "meaning": "Qual é o seu telefone?",
+      "is_active": false,
+      "tokens": [
+        "你",
+        "的",
+        "电话",
+        "是",
+        "多少"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "8939c2b6-f066-4104-8ac7-b128f8565fec",
+      "hanzi": "这件事儿怎么办？",
+      "pinyin": "Zhè jiàn shìr zěnme bàn?",
+      "meaning": "Como resolver esse assunto?",
+      "is_active": false,
+      "tokens": [
+        "这",
+        "件",
+        "事儿",
+        "怎么",
+        "办"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "9aa7b1e4-0652-4e3a-8f04-c743493ab562",
+      "hanzi": "这家酒店很有名，也有西餐。",
+      "pinyin": "Zhè jiā jiǔdiàn hěn yǒumíng, yě yǒu xīcān.",
+      "meaning": "Este hotel é muito famoso e também tem comida ocidental.",
+      "is_active": false,
+      "tokens": [
+        "这",
+        "家",
+        "酒店",
+        "很",
+        "有名",
+        "也",
+        "有",
+        "西餐"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "a2dabd99-6632-4a44-b15d-3519717d4306",
+      "hanzi": "我每天七点钟起床。",
+      "pinyin": "Wǒ měi tiān qī diǎnzhōng qǐchuáng.",
+      "meaning": "Eu acordo todo dia às sete horas.",
+      "is_active": false,
+      "tokens": [
+        "我",
+        "每",
+        "天",
+        "七",
+        "点钟",
+        "起床"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "a426f89e-0398-40eb-a83f-85f3247b16aa",
+      "hanzi": "我的钱很少，我要一个热狗。",
+      "pinyin": "Wǒ de qián hěn shǎo, wǒ yào yí ge règǒu.",
+      "meaning": "Tenho pouco dinheiro, quero um cachorro-quente.",
+      "is_active": false,
+      "tokens": [
+        "我",
+        "的",
+        "钱",
+        "很",
+        "少",
+        "我",
+        "要",
+        "一",
+        "个",
+        "热狗"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "a43c8440-1438-4280-ade1-bb1ea0ef5485",
+      "hanzi": "去年他没回信。",
+      "pinyin": "Qùnián tā méi huíxìn.",
+      "meaning": "No ano passado ele não respondeu.",
+      "is_active": false,
+      "tokens": [
+        "去年",
+        "他",
+        "没",
+        "回信"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "ae1bb9b0-09fa-4d9a-85bd-2fad40b2907d",
+      "hanzi": "真巧！我也在这儿。",
+      "pinyin": "Zhēn qiǎo! Wǒ yě zài zhèr.",
+      "meaning": "Que coincidência! Eu também estou aqui.",
+      "is_active": false,
+      "tokens": [
+        "真",
+        "巧",
+        "我",
+        "也",
+        "在",
+        "这儿"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "bf04049b-358e-4f6e-841d-48c7bdf9c269",
+      "hanzi": "我让他给我打电话。",
+      "pinyin": "Wǒ ràng tā gěi wǒ dǎ diànhuà.",
+      "meaning": "Pedi para ele me telefonar.",
+      "is_active": false,
+      "tokens": [
+        "我",
+        "让",
+        "他",
+        "给",
+        "我",
+        "打电话"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "c0087ace-7564-4713-8774-5b04643e6f80",
+      "hanzi": "我得告诉你一件事儿。",
+      "pinyin": "Wǒ děi gàosu nǐ yí jiàn shìr.",
+      "meaning": "Eu tenho que te contar uma coisa.",
+      "is_active": false,
+      "tokens": [
+        "我",
+        "得",
+        "告诉",
+        "你",
+        "一",
+        "件",
+        "事儿"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "c217b6ad-e09d-4ca4-ac8b-e572d929bfd7",
+      "hanzi": "我们过去吧。",
+      "pinyin": "Wǒmen guòqù ba.",
+      "meaning": "Vamos até lá.",
+      "is_active": false,
+      "tokens": [
+        "我",
+        "们",
+        "过去",
+        "吧"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "ce4aebf3-47b7-4ed1-83e8-9023cf4c2649",
+      "hanzi": "听说那个姑娘很热心。",
+      "pinyin": "Tīngshuō nàge gūniang hěn rèxīn.",
+      "meaning": "Ouvi dizer que aquela moça é muito prestativa.",
+      "is_active": false,
+      "tokens": [
+        "听说",
+        "那",
+        "个",
+        "姑娘",
+        "很",
+        "热心"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "dab73d19-5f0c-4310-9257-2cf64310a4e4",
+      "hanzi": "我想租一套新房子，有两间卧室、一个客厅和厨房。",
+      "pinyin": "Wǒ xiǎng zū yí tào xīn fángzi, yǒu liǎng jiān wòshì, yí ge kètīng hé chúfáng.",
+      "meaning": "Quero alugar um apartamento novo, com dois quartos, uma sala e cozinha.",
+      "is_active": false,
+      "tokens": [
+        "我",
+        "想",
+        "租",
+        "一",
+        "套",
+        "新",
+        "房子",
+        "有",
+        "两",
+        "间",
+        "卧室",
+        "一",
+        "个",
+        "客厅",
+        "和",
+        "厨房"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "e854ba39-6d93-4993-bf20-40eb199099cc",
+      "hanzi": "今年四月我常常感冒。",
+      "pinyin": "Jīnnián sìyuè wǒ chángcháng gǎnmào.",
+      "meaning": "Em abril deste ano eu ficava resfriada com frequência.",
+      "is_active": false,
+      "tokens": [
+        "今年",
+        "四月",
+        "我",
+        "常常",
+        "感冒"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "ec942e67-fe60-405f-9b95-30cbde0559de",
+      "hanzi": "这个包是红的。",
+      "pinyin": "Zhège bāo shì hóng de.",
+      "meaning": "Esta bolsa é vermelha.",
+      "is_active": false,
+      "tokens": [
+        "这",
+        "个",
+        "包",
+        "是",
+        "红",
+        "的"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "ecc4dda0-e676-417d-8789-860759d345c7",
+      "hanzi": "房租包括水电费。",
+      "pinyin": "Fángzū bāokuò shuǐdiànfèi.",
+      "meaning": "O aluguel inclui água e luz.",
+      "is_active": false,
+      "tokens": [
+        "房租",
+        "包括",
+        "水电费"
+      ],
+      "category": "Frases"
+    },
+    {
+      "id": "4075b966-41ef-534d-9b13-dfd86209fc69",
+      "category": "Frases",
+      "hanzi": "你好，你叫什么名字？请问，你贵姓？她是谁？她姓什么？",
+      "pinyin": "Nǐ hǎo, nǐ jiào shénme míngzi? Qǐngwèn, nǐ guìxìng? Tā shì shéi? Tā xìng shénme?",
+      "meaning": "Olá, como você se chama? Com licença, qual é seu sobrenome? Quem é ela? Qual é o sobrenome dela?",
+      "tokens": [
+        "你",
+        "好",
+        "你",
+        "叫",
+        "什么",
+        "名字",
+        "请问",
+        "你",
+        "贵姓",
+        "她",
+        "是",
+        "谁",
+        "她",
+        "姓",
+        "什么"
+      ],
+      "sourceIds": [
+        "9d1fcd3e-a932-4511-a5c9-1dbfe2ad697e",
+        "735095e0-145a-496b-a9e4-6831fa4fb808"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "cf1eab50-b383-55ba-9d1c-792f8cace333",
+      "category": "Frases",
+      "hanzi": "我介绍一下，这是我的朋友。认识你很高兴！这是我的名片。",
+      "pinyin": "Wǒ jièshào yíxià, zhè shì wǒ de péngyou. Rènshi nǐ hěn gāoxìng! Zhè shì wǒ de míngpiàn.",
+      "meaning": "Deixa eu apresentar: este é meu amigo. Prazer em conhecer você! Este é meu cartão de visita.",
+      "tokens": [
+        "我",
+        "介绍",
+        "一下",
+        "这",
+        "是",
+        "我",
+        "的",
+        "朋友",
+        "认识",
+        "你",
+        "很",
+        "高兴",
+        "这",
+        "是",
+        "我",
+        "的",
+        "名片"
+      ],
+      "sourceIds": [
+        "bb78e5ae-6d46-4fb3-aa94-bb3c63403fc3",
+        "5b2e88f0-a3b4-4a00-a062-19970064f54a"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "c55fa5dd-3215-56c4-b942-1a8e77b13b33",
+      "category": "Frases",
+      "hanzi": "这位先生是作家，那位小姐是教授。",
+      "pinyin": "Zhè wèi xiānsheng shì zuòjiā, nà wèi xiǎojiě shì jiàoshòu.",
+      "meaning": "Este senhor é escritor, aquela moça é professora universitária.",
+      "tokens": [
+        "这",
+        "位",
+        "先生",
+        "是",
+        "作家",
+        "那",
+        "位",
+        "小姐",
+        "是",
+        "教授"
+      ],
+      "sourceIds": [
+        "b4e9f2b0-f6a1-4701-a3d2-3cf10d442b4c"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "b59798a8-654c-5526-a902-e7b1001a4135",
+      "category": "Frases",
+      "hanzi": "我哥哥是老师，姐姐是记者。我爸爸是律师，妈妈是医生。",
+      "pinyin": "Wǒ gēge shì lǎoshī, jiějie shì jìzhě. Wǒ bàba shì lǜshī, māma shì yīshēng.",
+      "meaning": "Meu irmão mais velho é professor, minha irmã mais velha é jornalista. Meu pai é advogado, minha mãe é médica.",
+      "tokens": [
+        "我",
+        "哥哥",
+        "是",
+        "老师",
+        "姐姐",
+        "是",
+        "记者",
+        "我",
+        "爸爸",
+        "是",
+        "律师",
+        "妈妈",
+        "是",
+        "医生"
+      ],
+      "sourceIds": [
+        "52919cf2-2d83-4902-a5a9-fd51ca33694a",
+        "f4ebd3f7-26e5-4822-85aa-ded8385b550e"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "218d7610-d012-5616-9dab-54d50a41fe59",
+      "category": "Frases",
+      "hanzi": "她弟弟是司机，妹妹是售货员。她男朋友是企业家，很帅。",
+      "pinyin": "Tā dìdi shì sījī, mèimei shì shòuhuòyuán. Tā nánpéngyou shì qǐyèjiā, hěn shuài.",
+      "meaning": "O irmão mais novo dela é motorista, a irmã mais nova é vendedora. O namorado dela é empresário, é muito bonito.",
+      "tokens": [
+        "她",
+        "弟弟",
+        "是",
+        "司机",
+        "妹妹",
+        "是",
+        "售货员",
+        "她",
+        "男朋友",
+        "是",
+        "企业家",
+        "很",
+        "帅"
+      ],
+      "sourceIds": [
+        "3ad2ccd4-f344-4375-a37b-c7725ea73d45",
+        "fb780770-9ae1-4569-bd32-a3154c054cc3"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "d90026ef-930f-549f-be71-e678dfac4e33",
+      "category": "Frases",
+      "hanzi": "我有一个儿子和两个女儿，孩子们很可爱。",
+      "pinyin": "Wǒ yǒu yí ge érzi hé liǎng ge nǚ'ér, háizimen hěn kě'ài.",
+      "meaning": "Tenho um filho e duas filhas, as crianças são muito fofas.",
+      "tokens": [
+        "我",
+        "有",
+        "一",
+        "个",
+        "儿子",
+        "和",
+        "两",
+        "个",
+        "女儿",
+        "孩子",
+        "们",
+        "很",
+        "可爱"
+      ],
+      "sourceIds": [
+        "68a79451-2648-4c72-8f63-767156d34238"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "69c07dfe-0359-5a56-a771-8bf7dfd31704",
+      "category": "Frases",
+      "hanzi": "他的孙子、孙女、外孙和外孙女都在家。爷爷奶奶、外公外婆都很好，兄弟姐妹聚会。",
+      "pinyin": "Tā de sūnzi, sūnnǚ, wàisūn hé wàisūnnǚ dōu zài jiā. Yéye nǎinai, wàigōng wàipó dōu hěn hǎo, xiōngdì jiěmèi jùhuì.",
+      "meaning": "Os netos e netas dele, pelos filhos e pelas filhas, estão todos em casa. Os avós paternos e maternos estão todos bem, e os irmãos se reúnem.",
+      "tokens": [
+        "他",
+        "的",
+        "孙子",
+        "孙女",
+        "外孙",
+        "和",
+        "外孙女",
+        "都",
+        "在",
+        "家",
+        "爷爷",
+        "奶奶",
+        "外公",
+        "外婆",
+        "都",
+        "很",
+        "好",
+        "兄弟姐妹",
+        "聚会"
+      ],
+      "sourceIds": [
+        "cbf7b878-71e3-48d1-8d7c-322d5bc8d40f",
+        "1e378cfc-cd22-49b5-90c4-7eec06bdc53c"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "a1d65c20-7041-56a2-9efb-15a654b0d31b",
+      "category": "Frases",
+      "hanzi": "我家有五口人：爸爸、妈妈、哥哥、妹妹和我。",
+      "pinyin": "Wǒ jiā yǒu wǔ kǒu rén: bàba, māma, gēge, mèimei hé wǒ.",
+      "meaning": "Na minha família somos cinco pessoas: papai, mamãe, irmão mais velho, irmã mais nova e eu.",
+      "tokens": [
+        "我",
+        "家",
+        "有",
+        "五",
+        "口",
+        "人",
+        "爸爸",
+        "妈妈",
+        "哥哥",
+        "妹妹",
+        "和",
+        "我"
+      ],
+      "sourceIds": [
+        "2a07ff84-9001-4529-b1ab-15e1cd3ce942"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "301572c5-9a10-58ef-a014-d8f9d9763d77",
+      "category": "Frases",
+      "hanzi": "一月、二月、五月很热，六月、七月、八月很冷。今年四月我常常感冒。今天天气怎么样？很冷。",
+      "pinyin": "Yīyuè, èryuè, wǔyuè hěn rè, liùyuè, qīyuè, bāyuè hěn lěng. Jīnnián sìyuè wǒ chángcháng gǎnmào. Jīntiān tiānqì zěnmeyàng? Hěn lěng.",
+      "meaning": "Janeiro, fevereiro e maio são quentes; junho, julho e agosto são frios. Em abril deste ano eu ficava resfriada com frequência. Como está o tempo hoje? Muito frio.",
+      "tokens": [
+        "一月",
+        "二月",
+        "五月",
+        "很",
+        "热",
+        "六月",
+        "七月",
+        "八月",
+        "很",
+        "冷",
+        "今年",
+        "四月",
+        "我",
+        "常常",
+        "感冒",
+        "今天",
+        "天气",
+        "怎么样",
+        "很",
+        "冷"
+      ],
+      "sourceIds": [
+        "8b8a0b13-ebf6-4020-a804-e9f051edf6e5",
+        "e854ba39-6d93-4993-bf20-40eb199099cc",
+        "193e49cc-bdb2-4ae0-bb51-336a00ad10d2"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "82cc9af4-777e-5ae3-aed8-9dd77da26c81",
+      "category": "Frases",
+      "hanzi": "九月、十月、十一月、十二月我都去中国。在中国生活很有意思。",
+      "pinyin": "Jiǔyuè, shíyuè, shíyīyuè, shí'èryuè wǒ dōu qù Zhōngguó. Zài Zhōngguó shēnghuó hěn yǒu yìsi.",
+      "meaning": "Em setembro, outubro, novembro e dezembro eu vou para a China. Viver na China é muito interessante.",
+      "tokens": [
+        "九月",
+        "十月",
+        "十一月",
+        "十二月",
+        "我",
+        "都",
+        "去",
+        "中国",
+        "在",
+        "中国",
+        "生活",
+        "很",
+        "有意思"
+      ],
+      "sourceIds": [
+        "938d641d-985d-44d8-8e5e-ce7c045f38cd",
+        "bec3e518-f85e-4c4e-8638-c4c3efc60db9"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "e4d0c1a2-7dc7-5179-b8c5-652f431bcba9",
+      "category": "Frases",
+      "hanzi": "我一九九八年三月十四号出生。我属牛。",
+      "pinyin": "Wǒ yī jiǔ jiǔ bā nián sānyuè shísì hào chūshēng. Wǒ shǔ niú.",
+      "meaning": "Nasci em 14 de março de 1998. Eu sou do signo do boi.",
+      "tokens": [
+        "我",
+        "一九九八",
+        "年",
+        "三月",
+        "十四",
+        "号",
+        "出生",
+        "我",
+        "属",
+        "牛"
+      ],
+      "sourceIds": [
+        "14e5a9da-33b6-47c1-8ec1-d5f572333e0e",
+        "5366994b-a64f-4c16-9322-970974b2472c"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "f671fa05-1f0e-5192-a8e1-c8bf7d6ed2fd",
+      "category": "Frases",
+      "hanzi": "你几岁？我六岁，我属狗。你多大岁数？我七十九岁。",
+      "pinyin": "Nǐ jǐ suì? Wǒ liù suì, wǒ shǔ gǒu. Nǐ duō dà suìshu? Wǒ qīshíjiǔ suì.",
+      "meaning": "Quantos anos você tem? Tenho seis, sou do signo do cão. Qual a sua idade? Tenho setenta e nove anos.",
+      "tokens": [
+        "你",
+        "几",
+        "岁",
+        "我",
+        "六",
+        "岁",
+        "我",
+        "属",
+        "狗",
+        "你",
+        "多大",
+        "岁数",
+        "我",
+        "七十九",
+        "岁"
+      ],
+      "sourceIds": [
+        "a5d65565-1767-4e9c-baa6-5693173fdea9",
+        "a22276f2-9aec-452a-9ab0-34ecc00dd1b9"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "190f0b73-19ec-5e5e-953e-87333e3f4913",
+      "category": "Frases",
+      "hanzi": "你的生日是什么时候？我明天过生日。祝你生日快乐！这是送给你的礼物。",
+      "pinyin": "Nǐ de shēngrì shì shénme shíhou? Wǒ míngtiān guò shēngrì. Zhù nǐ shēngrì kuàilè! Zhè shì sòng gěi nǐ de lǐwù.",
+      "meaning": "Quando é seu aniversário? Amanhã eu comemoro meu aniversário. Feliz aniversário! Este é o presente para você.",
+      "tokens": [
+        "你",
+        "的",
+        "生日",
+        "是",
+        "什么时候",
+        "我",
+        "明天",
+        "过",
+        "生日",
+        "祝你生日快乐",
+        "这",
+        "是",
+        "送",
+        "给",
+        "你",
+        "的",
+        "礼物"
+      ],
+      "sourceIds": [
+        "6066f425-1d19-4a0c-bce4-126e83a145c0",
+        "916887ff-cf14-4ff3-a317-a8d2836d8c5c",
+        "9ec96f06-4a1b-4658-bd06-8fc23a4c1749"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "7dd97d90-2785-5600-b912-962a2bfeff61",
+      "category": "Frases",
+      "hanzi": "祝贺你！你的中文真好啊！",
+      "pinyin": "Zhùhè nǐ! Nǐ de Zhōngwén zhēn hǎo a!",
+      "meaning": "Parabéns! Seu chinês é muito bom!",
+      "tokens": [
+        "祝贺",
+        "你",
+        "你",
+        "的",
+        "中文",
+        "真",
+        "好",
+        "啊"
+      ],
+      "sourceIds": [
+        "ddecd9d0-4acb-4093-9003-a92fbcf583cc"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "0eb6b8d0-7691-5ba6-bb97-be3041653c3f",
+      "category": "Frases",
+      "hanzi": "一个星期有七天。星期一、星期二、星期四、星期五、星期六我都很忙，星期天不忙。",
+      "pinyin": "Yí ge xīngqī yǒu qī tiān. Xīngqīyī, xīngqīèr, xīngqīsì, xīngqīwǔ, xīngqīliù wǒ dōu hěn máng, xīngqītiān bù máng.",
+      "meaning": "Uma semana tem sete dias. Segunda, terça, quinta, sexta e sábado estou ocupada; domingo não.",
+      "tokens": [
+        "一",
+        "个",
+        "星期",
+        "有",
+        "七",
+        "天",
+        "星期一",
+        "星期二",
+        "星期四",
+        "星期五",
+        "星期六",
+        "我",
+        "都",
+        "很",
+        "忙",
+        "星期天",
+        "不",
+        "忙"
+      ],
+      "sourceIds": [
+        "840879ad-2ce8-4785-9132-2f4707b2d077"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "cd811602-40f9-5abd-bed6-68dbd552d59a",
+      "category": "Frases",
+      "hanzi": "昨天是星期日，明天是星期二。星期三上课的时候，老师常常问问题。一百多个学生参加聚会。",
+      "pinyin": "Zuótiān shì xīngqīrì, míngtiān shì xīngqī'èr. Xīngqīsān shàngkè de shíhou, lǎoshī chángcháng wèn wèntí. Yìbǎi duō ge xuésheng cānjiā jùhuì.",
+      "meaning": "Ontem foi domingo, amanhã é terça-feira. Na aula de quarta-feira, a professora sempre faz perguntas. Mais de cem estudantes participam da festa.",
+      "tokens": [
+        "昨天",
+        "是",
+        "星期日",
+        "明天",
+        "是",
+        "星期二",
+        "星期三",
+        "上课",
+        "的",
+        "时候",
+        "老师",
+        "常常",
+        "问",
+        "问题",
+        "一百多个",
+        "学生",
+        "参加",
+        "聚会"
+      ],
+      "sourceIds": [
+        "74949502-7220-469d-b12a-4232080ecf2a",
+        "160b6f88-fa49-43c4-81a5-81e6dfbce7af",
+        "ba7386e2-02fb-40f9-b215-875ca4e4b999"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "6efae7b7-0f92-566a-962d-c90e6616e560",
+      "category": "Frases",
+      "hanzi": "我上午九点钟上课，中午十二点钟吃饭。下午两点钟我回宿舍睡觉。",
+      "pinyin": "Wǒ shàngwǔ jiǔ diǎnzhōng shàngkè, zhōngwǔ shíèr diǎnzhōng chīfàn. Xiàwǔ liǎng diǎnzhōng wǒ huí sùshè shuìjiào.",
+      "meaning": "Tenho aula às nove da manhã e como ao meio-dia. Às duas da tarde, volto ao dormitório para dormir.",
+      "tokens": [
+        "我",
+        "上午",
+        "九",
+        "点钟",
+        "上课",
+        "中午",
+        "十二",
+        "点钟",
+        "吃饭",
+        "下午",
+        "两",
+        "点钟",
+        "我",
+        "回",
+        "宿舍",
+        "睡觉"
+      ],
+      "sourceIds": [
+        "a534ba1d-5c60-4877-af20-bbf897b57b47",
+        "c23300d7-81da-49a6-85ed-e070eca7c037"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "4abe92f0-7301-5c98-a2c6-7f0332caf5ef",
+      "category": "Frases",
+      "hanzi": "请问，你几点钟起床？我晚上十点钟睡，早上六点钟起床。",
+      "pinyin": "Qǐngwèn, nǐ jǐ diǎnzhōng qǐchuáng? Wǒ wǎnshang shí diǎnzhōng shuì, zǎoshang liù diǎnzhōng qǐchuáng.",
+      "meaning": "Com licença, a que horas você acorda? Durmo às dez da noite e me levanto às seis da manhã.",
+      "tokens": [
+        "请问",
+        "你",
+        "几",
+        "点钟",
+        "起床",
+        "我",
+        "晚上",
+        "十",
+        "点钟",
+        "睡",
+        "早上",
+        "六",
+        "点钟",
+        "起床"
+      ],
+      "sourceIds": [
+        "b642cc7a-4d43-4627-b263-08d39e1d5df9",
+        "d6295123-370b-4199-96f4-f71b25b74a0b"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "8a19e6bd-8ed1-554d-a1c8-4c1bdddbdc7c",
+      "category": "Frases",
+      "hanzi": "他十点钟才起床。我每天七点钟起床。你什么时候来？我下午两点钟到。",
+      "pinyin": "Tā shí diǎnzhōng cái qǐchuáng. Wǒ měi tiān qī diǎnzhōng qǐchuáng. Nǐ shénme shíhou lái? Wǒ xiàwǔ liǎng diǎnzhōng dào.",
+      "meaning": "Ele só se levantou às dez horas. Eu acordo todo dia às sete horas. Quando você vem? Chego às duas da tarde.",
+      "tokens": [
+        "他",
+        "十",
+        "点钟",
+        "才",
+        "起床",
+        "我",
+        "每",
+        "天",
+        "七",
+        "点钟",
+        "起床",
+        "你",
+        "什么时候",
+        "来",
+        "我",
+        "下午",
+        "两",
+        "点钟",
+        "到"
+      ],
+      "sourceIds": [
+        "7226a775-f6d0-4068-ac62-1d008288d670",
+        "a2dabd99-6632-4a44-b15d-3519717d4306",
+        "96b8766f-a9ab-4c0a-bfb9-e79596a45321"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "e618bfc6-1b4d-52a1-94d0-4d9a9396f20d",
+      "category": "Frases",
+      "hanzi": "现在几点钟？差一刻八点钟。很晚，我要回家。",
+      "pinyin": "Xiànzài jǐ diǎnzhōng? Chà yí kè bā diǎnzhōng. Hěn wǎn, wǒ yào huí jiā.",
+      "meaning": "Que horas são agora? Quinze para as oito. Está tarde, preciso voltar para casa.",
+      "tokens": [
+        "现在",
+        "几",
+        "点钟",
+        "差",
+        "一",
+        "刻",
+        "八",
+        "点钟",
+        "很",
+        "晚",
+        "我",
+        "要",
+        "回",
+        "家"
+      ],
+      "sourceIds": [
+        "b244aa7d-719e-4199-9270-5a06442e41f8",
+        "ee57cff9-daed-470a-8516-bee0316a8582"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "5f9e2b51-4f1b-55ad-b35c-d98b237b2d7a",
+      "category": "Frases",
+      "hanzi": "我想去，可是今天很忙，因为我要上课。明天有时间。",
+      "pinyin": "Wǒ xiǎng qù, kěshì jīntiān hěn máng, yīnwèi wǒ yào shàngkè. Míngtiān yǒu shíjiān.",
+      "meaning": "Quero ir, mas hoje estou ocupada porque tenho aula. Amanhã tenho tempo.",
+      "tokens": [
+        "我",
+        "想",
+        "去",
+        "可是",
+        "今天",
+        "很",
+        "忙",
+        "因为",
+        "我",
+        "要",
+        "上课",
+        "明天",
+        "有",
+        "时间"
+      ],
+      "sourceIds": [
+        "e97b5a5e-1dcd-4f71-87a7-cf1e67c5bb41",
+        "178c3624-7968-4aca-8cff-35fa1fb98daa"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "bccc2850-5f30-50f5-955e-998d7b17dc00",
+      "category": "Frases",
+      "hanzi": "我们在学校学习，老师教我们写汉字。老师很有耐心。",
+      "pinyin": "Wǒmen zài xuéxiào xuéxí, lǎoshī jiāo wǒmen xiě Hànzì. Lǎoshī hěn yǒu nàixīn.",
+      "meaning": "Estudamos na escola, a professora nos ensina a escrever caracteres. A professora tem muita paciência.",
+      "tokens": [
+        "我",
+        "们",
+        "在",
+        "学校",
+        "学习",
+        "老师",
+        "教",
+        "我",
+        "们",
+        "写",
+        "汉字",
+        "老师",
+        "很",
+        "有",
+        "耐心"
+      ],
+      "sourceIds": [
+        "9a8e5de5-d73f-4e70-9b24-83cecf19378b",
+        "f22d524a-b77a-4a71-9314-333b770ac3fb"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "0e8fd894-a034-54a0-8947-f3df8f527d14",
+      "category": "Frases",
+      "hanzi": "学中文容易不容易？不太容易。语言很有意思，汉字也不难。",
+      "pinyin": "Xué Zhōngwén róngyì bù róngyì? Bú tài róngyì. Yǔyán hěn yǒu yìsi, Hànzì yě bù nán.",
+      "meaning": "Aprender chinês é fácil? Não é muito fácil. Idiomas são interessantes, os caracteres também não são difíceis.",
+      "tokens": [
+        "学",
+        "中文",
+        "容易",
+        "不",
+        "容易",
+        "不",
+        "太",
+        "容易",
+        "语言",
+        "很",
+        "有意思",
+        "汉字",
+        "也",
+        "不",
+        "难"
+      ],
+      "sourceIds": [
+        "593c2425-21c0-4b02-b03a-013f60d76ffc",
+        "432d6f8a-3b0e-4b96-84e9-917be7e21dd2"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "3c9d0a0c-5bbf-5321-8007-305f81822534",
+      "category": "Frases",
+      "hanzi": "你读一遍，再回答问题。第一个问题是这个，第二个呢？",
+      "pinyin": "Nǐ dú yí biàn, zài huídá wèntí. Dì yī ge wèntí shì zhège, dì èr ge ne?",
+      "meaning": "Leia uma vez e depois responda à pergunta. A primeira pergunta é esta, e a segunda?",
+      "tokens": [
+        "你",
+        "读",
+        "一",
+        "遍",
+        "再",
+        "回答",
+        "问题",
+        "第",
+        "一",
+        "个",
+        "问题",
+        "是",
+        "这",
+        "个",
+        "第",
+        "二",
+        "个",
+        "呢"
+      ],
+      "sourceIds": [
+        "18741e74-c0ff-452e-b255-e1c3bf957cc7",
+        "29067d22-d027-4613-9b8f-787f47705ae4"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "aae3f9d5-f88b-5ddc-9892-9a116038fbf2",
+      "category": "Frases",
+      "hanzi": "我的专业是英语，他是中文系的。这个外语课很有意思。我在公司工作，你做什么工作？",
+      "pinyin": "Wǒ de zhuānyè shì Yīngyǔ, tā shì Zhōngwén xì de. Zhège wàiyǔ kè hěn yǒu yìsi. Wǒ zài gōngsī gōngzuò, nǐ zuò shénme gōngzuò?",
+      "meaning": "Minha área é inglês, ele é do departamento de chinês. Esta aula de língua estrangeira é muito interessante. Trabalho numa empresa, e você, trabalha com quê?",
+      "tokens": [
+        "我",
+        "的",
+        "专业",
+        "是",
+        "英语",
+        "他",
+        "是",
+        "中文",
+        "系",
+        "的",
+        "这",
+        "个",
+        "外语",
+        "课",
+        "很",
+        "有意思",
+        "我",
+        "在",
+        "公司",
+        "工作",
+        "你",
+        "做",
+        "什么",
+        "工作"
+      ],
+      "sourceIds": [
+        "a28bd0a7-8353-4e49-b3c9-730d18422543",
+        "7eb60fa9-6da1-486b-8153-49503463c33d",
+        "e847a36f-5648-4bea-8e0a-e257ea390a3d"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "3120a3c7-5d1c-59d9-880f-d198ff0b4340",
+      "category": "Frases",
+      "hanzi": "我每天都练习汉字。我一步一步学习汉语。你在哪个学校学习？",
+      "pinyin": "Wǒ měitiān dōu liànxí Hànzì. Wǒ yí bù yí bù xuéxí Hànyǔ. Nǐ zài nǎge xuéxiào xuéxí?",
+      "meaning": "Eu pratico hanzi todos os dias. Eu estudo chinês passo a passo. Em qual escola você estuda?",
+      "tokens": [
+        "我",
+        "每",
+        "天",
+        "都",
+        "练习",
+        "汉字",
+        "我",
+        "一",
+        "步",
+        "一",
+        "步",
+        "学习",
+        "汉语",
+        "你",
+        "在",
+        "哪",
+        "个",
+        "学校",
+        "学习"
+      ],
+      "sourceIds": [
+        "46966840-423d-4d8a-bce9-be30cdf71d42",
+        "78c700ea-41c9-4bb7-9998-49bdd3b89660",
+        "24ed2065-d749-4bb4-944e-c31b8b74b435"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "9605a491-58ed-5c16-b2a7-90331ff507ed",
+      "category": "Frases",
+      "hanzi": "我会说一点儿汉语，我很快乐。",
+      "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ, wǒ hěn kuàilè.",
+      "meaning": "Eu sei falar um pouco de chinês, estou muito feliz.",
+      "tokens": [
+        "我",
+        "会",
+        "说",
+        "一点儿",
+        "汉语",
+        "我",
+        "很",
+        "快乐"
+      ],
+      "sourceIds": [
+        "8330cacc-0929-4413-9498-c5dafbf401e9"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "48ce9551-03dd-51bd-9fb8-a1b943801fec",
+      "category": "Frases",
+      "hanzi": "我喜欢唱歌、跳舞，也喜欢听音乐。你听，他在唱歌。",
+      "pinyin": "Wǒ xǐhuan chànggē, tiàowǔ, yě xǐhuan tīng yīnyuè. Nǐ tīng, tā zài chànggē.",
+      "meaning": "Gosto de cantar, dançar e também de ouvir música. Escuta, ele está cantando.",
+      "tokens": [
+        "我",
+        "喜欢",
+        "唱歌",
+        "跳舞",
+        "也",
+        "喜欢",
+        "听音乐",
+        "你",
+        "听",
+        "他",
+        "在",
+        "唱歌"
+      ],
+      "sourceIds": [
+        "f18ed9a7-9970-404c-836a-91816ce10378",
+        "56ca7578-2420-4770-8caa-e330ad2a804c"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "a893dc5b-df1d-51cd-88b1-3c0288a22d6d",
+      "category": "Frases",
+      "hanzi": "我们晚上去看电影，好不好？这个电影很有意思。他看报纸，我看光盘。",
+      "pinyin": "Wǒmen wǎnshang qù kàn diànyǐng, hǎo bu hǎo? Zhège diànyǐng hěn yǒu yìsi. Tā kàn bàozhǐ, wǒ kàn guāngpán.",
+      "meaning": "Vamos ver um filme à noite, está bem? Este filme é muito interessante. Ele lê o jornal, eu vejo um CD.",
+      "tokens": [
+        "我",
+        "们",
+        "晚上",
+        "去",
+        "看电影",
+        "好",
+        "不",
+        "好",
+        "这",
+        "个",
+        "电影",
+        "很",
+        "有意思",
+        "他",
+        "看",
+        "报纸",
+        "我",
+        "看",
+        "光盘"
+      ],
+      "sourceIds": [
+        "843fb9f1-7605-4274-8271-1fb434457c6a",
+        "5fe70acf-c418-487b-a6a6-3ff3a3a81292",
+        "18a1b979-3c37-41e8-b468-243e3a5d7c04"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "0618d110-2648-5d74-900e-817d2624a3ff",
+      "category": "Frases",
+      "hanzi": "这是我的照片，我们在这儿拍照。我的手机里有一张她的照片，照片里的影很美。",
+      "pinyin": "Zhè shì wǒ de zhàopiàn, wǒmen zài zhèr pāizhào. Wǒ de shǒujī lǐ yǒu yì zhāng tā de zhàopiàn, zhàopiàn lǐ de yǐng hěn měi.",
+      "meaning": "Esta é minha foto, tiramos fotos aqui. No meu celular há uma foto dela; a sombra na foto é bonita.",
+      "tokens": [
+        "这",
+        "是",
+        "我",
+        "的",
+        "照片",
+        "我",
+        "们",
+        "在",
+        "这儿",
+        "拍照",
+        "我",
+        "的",
+        "手机",
+        "里",
+        "有",
+        "一",
+        "张",
+        "她",
+        "的",
+        "照片",
+        "照片",
+        "里",
+        "的",
+        "影",
+        "很",
+        "美"
+      ],
+      "sourceIds": [
+        "2c929a8b-d731-47d1-bc23-9aef7710e2c6",
+        "d41f8fb7-797c-4768-b05c-553c7a66c28c"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "973f2d0f-aa25-54da-98e6-38079c1f5480",
+      "category": "Frases",
+      "hanzi": "我买一支笔、一个本子和一本书。这是我的尺子和橡皮。",
+      "pinyin": "Wǒ mǎi yì zhī bǐ, yí ge běnzi hé yì běn shū. Zhè shì wǒ de chǐzi hé xiàngpí.",
+      "meaning": "Compro uma caneta, um caderno e um livro. Esta é minha régua e minha borracha.",
+      "tokens": [
+        "我",
+        "买",
+        "一",
+        "支",
+        "笔",
+        "一",
+        "个",
+        "本子",
+        "和",
+        "一",
+        "本",
+        "书",
+        "这",
+        "是",
+        "我",
+        "的",
+        "尺子",
+        "和",
+        "橡皮"
+      ],
+      "sourceIds": [
+        "dbbe78bd-8530-40e8-9465-6784fe6471ed",
+        "2eca12d4-000d-4fa1-86fa-8727e6b270fc"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "95eb8263-9316-5958-b7f7-202295b85aea",
+      "category": "Frases",
+      "hanzi": "那个笔袋很小，是我的。那是我的表，很漂亮。嗯，这个很美。",
+      "pinyin": "Nà ge bǐdài hěn xiǎo, shì wǒ de. Nà shì wǒ de biǎo, hěn piàoliang. Ńg, zhège hěn měi.",
+      "meaning": "Aquele estojo é pequeno, é meu. Aquele é meu relógio, muito bonito. Aham, isto é muito bonito.",
+      "tokens": [
+        "那",
+        "个",
+        "笔袋",
+        "很",
+        "小",
+        "是",
+        "我",
+        "的",
+        "那",
+        "是",
+        "我",
+        "的",
+        "表",
+        "很",
+        "漂亮",
+        "嗯",
+        "这",
+        "个",
+        "很",
+        "美"
+      ],
+      "sourceIds": [
+        "84af7d3c-1dfc-4297-b8e7-ac0041999e04",
+        "6fd5cb13-8a97-4417-8a50-8998e791bc01",
+        "77e0d63d-656e-4d0e-92b0-cdadb7262ec5"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "b155386c-03f5-5fcf-827a-d42155ec7003",
+      "category": "Frases",
+      "hanzi": "这家商店的包有很多颜色。这个包是红的。商店九点钟开，快来吧！",
+      "pinyin": "Zhè jiā shāngdiàn de bāo yǒu hěn duō yánsè. Zhège bāo shì hóng de. Shāngdiàn jiǔ diǎnzhōng kāi, kuài lái ba!",
+      "meaning": "As bolsas desta loja têm muitas cores. Esta bolsa é vermelha. A loja abre às nove horas, venha rápido!",
+      "tokens": [
+        "这",
+        "家",
+        "商店",
+        "的",
+        "包",
+        "有",
+        "很",
+        "多",
+        "颜色",
+        "这",
+        "个",
+        "包",
+        "是",
+        "红",
+        "的",
+        "商店",
+        "九",
+        "点钟",
+        "开",
+        "快",
+        "来",
+        "吧"
+      ],
+      "sourceIds": [
+        "335ca943-5a14-42f0-b1af-5869a7f903e7",
+        "ec942e67-fe60-405f-9b95-30cbde0559de",
+        "299fa83e-4dd0-4247-87e8-1aba56d28019"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "03f148ed-80f6-5d90-81dc-33fa51519f81",
+      "category": "Frases",
+      "hanzi": "她在商场买一个很漂亮的包。他卖很多东西。",
+      "pinyin": "Tā zài shāngchǎng mǎi yí ge hěn piàoliang de bāo. Tā mài hěn duō dōngxi.",
+      "meaning": "Ela compra uma bolsa muito bonita no shopping. Ele vende muitas coisas.",
+      "tokens": [
+        "她",
+        "在",
+        "商场",
+        "买",
+        "一",
+        "个",
+        "很",
+        "漂亮",
+        "的",
+        "包",
+        "他",
+        "卖",
+        "很",
+        "多",
+        "东西"
+      ],
+      "sourceIds": [
+        "407c7ad6-fc27-473c-8f00-9e86039acb7b",
+        "0af32b04-5800-47eb-a778-c845e13baf73"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "8454461c-b574-5438-bdf9-a7fef7158ac3",
+      "category": "Frases",
+      "hanzi": "苹果、香蕉、葡萄都很便宜。我要半斤苹果。",
+      "pinyin": "Píngguǒ, xiāngjiāo, pútao dōu hěn piányi. Wǒ yào bàn jīn píngguǒ.",
+      "meaning": "Maçã, banana e uva são todas baratas. Quero meio jin de maçãs.",
+      "tokens": [
+        "苹果",
+        "香蕉",
+        "葡萄",
+        "都",
+        "很",
+        "便宜",
+        "我",
+        "要",
+        "半",
+        "斤",
+        "苹果"
+      ],
+      "sourceIds": [
+        "672cb3f1-5943-4fc6-b559-d5a17508343f",
+        "00a8de55-4c6c-44ba-a1fc-07913624e3a0"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "ed3801ee-f052-5247-8f8c-36a8c826e167",
+      "category": "Frases",
+      "hanzi": "一斤多少钱？两块五毛钱。",
+      "pinyin": "Yì jīn duōshao qián? Liǎng kuài wǔ máo qián.",
+      "meaning": "Quanto custa um jin (500 g)? Dois yuan e cinquenta.",
+      "tokens": [
+        "一",
+        "斤",
+        "多少",
+        "钱",
+        "两块五毛钱"
+      ],
+      "sourceIds": [
+        "de12861b-40b3-4c2e-bec6-8ce93a0466df"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "160cf5c7-767e-57c3-a461-e180f61600fe",
+      "category": "Frases",
+      "hanzi": "一共多少钱？五块钱，不用找钱。太贵了！可以便宜吗？",
+      "pinyin": "Yígòng duōshao qián? Wǔ kuài qián, búyòng zhǎo qián. Tài guì le! Kěyǐ piányi ma?",
+      "meaning": "Quanto é no total? Cinco yuan, não precisa de troco. Está caro demais! Pode fazer mais barato?",
+      "tokens": [
+        "一共",
+        "多少",
+        "钱",
+        "五块钱",
+        "不用找钱",
+        "太贵了！",
+        "可以便宜吗？"
+      ],
+      "sourceIds": [
+        "adeafe26-402a-4e62-aa2a-484d71a71ad0",
+        "4861d905-7b3e-4c6f-883e-9f058fb7c125"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "f3d36823-f591-50a7-a2e8-b9c5d27f9f51",
+      "category": "Frases",
+      "hanzi": "我的钱很少，我要一个热狗。你要一份汉堡和一杯牛奶，还是鱼和米饭？",
+      "pinyin": "Wǒ de qián hěn shǎo, wǒ yào yí ge règǒu. Nǐ yào yí fèn hànbǎo hé yì bēi niúnǎi, háishi yú hé mǐfàn?",
+      "meaning": "Tenho pouco dinheiro, quero um cachorro-quente. Você quer um hambúrguer e um copo de leite, ou peixe e arroz?",
+      "tokens": [
+        "我",
+        "的",
+        "钱",
+        "很",
+        "少",
+        "我",
+        "要",
+        "一",
+        "个",
+        "热狗",
+        "你",
+        "要",
+        "一",
+        "份",
+        "汉堡",
+        "和",
+        "一",
+        "杯",
+        "牛奶",
+        "还是",
+        "鱼",
+        "和",
+        "米饭"
+      ],
+      "sourceIds": [
+        "a2c09cc3-342d-45b4-89aa-b0af095e348a",
+        "a426f89e-0398-40eb-a83f-85f3247b16aa"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "443205ac-fe71-57bd-9eec-8c48e755aa19",
+      "category": "Frases",
+      "hanzi": "我要一瓶汽水，不要喝酒。他要一杯茶。",
+      "pinyin": "Wǒ yào yì píng qìshuǐ, bú yào hē jiǔ. Tā yào yì bēi chá.",
+      "meaning": "Quero uma garrafa de refrigerante, não quero beber álcool. Ele quer uma xícara de chá.",
+      "tokens": [
+        "我",
+        "要",
+        "一",
+        "瓶",
+        "汽水",
+        "不",
+        "要",
+        "喝",
+        "酒",
+        "他",
+        "要",
+        "一",
+        "杯",
+        "茶"
+      ],
+      "sourceIds": [
+        "7b3c23fe-e5c5-4058-acf4-751f2944c378",
+        "0147078b-166c-4cce-a821-4fdee1b168e9"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "077b97a4-a150-5972-bdb8-ab1b377024f7",
+      "category": "Frases",
+      "hanzi": "他喜欢喝可乐和啤酒，我喜欢喝果汁。你为什么买红葡萄酒？因为我爸爸爱喝。",
+      "pinyin": "Tā xǐhuan hē kělè hé píjiǔ, wǒ xǐhuan hē guǒzhī. Nǐ wèishénme mǎi hóng pútaojiǔ? Yīnwèi wǒ bàba ài hē.",
+      "meaning": "Ele gosta de coca-cola e cerveja, eu gosto de suco. Por que você compra vinho tinto? Porque meu pai adora beber.",
+      "tokens": [
+        "他",
+        "喜欢",
+        "喝",
+        "可乐",
+        "和",
+        "啤酒",
+        "我",
+        "喜欢",
+        "喝",
+        "果汁",
+        "你",
+        "为什么",
+        "买",
+        "红葡萄酒",
+        "因为",
+        "我",
+        "爸爸",
+        "爱",
+        "喝"
+      ],
+      "sourceIds": [
+        "d339169a-fa3c-4866-9e59-59c1e2399e2f",
+        "15f50f1c-b92a-4ec4-95a7-47fcbb750fb2"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "dcc617cd-b108-5cb1-b386-5f6904ba0149",
+      "category": "Frases",
+      "hanzi": "进来坐。你要喝什么？茶？咖啡？我只喝茶。",
+      "pinyin": "Jìn lái zuò. Nǐ yào hē shénme? Chá? Kāfēi? Wǒ zhǐ hē chá.",
+      "meaning": "Entre e sente-se. O que você quer beber? Chá? Café? Eu só bebo chá.",
+      "tokens": [
+        "进",
+        "来",
+        "坐",
+        "你",
+        "要",
+        "喝",
+        "什么",
+        "茶",
+        "咖啡",
+        "我",
+        "只",
+        "喝",
+        "茶"
+      ],
+      "sourceIds": [
+        "8e52ea77-ee52-48de-b85a-69055aab645f",
+        "bd4a6b36-7dcf-47df-a297-376357bd68bc"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "2973cef0-37ea-5afb-a766-02800b70ccea",
+      "category": "Frases",
+      "hanzi": "我们去饭馆吃中餐，怎么样？好，我吃素。这家酒店很有名，也有西餐。",
+      "pinyin": "Wǒmen qù fànguǎn chī zhōngcān, zěnmeyàng? Hǎo, wǒ chīsù. Zhè jiā jiǔdiàn hěn yǒumíng, yě yǒu xīcān.",
+      "meaning": "Que tal irmos ao restaurante comer comida chinesa? Está bem, eu sou vegetariana. Este hotel é muito famoso e também tem comida ocidental.",
+      "tokens": [
+        "我",
+        "们",
+        "去",
+        "饭馆",
+        "吃",
+        "中餐",
+        "怎么样",
+        "好",
+        "我",
+        "吃素",
+        "这",
+        "家",
+        "酒店",
+        "很",
+        "有名",
+        "也",
+        "有",
+        "西餐"
+      ],
+      "sourceIds": [
+        "7e4c21bf-2575-494f-98ae-c6bcaf9ebe05",
+        "9aa7b1e4-0652-4e3a-8f04-c743493ab562"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "2c749f92-3bcf-57c5-a35c-efa38a125bec",
+      "category": "Frases",
+      "hanzi": "寿面很可口，蛋糕也很可口。早上我吃面包和鸭蛋，我的杯子很大。",
+      "pinyin": "Shòumiàn hěn kěkǒu, dàngāo yě hěn kěkǒu. Zǎoshang wǒ chī miànbāo hé yādàn, wǒ de bēizi hěn dà.",
+      "meaning": "O macarrão da longevidade é delicioso, e o bolo também. De manhã eu como pão e ovo de pata; a minha caneca é grande.",
+      "tokens": [
+        "寿面",
+        "很",
+        "可口",
+        "蛋糕",
+        "也",
+        "很",
+        "可口",
+        "早上",
+        "我",
+        "吃",
+        "面包",
+        "和",
+        "鸭蛋",
+        "我",
+        "的",
+        "杯子",
+        "很",
+        "大"
+      ],
+      "sourceIds": [
+        "ff0341b8-b2cf-4725-9982-71219ed7fee3",
+        "46538cf0-327c-472c-8823-1c99fe3f1405"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "abd0fc69-cb67-58eb-bf3f-3f5c4c40ea8a",
+      "category": "Frases",
+      "hanzi": "我很饿，也很渴，还很累，很困。你吸烟不吸烟？我不吸烟。",
+      "pinyin": "Wǒ hěn è, yě hěn kě, hái hěn lèi, hěn kùn. Nǐ xīyān bù xīyān? Wǒ bù xīyān.",
+      "meaning": "Estou com fome, sede, cansaço e sono. Você fuma? Eu não fumo.",
+      "tokens": [
+        "我",
+        "很",
+        "饿",
+        "也",
+        "很",
+        "渴",
+        "还",
+        "很",
+        "累",
+        "很",
+        "困",
+        "你",
+        "吸烟",
+        "不",
+        "吸烟",
+        "我",
+        "不",
+        "吸烟"
+      ],
+      "sourceIds": [
+        "259f0419-93f6-4514-bd4d-50580eba3472",
+        "794d7508-2c14-4939-afe8-b13c8e5eb18f"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "205f08d5-619d-5d26-8888-3888b05cf67e",
+      "category": "Frases",
+      "hanzi": "公园里有两只鸭。我爱我的猫，也爱我的狗。",
+      "pinyin": "Gōngyuán lǐ yǒu liǎng zhī yā. Wǒ ài wǒ de māo, yě ài wǒ de gǒu.",
+      "meaning": "No parque há dois patos. Amo meu gato e também meu cachorro.",
+      "tokens": [
+        "公园",
+        "里",
+        "有",
+        "两",
+        "只",
+        "鸭",
+        "我",
+        "爱",
+        "我",
+        "的",
+        "猫",
+        "也",
+        "爱",
+        "我",
+        "的",
+        "狗"
+      ],
+      "sourceIds": [
+        "35f2d984-a5f4-44e1-b722-301d0c5bbb53",
+        "253877d4-8e94-4702-9801-c0d33c502e43"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "59e806fa-9b7d-55ae-b0b3-1bb5df1a9edf",
+      "category": "Frases",
+      "hanzi": "我们去公园散步，怎么样？他常常去体育馆游泳，我开车去玩儿。",
+      "pinyin": "Wǒmen qù gōngyuán sànbù, zěnmeyàng? Tā chángcháng qù tǐyùguǎn yóuyǒng, wǒ kāichē qù wánr.",
+      "meaning": "Que tal irmos passear no parque? Ele costuma ir ao ginásio nadar; eu vou de carro passear.",
+      "tokens": [
+        "我",
+        "们",
+        "去",
+        "公园",
+        "散步",
+        "怎么样",
+        "他",
+        "常常",
+        "去",
+        "体育馆",
+        "游泳",
+        "我",
+        "开车",
+        "去",
+        "玩儿"
+      ],
+      "sourceIds": [
+        "0bcdee64-703d-4aa6-96ea-08ce9da5ee39",
+        "37863d78-a033-41cd-9a08-bd4c854f34c4",
+        "cc024a17-1bd1-4b8e-a546-993db59ff121"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "452e7734-f307-565e-a7f7-7c917be3ae8e",
+      "category": "Frases",
+      "hanzi": "师傅，我们去医院，这条路怎么样？你应该打的去，不该开车。",
+      "pinyin": "Shīfu, wǒmen qù yīyuàn, zhè tiáo lù zěnmeyàng? Nǐ yīnggāi dǎdī qù, bù gāi kāichē.",
+      "meaning": "Motorista, vamos ao hospital. Que tal esta rua? Você deveria ir de táxi, não dirigir.",
+      "tokens": [
+        "师傅",
+        "我",
+        "们",
+        "去",
+        "医院",
+        "这",
+        "条",
+        "路",
+        "怎么样",
+        "你",
+        "应该",
+        "打的",
+        "去",
+        "不",
+        "该",
+        "开车"
+      ],
+      "sourceIds": [
+        "505ce6d7-2814-4ba5-aa5b-03e38e7289fd",
+        "070052c7-ccf2-4c5d-ba8c-9853dbe9b96e"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "854947fc-7bdb-58e3-860d-29a9eff04058",
+      "category": "Frases",
+      "hanzi": "我在餐厅前等你。我等你十分钟。很抱歉！没关系。",
+      "pinyin": "Wǒ zài cāntīng qián děng nǐ. Wǒ děng nǐ shí fēnzhōng. Hěn bàoqiàn! Méi guānxi.",
+      "meaning": "Espero você na frente do restaurante. Espero você por dez minutos. Sinto muito! Não tem problema.",
+      "tokens": [
+        "我",
+        "在",
+        "餐厅",
+        "前",
+        "等",
+        "你",
+        "我",
+        "等",
+        "你",
+        "十",
+        "分钟",
+        "很",
+        "抱歉",
+        "没关系"
+      ],
+      "sourceIds": [
+        "e6e752fe-059d-42aa-a37d-a23d1e347dfa",
+        "e2728a47-4e34-4bf3-be81-300a4d8e05a0"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "71ae38e9-2652-5fe4-8c52-d54d89285552",
+      "category": "Frases",
+      "hanzi": "商店里有一台电脑和一辆车。银行在那儿，学院在这儿。厕所在哪儿？在三层。",
+      "pinyin": "Shāngdiàn lǐ yǒu yì tái diànnǎo hé yí liàng chē. Yínháng zài nàr, xuéyuàn zài zhèr. Cèsuǒ zài nǎr? Zài sān céng.",
+      "meaning": "Na loja há um computador e um carro. O banco fica ali, a faculdade fica aqui. Onde fica o banheiro? No terceiro andar.",
+      "tokens": [
+        "商店",
+        "里",
+        "有",
+        "一",
+        "台",
+        "电脑",
+        "和",
+        "一",
+        "辆",
+        "车",
+        "银行",
+        "在",
+        "那儿",
+        "学院",
+        "在",
+        "这儿",
+        "厕所",
+        "在",
+        "哪儿",
+        "在",
+        "三",
+        "层"
+      ],
+      "sourceIds": [
+        "cc8da405-31a3-4774-a23f-ad56d057afd7",
+        "d4260f9a-6192-4f63-858e-93123929d934",
+        "bb012c41-b3b1-4914-97b0-ddf34c74b653"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "b60223d9-1624-5090-b42b-aecea4e81e30",
+      "category": "Frases",
+      "hanzi": "我家在巴西，你是哪儿人？真巧！我也在这儿。",
+      "pinyin": "Wǒ jiā zài Bāxī, nǐ shì nǎr rén? Zhēn qiǎo! Wǒ yě zài zhèr.",
+      "meaning": "Minha casa fica no Brasil; de onde você é? Que coincidência! Eu também estou aqui.",
+      "tokens": [
+        "我",
+        "家",
+        "在",
+        "巴西",
+        "你",
+        "是",
+        "哪儿人",
+        "真",
+        "巧",
+        "我",
+        "也",
+        "在",
+        "这儿"
+      ],
+      "sourceIds": [
+        "cd4d348a-0972-4cfe-91d4-214c7d974c14",
+        "ae1bb9b0-09fa-4d9a-85bd-2fad40b2907d"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "dd7201d0-ac71-5065-937d-3f722b31c276",
+      "category": "Frases",
+      "hanzi": "我知道，当然可以。谢谢你！不用谢。再见！拜拜！",
+      "pinyin": "Wǒ zhīdào, dāngrán kěyǐ. Xièxie nǐ! Búyòng xiè. Zàijiàn! Báibái!",
+      "meaning": "Eu sei, claro que pode. Obrigada! De nada. Até logo! Tchau!",
+      "tokens": [
+        "我",
+        "知道",
+        "当然",
+        "可以",
+        "谢谢",
+        "你",
+        "不用谢",
+        "再见",
+        "拜拜"
+      ],
+      "sourceIds": [
+        "6a73c35d-8947-4f68-98e7-a7d72e521b38",
+        "7fecf7f3-5e7d-40af-9d87-9bedd456b33f"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "445fe726-2c1f-565b-b6ec-5b175afefeea",
+      "category": "Frases",
+      "hanzi": "我不会功夫，恐怕不行。我恐怕不能和你一起去。对不起！没事儿。",
+      "pinyin": "Wǒ bú huì gōngfu, kǒngpà bù xíng. Wǒ kǒngpà bù néng hé nǐ yìqǐ qù. Duìbuqǐ! Méi shìr.",
+      "meaning": "Não sei kung fu; receio que não dê certo. Receio não poder ir junto com você. Desculpe! Tudo bem.",
+      "tokens": [
+        "我",
+        "不",
+        "会",
+        "功夫",
+        "恐怕",
+        "不",
+        "行",
+        "我",
+        "恐怕",
+        "不",
+        "能",
+        "和",
+        "你",
+        "一起",
+        "去",
+        "对不起",
+        "没事儿"
+      ],
+      "sourceIds": [
+        "0a95956a-b0f8-4350-908d-b9f88c807374",
+        "2bda069b-fd4d-4b4f-b448-7d9ca1be5410"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "cec9a29d-7ac6-589d-8323-3c62b685cbe5",
+      "category": "Frases",
+      "hanzi": "我今天有点儿不舒服，想去医院看病。在医院看病要挂号。医生说我的病不难。",
+      "pinyin": "Wǒ jīntiān yǒudiǎnr bù shūfu, xiǎng qù yīyuàn kànbìng. Zài yīyuàn kànbìng yào guàhào. Yīshēng shuō wǒ de bìng bù nán.",
+      "meaning": "Hoje estou me sentindo um pouco mal e quero ir ao hospital consultar o médico. Para consultar no hospital, é preciso fazer o registro. O médico disse que a minha doença não é difícil (de tratar).",
+      "tokens": [
+        "我",
+        "今天",
+        "有点儿",
+        "不",
+        "舒服",
+        "想",
+        "去",
+        "医院",
+        "看病",
+        "在",
+        "医院",
+        "看病",
+        "要",
+        "挂号",
+        "医生",
+        "说",
+        "我",
+        "的",
+        "病",
+        "不",
+        "难"
+      ],
+      "sourceIds": [
+        "7333dde6-6648-452b-9de3-08b4e1dae13c",
+        "f058160e-40ce-4cac-a249-706ac08337fe",
+        "1932d3d6-b24c-4c64-a5d9-03185bbcbb2d"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "35f66a22-0eb1-55e4-814a-675118b96e5c",
+      "category": "Frases",
+      "hanzi": "我嗓子发炎，还有点儿发烧，不能唱歌。",
+      "pinyin": "Wǒ sǎngzi fāyán, hái yǒudiǎnr fāshāo, bù néng chànggē.",
+      "meaning": "Minha garganta está inflamada, ainda estou com um pouco de febre e não consigo cantar.",
+      "tokens": [
+        "我",
+        "嗓子",
+        "发炎",
+        "还",
+        "有点儿",
+        "发烧",
+        "不",
+        "能",
+        "唱歌"
+      ],
+      "sourceIds": [
+        "f70105cf-cd01-4d7f-82f6-5c53b16f9008",
+        "f65448ac-c6b1-41e0-a1dd-3e719f0c665e"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "e4e9ac4c-c205-5b93-96cf-cbc00bc86ba8",
+      "category": "Frases",
+      "hanzi": "他牙疼，头也疼，不能吃东西。肚子不舒服，不能上课，要写请假条。",
+      "pinyin": "Tā yá téng, tóu yě téng, bù néng chī dōngxi. Dùzi bù shūfu, bù néng shàngkè, yào xiě qǐngjiàtiáo.",
+      "meaning": "Ele está com dor de dente e de cabeça, não consegue comer. Está com a barriga ruim, não pode ir à aula e precisa escrever um pedido de licença.",
+      "tokens": [
+        "他",
+        "牙",
+        "疼",
+        "头",
+        "也",
+        "疼",
+        "不",
+        "能",
+        "吃",
+        "东西",
+        "肚子",
+        "不",
+        "舒服",
+        "不",
+        "能",
+        "上课",
+        "要",
+        "写",
+        "请假条"
+      ],
+      "sourceIds": [
+        "a83af66f-554b-469c-b3fd-b32b231c0053",
+        "e42b282f-8999-4571-ac36-d0d9942bf266"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "c0907e8c-5e89-59bd-ad79-140c7859fa28",
+      "category": "Frases",
+      "hanzi": "医生说我恐怕要开刀，还要打针。我愿意住院，因为我全身都疼。",
+      "pinyin": "Yīshēng shuō wǒ kǒngpà yào kāidāo, hái yào dǎzhēn. Wǒ yuànyì zhùyuàn, yīnwèi wǒ quánshēn dōu téng.",
+      "meaning": "O médico disse que talvez eu precise operar e ainda tomar injeção. Aceito ficar internado, porque meu corpo inteiro dói.",
+      "tokens": [
+        "医生",
+        "说",
+        "我",
+        "恐怕",
+        "要",
+        "开刀",
+        "还",
+        "要",
+        "打针",
+        "我",
+        "愿意",
+        "住院",
+        "因为",
+        "我",
+        "全身",
+        "都",
+        "疼"
+      ],
+      "sourceIds": [
+        "5c90e5bb-80b0-453e-8934-5768801fe785",
+        "fac92a20-5279-405e-b392-711cbb45b069"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "888ab961-419d-5c97-8c6f-dc327dd87d60",
+      "category": "Frases",
+      "hanzi": "医生要化验我的血、大便和小便。这个医院的医生全都很好。",
+      "pinyin": "Yīshēng yào huàyàn wǒ de xuè, dàbiàn hé xiǎobiàn. Zhège yīyuàn de yīshēng quán dōu hěn hǎo.",
+      "meaning": "O médico vai pedir exame do meu sangue, das fezes e da urina. Os médicos deste hospital são todos muito bons.",
+      "tokens": [
+        "医生",
+        "要",
+        "化验",
+        "我",
+        "的",
+        "血",
+        "大便",
+        "和",
+        "小便",
+        "这",
+        "个",
+        "医院",
+        "的",
+        "医生",
+        "全",
+        "都",
+        "很",
+        "好"
+      ],
+      "sourceIds": [
+        "daaa14ed-6eb4-4d0e-a6aa-c9b73331f904",
+        "49279fc6-82ee-465d-aa54-39feb261c3f8"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "52052962-e06e-555e-9052-ffd85cc60e85",
+      "category": "Frases",
+      "hanzi": "你想吃中药还是西药？这个药有点儿贵。",
+      "pinyin": "Nǐ xiǎng chī zhōngyào háishi xīyào? Zhège yào yǒudiǎnr guì.",
+      "meaning": "Você quer tomar remédio chinês ou remédio ocidental? Este remédio é um pouco caro.",
+      "tokens": [
+        "你",
+        "想",
+        "吃",
+        "中药",
+        "还是",
+        "西药",
+        "这",
+        "个",
+        "药",
+        "有点儿",
+        "贵"
+      ],
+      "sourceIds": [
+        "18510217-c681-4f3a-8ec1-03e6e7ba80c1",
+        "37c3aade-c473-4ae8-b23a-a2cd59b98cbe"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "6cc58b93-f702-5431-aeb9-d6875a9e00cc",
+      "category": "Frases",
+      "hanzi": "她每天早上锻炼，身体很好。天冷，你应该多穿衣服，多休息。",
+      "pinyin": "Tā měi tiān zǎoshang duànliàn, shēntǐ hěn hǎo. Tiān lěng, nǐ yīnggāi duō chuān yīfu, duō xiūxi.",
+      "meaning": "Ela se exercita toda manhã e tem boa saúde. Está frio; você deveria vestir mais roupa e descansar mais.",
+      "tokens": [
+        "她",
+        "每",
+        "天",
+        "早上",
+        "锻炼",
+        "身体",
+        "很",
+        "好",
+        "天",
+        "冷",
+        "你",
+        "应该",
+        "多",
+        "穿",
+        "衣服",
+        "多",
+        "休息"
+      ],
+      "sourceIds": [
+        "7ee3c936-37f3-4d13-9e58-90f33728743b",
+        "b0b7ad14-471f-4546-89a8-5f2d4571a4fe",
+        "72d97f4e-ed08-48d7-b1be-9e022dcb6a6b"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "22261338-a88c-5339-b0be-02026c7a7891",
+      "category": "Frases",
+      "hanzi": "我想租一套新房子，有两间卧室、一个客厅和厨房。这儿很方便，也很合适。",
+      "pinyin": "Wǒ xiǎng zū yí tào xīn fángzi, yǒu liǎng jiān wòshì, yí ge kètīng hé chúfáng. Zhèr hěn fāngbiàn, yě hěn héshì.",
+      "meaning": "Quero alugar um apartamento novo, com dois quartos, uma sala e cozinha. Aqui é muito prático e também muito adequado.",
+      "tokens": [
+        "我",
+        "想",
+        "租",
+        "一",
+        "套",
+        "新",
+        "房子",
+        "有",
+        "两",
+        "间",
+        "卧室",
+        "一",
+        "个",
+        "客厅",
+        "和",
+        "厨房",
+        "这儿",
+        "很",
+        "方便",
+        "也",
+        "很",
+        "合适"
+      ],
+      "sourceIds": [
+        "dab73d19-5f0c-4310-9257-2cf64310a4e4",
+        "0136774c-b434-4668-b251-3f7cb93a9966"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "68af659f-58e7-594f-bfe0-aa0b8f443a97",
+      "category": "Frases",
+      "hanzi": "租房公司可能能帮助你。听说那个姑娘很热心。",
+      "pinyin": "Zūfáng gōngsī kěnéng néng bāngzhù nǐ. Tīngshuō nàge gūniang hěn rèxīn.",
+      "meaning": "A imobiliária talvez possa te ajudar. Ouvi dizer que aquela moça é muito prestativa.",
+      "tokens": [
+        "租房公司",
+        "可能",
+        "能",
+        "帮助",
+        "你",
+        "听说",
+        "那",
+        "个",
+        "姑娘",
+        "很",
+        "热心"
+      ],
+      "sourceIds": [
+        "5c4c0ee8-0747-4d09-a0e9-6d94acd96369",
+        "ce4aebf3-47b7-4ed1-83e8-9023cf4c2649"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "b2f0a2cd-54a4-54a9-a791-27f80dfb4924",
+      "category": "Frases",
+      "hanzi": "喂，你好！我想找经理。我让他给我打电话。你的电话是多少？",
+      "pinyin": "Wèi, nǐ hǎo! Wǒ xiǎng zhǎo jīnglǐ. Wǒ ràng tā gěi wǒ dǎ diànhuà. Nǐ de diànhuà shì duōshao?",
+      "meaning": "Alô, oi! Quero falar com (procuro) o gerente. Pedi para ele me telefonar. Qual é o seu telefone?",
+      "tokens": [
+        "喂",
+        "你",
+        "好",
+        "我",
+        "想",
+        "找",
+        "经理",
+        "我",
+        "让",
+        "他",
+        "给",
+        "我",
+        "打电话",
+        "你",
+        "的",
+        "电话",
+        "是",
+        "多少"
+      ],
+      "sourceIds": [
+        "7ba0e446-5b4c-4c51-8d84-b3c16ebdab94",
+        "bf04049b-358e-4f6e-841d-48c7bdf9c269",
+        "870a0d31-2cf2-4ca1-b405-32749ff71809"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "526aca7b-0720-5117-ae70-82592c3bea8b",
+      "category": "Frases",
+      "hanzi": "我得告诉你一件事儿。这件事儿怎么办？",
+      "pinyin": "Wǒ děi gàosu nǐ yí jiàn shìr. Zhè jiàn shìr zěnme bàn?",
+      "meaning": "Eu tenho que te contar uma coisa. Como resolver esse assunto?",
+      "tokens": [
+        "我",
+        "得",
+        "告诉",
+        "你",
+        "一",
+        "件",
+        "事儿",
+        "这",
+        "件",
+        "事儿",
+        "怎么",
+        "办"
+      ],
+      "sourceIds": [
+        "c0087ace-7564-4713-8774-5b04643e6f80",
+        "8939c2b6-f066-4104-8ac7-b128f8565fec"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "5a36ab27-3f91-54e7-9ac1-0e6a0b74f6a3",
+      "category": "Frases",
+      "hanzi": "亲爱的妈妈，我很想你！去年我没回信，很抱歉。我跟妈妈说，她给我写一个便条。",
+      "pinyin": "Qīn'ài de māma, wǒ hěn xiǎng nǐ! Qùnián wǒ méi huíxìn, hěn bàoqiàn. Wǒ gēn māma shuō, tā gěi wǒ xiě yí ge biàntiáo.",
+      "meaning": "Querida mamãe, sinto muita saudade de você! Não respondi à carta no ano passado, sinto muito. Falo com minha mãe; ela escreve um bilhete para mim.",
+      "tokens": [
+        "亲爱",
+        "的",
+        "妈妈",
+        "我",
+        "很",
+        "想",
+        "你",
+        "去年",
+        "我",
+        "没",
+        "回信",
+        "很",
+        "抱歉",
+        "我",
+        "跟",
+        "妈妈",
+        "说",
+        "她",
+        "给",
+        "我",
+        "写",
+        "一",
+        "个",
+        "便条"
+      ],
+      "sourceIds": [
+        "55efcef6-4f14-47f9-a7f7-4fb6db4ae141",
+        "a43c8440-1438-4280-ade1-bb1ea0ef5485",
+        "de3ef1ce-fa24-48d4-b3e5-7bbb7a9cf7e1"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "2a9a4945-077c-5403-805c-48c696069cfc",
+      "category": "Frases",
+      "hanzi": "房租包括水电费。我们过去吧。",
+      "pinyin": "Fángzū bāokuò shuǐdiànfèi. Wǒmen guòqù ba.",
+      "meaning": "O aluguel inclui água e luz. Vamos até lá.",
+      "tokens": [
+        "房租",
+        "包括",
+        "水电费",
+        "我",
+        "们",
+        "过去",
+        "吧"
+      ],
+      "sourceIds": [
+        "ecc4dda0-e676-417d-8789-860759d345c7",
+        "c217b6ad-e09d-4ca4-ac8b-e572d929bfd7"
+      ],
+      "is_active": true
+    },
+    {
+      "id": "c7bf5cd3-e7a7-5257-a4ad-0b1ddf12261d",
+      "category": "Frases",
+      "hanzi": "这个多少钱？便宜一点儿吧！我给你钱，你找钱。找我钱。一块钱是十毛钱，一毛钱是十分钱。",
+      "pinyin": "Zhège duōshao qián? Piányi yìdiǎnr ba! Wǒ gěi nǐ qián, nǐ zhǎoqián. Zhǎo wǒ qián. Yí kuài qián shì shí máo qián, yì máo qián shì shí fēn qián.",
+      "meaning": "Quanto custa isto? Faça um pouquinho mais barato! Eu te pago, você dá o troco. Me dê o troco. Um yuan equivale a dez jiao; um jiao equivale a dez fen.",
+      "tokens": [
+        "这",
+        "个",
+        "多少",
+        "钱",
+        "便宜一点儿",
+        "吧",
+        "我",
+        "给",
+        "你",
+        "钱",
+        "你",
+        "找钱",
+        "找我钱",
+        "一块钱",
+        "是",
+        "十毛钱",
+        "一毛钱",
+        "是",
+        "十分钱"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "784aa852-3f42-5bcf-beac-82c88dbe4f13",
+      "category": "Frases",
+      "hanzi": "厨房在下，卧室在上。你出来吧，客厅很大。",
+      "pinyin": "Chúfáng zài xià, wòshì zài shàng. Nǐ chū lái ba, kètīng hěn dà.",
+      "meaning": "A cozinha fica embaixo, o quarto em cima. Venha para fora; a sala é grande.",
+      "tokens": [
+        "厨房",
+        "在",
+        "下",
+        "卧室",
+        "在",
+        "上",
+        "你",
+        "出",
+        "来",
+        "吧",
+        "客厅",
+        "很",
+        "大"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "fbad27fd-54ae-59ad-b448-dabee8309041",
+      "category": "Frases",
+      "hanzi": "这个瓶子里有气。这儿没电，我想去饭馆吃面。",
+      "pinyin": "Zhège píngzi lǐ yǒu qì. Zhèr méi diàn, wǒ xiǎng qù fànguǎn chī miàn.",
+      "meaning": "Há ar nesta garrafa. Aqui está sem eletricidade; quero ir ao restaurante comer macarrão.",
+      "tokens": [
+        "这",
+        "个",
+        "瓶子",
+        "里",
+        "有",
+        "气",
+        "这儿",
+        "没",
+        "电",
+        "我",
+        "想",
+        "去",
+        "饭馆",
+        "吃",
+        "面"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "8d7c9695-378a-5c95-9418-a716dcacc9b1",
+      "category": "Frases",
+      "hanzi": "介绍人说房租是一百块钱。这个数很小，你数一下钱。",
+      "pinyin": "Jièshàorén shuō fángzū shì yìbǎi kuài qián. Zhège shù hěn xiǎo, nǐ shǔ yíxià qián.",
+      "meaning": "O intermediário diz que o aluguel é cem yuan. Esse valor é pequeno; conte o dinheiro.",
+      "tokens": [
+        "介绍人",
+        "说",
+        "房租",
+        "是",
+        "一百",
+        "块钱",
+        "这",
+        "个",
+        "数",
+        "很",
+        "小",
+        "你",
+        "数",
+        "一下",
+        "钱"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "a8c1b751-b6ba-5461-a1e1-6548ea9c1cf9",
+      "category": "Frases",
+      "hanzi": "二乘四等于八，十除二等于五。零加五等于五，九减四等于五。",
+      "pinyin": "Èr chéng sì děngyú bā, shí chú èr děngyú wǔ. Líng jiā wǔ děngyú wǔ, jiǔ jiǎn sì děngyú wǔ.",
+      "meaning": "Dois vezes quatro é igual a oito, dez dividido por dois é igual a cinco. Zero mais cinco é igual a cinco, nove menos quatro é igual a cinco.",
+      "tokens": [
+        "二",
+        "乘",
+        "四",
+        "等于",
+        "八",
+        "十",
+        "除",
+        "二",
+        "等于",
+        "五",
+        "零",
+        "加",
+        "五",
+        "等于",
+        "五",
+        "九",
+        "减",
+        "四",
+        "等于",
+        "五"
+      ],
+      "sourceIds": [
+        "2ee581fa-7b97-498b-b169-6c294915bbdf",
+        "b887d34c-7e19-44db-abeb-70c0de120d73"
+      ],
+      "is_active": true
     }
   ],
   "numeralUnits": [
@@ -2451,6 +5215,118 @@
         "十",
         "四"
       ]
+    },
+    {
+      "hanzi": "一块钱",
+      "gloss": "1 yuan",
+      "components": [
+        "一",
+        "块钱"
+      ]
+    },
+    {
+      "hanzi": "十毛钱",
+      "gloss": "10 jiao / 1 yuan",
+      "components": [
+        "十",
+        "毛钱"
+      ]
+    },
+    {
+      "hanzi": "一毛钱",
+      "gloss": "1 jiao / 0,10 yuan",
+      "components": [
+        "一",
+        "毛钱"
+      ]
+    },
+    {
+      "hanzi": "十分钱",
+      "gloss": "10 fen / 0,10 yuan",
+      "components": [
+        "十",
+        "分钱"
+      ]
+    },
+    {
+      "hanzi": "一百",
+      "gloss": "100 / cem",
+      "components": [
+        "一",
+        "百"
+      ]
     }
+  ],
+  "activePhraseIds": [
+    "4075b966-41ef-534d-9b13-dfd86209fc69",
+    "cf1eab50-b383-55ba-9d1c-792f8cace333",
+    "c55fa5dd-3215-56c4-b942-1a8e77b13b33",
+    "b59798a8-654c-5526-a902-e7b1001a4135",
+    "218d7610-d012-5616-9dab-54d50a41fe59",
+    "d90026ef-930f-549f-be71-e678dfac4e33",
+    "69c07dfe-0359-5a56-a771-8bf7dfd31704",
+    "a1d65c20-7041-56a2-9efb-15a654b0d31b",
+    "301572c5-9a10-58ef-a014-d8f9d9763d77",
+    "82cc9af4-777e-5ae3-aed8-9dd77da26c81",
+    "e4d0c1a2-7dc7-5179-b8c5-652f431bcba9",
+    "f671fa05-1f0e-5192-a8e1-c8bf7d6ed2fd",
+    "190f0b73-19ec-5e5e-953e-87333e3f4913",
+    "7dd97d90-2785-5600-b912-962a2bfeff61",
+    "0eb6b8d0-7691-5ba6-bb97-be3041653c3f",
+    "cd811602-40f9-5abd-bed6-68dbd552d59a",
+    "6efae7b7-0f92-566a-962d-c90e6616e560",
+    "4abe92f0-7301-5c98-a2c6-7f0332caf5ef",
+    "8a19e6bd-8ed1-554d-a1c8-4c1bdddbdc7c",
+    "e618bfc6-1b4d-52a1-94d0-4d9a9396f20d",
+    "5f9e2b51-4f1b-55ad-b35c-d98b237b2d7a",
+    "bccc2850-5f30-50f5-955e-998d7b17dc00",
+    "0e8fd894-a034-54a0-8947-f3df8f527d14",
+    "3c9d0a0c-5bbf-5321-8007-305f81822534",
+    "aae3f9d5-f88b-5ddc-9892-9a116038fbf2",
+    "3120a3c7-5d1c-59d9-880f-d198ff0b4340",
+    "9605a491-58ed-5c16-b2a7-90331ff507ed",
+    "48ce9551-03dd-51bd-9fb8-a1b943801fec",
+    "a893dc5b-df1d-51cd-88b1-3c0288a22d6d",
+    "0618d110-2648-5d74-900e-817d2624a3ff",
+    "973f2d0f-aa25-54da-98e6-38079c1f5480",
+    "95eb8263-9316-5958-b7f7-202295b85aea",
+    "b155386c-03f5-5fcf-827a-d42155ec7003",
+    "03f148ed-80f6-5d90-81dc-33fa51519f81",
+    "8454461c-b574-5438-bdf9-a7fef7158ac3",
+    "ed3801ee-f052-5247-8f8c-36a8c826e167",
+    "160cf5c7-767e-57c3-a461-e180f61600fe",
+    "f3d36823-f591-50a7-a2e8-b9c5d27f9f51",
+    "443205ac-fe71-57bd-9eec-8c48e755aa19",
+    "077b97a4-a150-5972-bdb8-ab1b377024f7",
+    "dcc617cd-b108-5cb1-b386-5f6904ba0149",
+    "2973cef0-37ea-5afb-a766-02800b70ccea",
+    "2c749f92-3bcf-57c5-a35c-efa38a125bec",
+    "abd0fc69-cb67-58eb-bf3f-3f5c4c40ea8a",
+    "205f08d5-619d-5d26-8888-3888b05cf67e",
+    "59e806fa-9b7d-55ae-b0b3-1bb5df1a9edf",
+    "452e7734-f307-565e-a7f7-7c917be3ae8e",
+    "854947fc-7bdb-58e3-860d-29a9eff04058",
+    "71ae38e9-2652-5fe4-8c52-d54d89285552",
+    "b60223d9-1624-5090-b42b-aecea4e81e30",
+    "dd7201d0-ac71-5065-937d-3f722b31c276",
+    "445fe726-2c1f-565b-b6ec-5b175afefeea",
+    "cec9a29d-7ac6-589d-8323-3c62b685cbe5",
+    "35f66a22-0eb1-55e4-814a-675118b96e5c",
+    "e4e9ac4c-c205-5b93-96cf-cbc00bc86ba8",
+    "c0907e8c-5e89-59bd-ad79-140c7859fa28",
+    "888ab961-419d-5c97-8c6f-dc327dd87d60",
+    "52052962-e06e-555e-9052-ffd85cc60e85",
+    "6cc58b93-f702-5431-aeb9-d6875a9e00cc",
+    "22261338-a88c-5339-b0be-02026c7a7891",
+    "68af659f-58e7-594f-bfe0-aa0b8f443a97",
+    "b2f0a2cd-54a4-54a9-a791-27f80dfb4924",
+    "526aca7b-0720-5117-ae70-82592c3bea8b",
+    "5a36ab27-3f91-54e7-9ac1-0e6a0b74f6a3",
+    "2a9a4945-077c-5403-805c-48c696069cfc",
+    "c7bf5cd3-e7a7-5257-a4ad-0b1ddf12261d",
+    "784aa852-3f42-5bcf-beac-82c88dbe4f13",
+    "fbad27fd-54ae-59ad-b448-dabee8309041",
+    "8d7c9695-378a-5c95-9418-a716dcacc9b1",
+    "a8c1b751-b6ba-5461-a1e1-6548ea9c1cf9"
   ]
 }

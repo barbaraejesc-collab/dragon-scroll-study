@@ -1,0 +1,698 @@
+[
+  {
+    "id": "4075b966-41ef-534d-9b13-dfd86209fc69",
+    "hanzi": "你好，你叫什么名字？请问，你贵姓？她是谁？她姓什么？",
+    "pinyin": "Nǐ hǎo, nǐ jiào shénme míngzi? Qǐngwèn, nǐ guìxìng? Tā shì shéi? Tā xìng shénme?",
+    "meaning": "Olá, como você se chama? Com licença, qual é seu sobrenome? Quem é ela? Qual é o sobrenome dela?",
+    "sourceIds": [
+      "9d1fcd3e-a932-4511-a5c9-1dbfe2ad697e",
+      "735095e0-145a-496b-a9e4-6831fa4fb808"
+    ]
+  },
+  {
+    "id": "cf1eab50-b383-55ba-9d1c-792f8cace333",
+    "hanzi": "我介绍一下，这是我的朋友。认识你很高兴！这是我的名片。",
+    "pinyin": "Wǒ jièshào yíxià, zhè shì wǒ de péngyou. Rènshi nǐ hěn gāoxìng! Zhè shì wǒ de míngpiàn.",
+    "meaning": "Deixa eu apresentar: este é meu amigo. Prazer em conhecer você! Este é meu cartão de visita.",
+    "sourceIds": [
+      "bb78e5ae-6d46-4fb3-aa94-bb3c63403fc3",
+      "5b2e88f0-a3b4-4a00-a062-19970064f54a"
+    ]
+  },
+  {
+    "id": "c55fa5dd-3215-56c4-b942-1a8e77b13b33",
+    "hanzi": "这位先生是作家，那位小姐是教授。",
+    "pinyin": "Zhè wèi xiānsheng shì zuòjiā, nà wèi xiǎojiě shì jiàoshòu.",
+    "meaning": "Este senhor é escritor, aquela moça é professora universitária.",
+    "sourceIds": [
+      "b4e9f2b0-f6a1-4701-a3d2-3cf10d442b4c"
+    ]
+  },
+  {
+    "id": "b59798a8-654c-5526-a902-e7b1001a4135",
+    "hanzi": "我哥哥是老师，姐姐是记者。我爸爸是律师，妈妈是医生。",
+    "pinyin": "Wǒ gēge shì lǎoshī, jiějie shì jìzhě. Wǒ bàba shì lǜshī, māma shì yīshēng.",
+    "meaning": "Meu irmão mais velho é professor, minha irmã mais velha é jornalista. Meu pai é advogado, minha mãe é médica.",
+    "sourceIds": [
+      "52919cf2-2d83-4902-a5a9-fd51ca33694a",
+      "f4ebd3f7-26e5-4822-85aa-ded8385b550e"
+    ]
+  },
+  {
+    "id": "218d7610-d012-5616-9dab-54d50a41fe59",
+    "hanzi": "她弟弟是司机，妹妹是售货员。她男朋友是企业家，很帅。",
+    "pinyin": "Tā dìdi shì sījī, mèimei shì shòuhuòyuán. Tā nánpéngyou shì qǐyèjiā, hěn shuài.",
+    "meaning": "O irmão mais novo dela é motorista, a irmã mais nova é vendedora. O namorado dela é empresário, é muito bonito.",
+    "sourceIds": [
+      "3ad2ccd4-f344-4375-a37b-c7725ea73d45",
+      "fb780770-9ae1-4569-bd32-a3154c054cc3"
+    ]
+  },
+  {
+    "id": "d90026ef-930f-549f-be71-e678dfac4e33",
+    "hanzi": "我有一个儿子和两个女儿，孩子们很可爱。",
+    "pinyin": "Wǒ yǒu yí ge érzi hé liǎng ge nǚ'ér, háizimen hěn kě'ài.",
+    "meaning": "Tenho um filho e duas filhas, as crianças são muito fofas.",
+    "sourceIds": [
+      "68a79451-2648-4c72-8f63-767156d34238"
+    ]
+  },
+  {
+    "id": "69c07dfe-0359-5a56-a771-8bf7dfd31704",
+    "hanzi": "他的孙子、孙女、外孙和外孙女都在家。爷爷奶奶、外公外婆都很好，兄弟姐妹聚会。",
+    "pinyin": "Tā de sūnzi, sūnnǚ, wàisūn hé wàisūnnǚ dōu zài jiā. Yéye nǎinai, wàigōng wàipó dōu hěn hǎo, xiōngdì jiěmèi jùhuì.",
+    "meaning": "Os netos e netas dele, pelos filhos e pelas filhas, estão todos em casa. Os avós paternos e maternos estão todos bem, e os irmãos se reúnem.",
+    "sourceIds": [
+      "cbf7b878-71e3-48d1-8d7c-322d5bc8d40f",
+      "1e378cfc-cd22-49b5-90c4-7eec06bdc53c"
+    ]
+  },
+  {
+    "id": "a1d65c20-7041-56a2-9efb-15a654b0d31b",
+    "hanzi": "我家有五口人：爸爸、妈妈、哥哥、妹妹和我。",
+    "pinyin": "Wǒ jiā yǒu wǔ kǒu rén: bàba, māma, gēge, mèimei hé wǒ.",
+    "meaning": "Na minha família somos cinco pessoas: papai, mamãe, irmão mais velho, irmã mais nova e eu.",
+    "sourceIds": [
+      "2a07ff84-9001-4529-b1ab-15e1cd3ce942"
+    ]
+  },
+  {
+    "id": "301572c5-9a10-58ef-a014-d8f9d9763d77",
+    "hanzi": "一月、二月、五月很热，六月、七月、八月很冷。今年四月我常常感冒。今天天气怎么样？很冷。",
+    "pinyin": "Yīyuè, èryuè, wǔyuè hěn rè, liùyuè, qīyuè, bāyuè hěn lěng. Jīnnián sìyuè wǒ chángcháng gǎnmào. Jīntiān tiānqì zěnmeyàng? Hěn lěng.",
+    "meaning": "Janeiro, fevereiro e maio são quentes; junho, julho e agosto são frios. Em abril deste ano eu ficava resfriada com frequência. Como está o tempo hoje? Muito frio.",
+    "sourceIds": [
+      "8b8a0b13-ebf6-4020-a804-e9f051edf6e5",
+      "e854ba39-6d93-4993-bf20-40eb199099cc",
+      "193e49cc-bdb2-4ae0-bb51-336a00ad10d2"
+    ]
+  },
+  {
+    "id": "82cc9af4-777e-5ae3-aed8-9dd77da26c81",
+    "hanzi": "九月、十月、十一月、十二月我都去中国。在中国生活很有意思。",
+    "pinyin": "Jiǔyuè, shíyuè, shíyīyuè, shí'èryuè wǒ dōu qù Zhōngguó. Zài Zhōngguó shēnghuó hěn yǒu yìsi.",
+    "meaning": "Em setembro, outubro, novembro e dezembro eu vou para a China. Viver na China é muito interessante.",
+    "sourceIds": [
+      "938d641d-985d-44d8-8e5e-ce7c045f38cd",
+      "bec3e518-f85e-4c4e-8638-c4c3efc60db9"
+    ]
+  },
+  {
+    "id": "e4d0c1a2-7dc7-5179-b8c5-652f431bcba9",
+    "hanzi": "我一九九八年三月十四号出生。我属牛。",
+    "pinyin": "Wǒ yī jiǔ jiǔ bā nián sānyuè shísì hào chūshēng. Wǒ shǔ niú.",
+    "meaning": "Nasci em 14 de março de 1998. Eu sou do signo do boi.",
+    "sourceIds": [
+      "14e5a9da-33b6-47c1-8ec1-d5f572333e0e",
+      "5366994b-a64f-4c16-9322-970974b2472c"
+    ]
+  },
+  {
+    "id": "f671fa05-1f0e-5192-a8e1-c8bf7d6ed2fd",
+    "hanzi": "你几岁？我六岁，我属狗。你多大岁数？我七十九岁。",
+    "pinyin": "Nǐ jǐ suì? Wǒ liù suì, wǒ shǔ gǒu. Nǐ duō dà suìshu? Wǒ qīshíjiǔ suì.",
+    "meaning": "Quantos anos você tem? Tenho seis, sou do signo do cão. Qual a sua idade? Tenho setenta e nove anos.",
+    "sourceIds": [
+      "a5d65565-1767-4e9c-baa6-5693173fdea9",
+      "a22276f2-9aec-452a-9ab0-34ecc00dd1b9"
+    ]
+  },
+  {
+    "id": "190f0b73-19ec-5e5e-953e-87333e3f4913",
+    "hanzi": "你的生日是什么时候？我明天过生日。祝你生日快乐！这是送给你的礼物。",
+    "pinyin": "Nǐ de shēngrì shì shénme shíhou? Wǒ míngtiān guò shēngrì. Zhù nǐ shēngrì kuàilè! Zhè shì sòng gěi nǐ de lǐwù.",
+    "meaning": "Quando é seu aniversário? Amanhã eu comemoro meu aniversário. Feliz aniversário! Este é o presente para você.",
+    "sourceIds": [
+      "6066f425-1d19-4a0c-bce4-126e83a145c0",
+      "916887ff-cf14-4ff3-a317-a8d2836d8c5c",
+      "9ec96f06-4a1b-4658-bd06-8fc23a4c1749"
+    ]
+  },
+  {
+    "id": "7dd97d90-2785-5600-b912-962a2bfeff61",
+    "hanzi": "祝贺你！你的中文真好啊！",
+    "pinyin": "Zhùhè nǐ! Nǐ de Zhōngwén zhēn hǎo a!",
+    "meaning": "Parabéns! Seu chinês é muito bom!",
+    "sourceIds": [
+      "ddecd9d0-4acb-4093-9003-a92fbcf583cc"
+    ]
+  },
+  {
+    "id": "0eb6b8d0-7691-5ba6-bb97-be3041653c3f",
+    "hanzi": "一个星期有七天。星期一、星期二、星期四、星期五、星期六我都很忙，星期天不忙。",
+    "pinyin": "Yí ge xīngqī yǒu qī tiān. Xīngqīyī, xīngqīèr, xīngqīsì, xīngqīwǔ, xīngqīliù wǒ dōu hěn máng, xīngqītiān bù máng.",
+    "meaning": "Uma semana tem sete dias. Segunda, terça, quinta, sexta e sábado estou ocupada; domingo não.",
+    "sourceIds": [
+      "840879ad-2ce8-4785-9132-2f4707b2d077"
+    ]
+  },
+  {
+    "id": "cd811602-40f9-5abd-bed6-68dbd552d59a",
+    "hanzi": "昨天是星期日，明天是星期二。星期三上课的时候，老师常常问问题。一百多个学生参加聚会。",
+    "pinyin": "Zuótiān shì xīngqīrì, míngtiān shì xīngqī'èr. Xīngqīsān shàngkè de shíhou, lǎoshī chángcháng wèn wèntí. Yìbǎi duō ge xuésheng cānjiā jùhuì.",
+    "meaning": "Ontem foi domingo, amanhã é terça-feira. Na aula de quarta-feira, a professora sempre faz perguntas. Mais de cem estudantes participam da festa.",
+    "sourceIds": [
+      "74949502-7220-469d-b12a-4232080ecf2a",
+      "160b6f88-fa49-43c4-81a5-81e6dfbce7af",
+      "ba7386e2-02fb-40f9-b215-875ca4e4b999"
+    ]
+  },
+  {
+    "id": "6efae7b7-0f92-566a-962d-c90e6616e560",
+    "hanzi": "我上午九点钟上课，中午十二点钟吃饭。下午两点钟我回宿舍睡觉。",
+    "pinyin": "Wǒ shàngwǔ jiǔ diǎnzhōng shàngkè, zhōngwǔ shíèr diǎnzhōng chīfàn. Xiàwǔ liǎng diǎnzhōng wǒ huí sùshè shuìjiào.",
+    "meaning": "Tenho aula às nove da manhã e como ao meio-dia. Às duas da tarde, volto ao dormitório para dormir.",
+    "sourceIds": [
+      "a534ba1d-5c60-4877-af20-bbf897b57b47",
+      "c23300d7-81da-49a6-85ed-e070eca7c037"
+    ]
+  },
+  {
+    "id": "4abe92f0-7301-5c98-a2c6-7f0332caf5ef",
+    "hanzi": "请问，你几点钟起床？我晚上十点钟睡，早上六点钟起床。",
+    "pinyin": "Qǐngwèn, nǐ jǐ diǎnzhōng qǐchuáng? Wǒ wǎnshang shí diǎnzhōng shuì, zǎoshang liù diǎnzhōng qǐchuáng.",
+    "meaning": "Com licença, a que horas você acorda? Durmo às dez da noite e me levanto às seis da manhã.",
+    "sourceIds": [
+      "b642cc7a-4d43-4627-b263-08d39e1d5df9",
+      "d6295123-370b-4199-96f4-f71b25b74a0b"
+    ]
+  },
+  {
+    "id": "8a19e6bd-8ed1-554d-a1c8-4c1bdddbdc7c",
+    "hanzi": "他十点钟才起床。我每天七点钟起床。你什么时候来？我下午两点钟到。",
+    "pinyin": "Tā shí diǎnzhōng cái qǐchuáng. Wǒ měi tiān qī diǎnzhōng qǐchuáng. Nǐ shénme shíhou lái? Wǒ xiàwǔ liǎng diǎnzhōng dào.",
+    "meaning": "Ele só se levantou às dez horas. Eu acordo todo dia às sete horas. Quando você vem? Chego às duas da tarde.",
+    "sourceIds": [
+      "7226a775-f6d0-4068-ac62-1d008288d670",
+      "a2dabd99-6632-4a44-b15d-3519717d4306",
+      "96b8766f-a9ab-4c0a-bfb9-e79596a45321"
+    ]
+  },
+  {
+    "id": "e618bfc6-1b4d-52a1-94d0-4d9a9396f20d",
+    "hanzi": "现在几点钟？差一刻八点钟。很晚，我要回家。",
+    "pinyin": "Xiànzài jǐ diǎnzhōng? Chà yí kè bā diǎnzhōng. Hěn wǎn, wǒ yào huí jiā.",
+    "meaning": "Que horas são agora? Quinze para as oito. Está tarde, preciso voltar para casa.",
+    "sourceIds": [
+      "b244aa7d-719e-4199-9270-5a06442e41f8",
+      "ee57cff9-daed-470a-8516-bee0316a8582"
+    ]
+  },
+  {
+    "id": "5f9e2b51-4f1b-55ad-b35c-d98b237b2d7a",
+    "hanzi": "我想去，可是今天很忙，因为我要上课。明天有时间。",
+    "pinyin": "Wǒ xiǎng qù, kěshì jīntiān hěn máng, yīnwèi wǒ yào shàngkè. Míngtiān yǒu shíjiān.",
+    "meaning": "Quero ir, mas hoje estou ocupada porque tenho aula. Amanhã tenho tempo.",
+    "sourceIds": [
+      "e97b5a5e-1dcd-4f71-87a7-cf1e67c5bb41",
+      "178c3624-7968-4aca-8cff-35fa1fb98daa"
+    ]
+  },
+  {
+    "id": "bccc2850-5f30-50f5-955e-998d7b17dc00",
+    "hanzi": "我们在学校学习，老师教我们写汉字。老师很有耐心。",
+    "pinyin": "Wǒmen zài xuéxiào xuéxí, lǎoshī jiāo wǒmen xiě Hànzì. Lǎoshī hěn yǒu nàixīn.",
+    "meaning": "Estudamos na escola, a professora nos ensina a escrever caracteres. A professora tem muita paciência.",
+    "sourceIds": [
+      "9a8e5de5-d73f-4e70-9b24-83cecf19378b",
+      "f22d524a-b77a-4a71-9314-333b770ac3fb"
+    ]
+  },
+  {
+    "id": "0e8fd894-a034-54a0-8947-f3df8f527d14",
+    "hanzi": "学中文容易不容易？不太容易。语言很有意思，汉字也不难。",
+    "pinyin": "Xué Zhōngwén róngyì bù róngyì? Bú tài róngyì. Yǔyán hěn yǒu yìsi, Hànzì yě bù nán.",
+    "meaning": "Aprender chinês é fácil? Não é muito fácil. Idiomas são interessantes, os caracteres também não são difíceis.",
+    "sourceIds": [
+      "593c2425-21c0-4b02-b03a-013f60d76ffc",
+      "432d6f8a-3b0e-4b96-84e9-917be7e21dd2"
+    ]
+  },
+  {
+    "id": "3c9d0a0c-5bbf-5321-8007-305f81822534",
+    "hanzi": "你读一遍，再回答问题。第一个问题是这个，第二个呢？",
+    "pinyin": "Nǐ dú yí biàn, zài huídá wèntí. Dì yī ge wèntí shì zhège, dì èr ge ne?",
+    "meaning": "Leia uma vez e depois responda à pergunta. A primeira pergunta é esta, e a segunda?",
+    "sourceIds": [
+      "18741e74-c0ff-452e-b255-e1c3bf957cc7",
+      "29067d22-d027-4613-9b8f-787f47705ae4"
+    ]
+  },
+  {
+    "id": "aae3f9d5-f88b-5ddc-9892-9a116038fbf2",
+    "hanzi": "我的专业是英语，他是中文系的。这个外语课很有意思。我在公司工作，你做什么工作？",
+    "pinyin": "Wǒ de zhuānyè shì Yīngyǔ, tā shì Zhōngwén xì de. Zhège wàiyǔ kè hěn yǒu yìsi. Wǒ zài gōngsī gōngzuò, nǐ zuò shénme gōngzuò?",
+    "meaning": "Minha área é inglês, ele é do departamento de chinês. Esta aula de língua estrangeira é muito interessante. Trabalho numa empresa, e você, trabalha com quê?",
+    "sourceIds": [
+      "a28bd0a7-8353-4e49-b3c9-730d18422543",
+      "7eb60fa9-6da1-486b-8153-49503463c33d",
+      "e847a36f-5648-4bea-8e0a-e257ea390a3d"
+    ]
+  },
+  {
+    "id": "3120a3c7-5d1c-59d9-880f-d198ff0b4340",
+    "hanzi": "我每天都练习汉字。我一步一步学习汉语。你在哪个学校学习？",
+    "pinyin": "Wǒ měitiān dōu liànxí Hànzì. Wǒ yí bù yí bù xuéxí Hànyǔ. Nǐ zài nǎge xuéxiào xuéxí?",
+    "meaning": "Eu pratico hanzi todos os dias. Eu estudo chinês passo a passo. Em qual escola você estuda?",
+    "sourceIds": [
+      "46966840-423d-4d8a-bce9-be30cdf71d42",
+      "78c700ea-41c9-4bb7-9998-49bdd3b89660",
+      "24ed2065-d749-4bb4-944e-c31b8b74b435"
+    ]
+  },
+  {
+    "id": "9605a491-58ed-5c16-b2a7-90331ff507ed",
+    "hanzi": "我会说一点儿汉语，我很快乐。",
+    "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ, wǒ hěn kuàilè.",
+    "meaning": "Eu sei falar um pouco de chinês, estou muito feliz.",
+    "sourceIds": [
+      "8330cacc-0929-4413-9498-c5dafbf401e9"
+    ]
+  },
+  {
+    "id": "48ce9551-03dd-51bd-9fb8-a1b943801fec",
+    "hanzi": "我喜欢唱歌、跳舞，也喜欢听音乐。你听，他在唱歌。",
+    "pinyin": "Wǒ xǐhuan chànggē, tiàowǔ, yě xǐhuan tīng yīnyuè. Nǐ tīng, tā zài chànggē.",
+    "meaning": "Gosto de cantar, dançar e também de ouvir música. Escuta, ele está cantando.",
+    "sourceIds": [
+      "f18ed9a7-9970-404c-836a-91816ce10378",
+      "56ca7578-2420-4770-8caa-e330ad2a804c"
+    ]
+  },
+  {
+    "id": "a893dc5b-df1d-51cd-88b1-3c0288a22d6d",
+    "hanzi": "我们晚上去看电影，好不好？这个电影很有意思。他看报纸，我看光盘。",
+    "pinyin": "Wǒmen wǎnshang qù kàn diànyǐng, hǎo bu hǎo? Zhège diànyǐng hěn yǒu yìsi. Tā kàn bàozhǐ, wǒ kàn guāngpán.",
+    "meaning": "Vamos ver um filme à noite, está bem? Este filme é muito interessante. Ele lê o jornal, eu vejo um CD.",
+    "sourceIds": [
+      "843fb9f1-7605-4274-8271-1fb434457c6a",
+      "5fe70acf-c418-487b-a6a6-3ff3a3a81292",
+      "18a1b979-3c37-41e8-b468-243e3a5d7c04"
+    ]
+  },
+  {
+    "id": "0618d110-2648-5d74-900e-817d2624a3ff",
+    "hanzi": "这是我的照片，我们在这儿拍照。我的手机里有一张她的照片，照片里的影很美。",
+    "pinyin": "Zhè shì wǒ de zhàopiàn, wǒmen zài zhèr pāizhào. Wǒ de shǒujī lǐ yǒu yì zhāng tā de zhàopiàn, zhàopiàn lǐ de yǐng hěn měi.",
+    "meaning": "Esta é minha foto, tiramos fotos aqui. No meu celular há uma foto dela; a sombra na foto é bonita.",
+    "sourceIds": [
+      "2c929a8b-d731-47d1-bc23-9aef7710e2c6",
+      "d41f8fb7-797c-4768-b05c-553c7a66c28c"
+    ]
+  },
+  {
+    "id": "973f2d0f-aa25-54da-98e6-38079c1f5480",
+    "hanzi": "我买一支笔、一个本子和一本书。这是我的尺子和橡皮。",
+    "pinyin": "Wǒ mǎi yì zhī bǐ, yí ge běnzi hé yì běn shū. Zhè shì wǒ de chǐzi hé xiàngpí.",
+    "meaning": "Compro uma caneta, um caderno e um livro. Esta é minha régua e minha borracha.",
+    "sourceIds": [
+      "dbbe78bd-8530-40e8-9465-6784fe6471ed",
+      "2eca12d4-000d-4fa1-86fa-8727e6b270fc"
+    ]
+  },
+  {
+    "id": "95eb8263-9316-5958-b7f7-202295b85aea",
+    "hanzi": "那个笔袋很小，是我的。那是我的表，很漂亮。嗯，这个很美。",
+    "pinyin": "Nà ge bǐdài hěn xiǎo, shì wǒ de. Nà shì wǒ de biǎo, hěn piàoliang. Ńg, zhège hěn měi.",
+    "meaning": "Aquele estojo é pequeno, é meu. Aquele é meu relógio, muito bonito. Aham, isto é muito bonito.",
+    "sourceIds": [
+      "84af7d3c-1dfc-4297-b8e7-ac0041999e04",
+      "6fd5cb13-8a97-4417-8a50-8998e791bc01",
+      "77e0d63d-656e-4d0e-92b0-cdadb7262ec5"
+    ]
+  },
+  {
+    "id": "b155386c-03f5-5fcf-827a-d42155ec7003",
+    "hanzi": "这家商店的包有很多颜色。这个包是红的。商店九点钟开，快来吧！",
+    "pinyin": "Zhè jiā shāngdiàn de bāo yǒu hěn duō yánsè. Zhège bāo shì hóng de. Shāngdiàn jiǔ diǎnzhōng kāi, kuài lái ba!",
+    "meaning": "As bolsas desta loja têm muitas cores. Esta bolsa é vermelha. A loja abre às nove horas, venha rápido!",
+    "sourceIds": [
+      "335ca943-5a14-42f0-b1af-5869a7f903e7",
+      "ec942e67-fe60-405f-9b95-30cbde0559de",
+      "299fa83e-4dd0-4247-87e8-1aba56d28019"
+    ]
+  },
+  {
+    "id": "03f148ed-80f6-5d90-81dc-33fa51519f81",
+    "hanzi": "她在商场买一个很漂亮的包。他卖很多东西。",
+    "pinyin": "Tā zài shāngchǎng mǎi yí ge hěn piàoliang de bāo. Tā mài hěn duō dōngxi.",
+    "meaning": "Ela compra uma bolsa muito bonita no shopping. Ele vende muitas coisas.",
+    "sourceIds": [
+      "407c7ad6-fc27-473c-8f00-9e86039acb7b",
+      "0af32b04-5800-47eb-a778-c845e13baf73"
+    ]
+  },
+  {
+    "id": "8454461c-b574-5438-bdf9-a7fef7158ac3",
+    "hanzi": "苹果、香蕉、葡萄都很便宜。我要半斤苹果。",
+    "pinyin": "Píngguǒ, xiāngjiāo, pútao dōu hěn piányi. Wǒ yào bàn jīn píngguǒ.",
+    "meaning": "Maçã, banana e uva são todas baratas. Quero meio jin de maçãs.",
+    "sourceIds": [
+      "672cb3f1-5943-4fc6-b559-d5a17508343f",
+      "00a8de55-4c6c-44ba-a1fc-07913624e3a0"
+    ]
+  },
+  {
+    "id": "ed3801ee-f052-5247-8f8c-36a8c826e167",
+    "hanzi": "一斤多少钱？两块五毛钱。",
+    "pinyin": "Yì jīn duōshao qián? Liǎng kuài wǔ máo qián.",
+    "meaning": "Quanto custa um jin (500 g)? Dois yuan e cinquenta.",
+    "sourceIds": [
+      "de12861b-40b3-4c2e-bec6-8ce93a0466df"
+    ]
+  },
+  {
+    "id": "160cf5c7-767e-57c3-a461-e180f61600fe",
+    "hanzi": "一共多少钱？五块钱，不用找钱。太贵了！可以便宜吗？",
+    "pinyin": "Yígòng duōshao qián? Wǔ kuài qián, búyòng zhǎo qián. Tài guì le! Kěyǐ piányi ma?",
+    "meaning": "Quanto é no total? Cinco yuan, não precisa de troco. Está caro demais! Pode fazer mais barato?",
+    "sourceIds": [
+      "adeafe26-402a-4e62-aa2a-484d71a71ad0",
+      "4861d905-7b3e-4c6f-883e-9f058fb7c125"
+    ]
+  },
+  {
+    "id": "f3d36823-f591-50a7-a2e8-b9c5d27f9f51",
+    "hanzi": "我的钱很少，我要一个热狗。你要一份汉堡和一杯牛奶，还是鱼和米饭？",
+    "pinyin": "Wǒ de qián hěn shǎo, wǒ yào yí ge règǒu. Nǐ yào yí fèn hànbǎo hé yì bēi niúnǎi, háishi yú hé mǐfàn?",
+    "meaning": "Tenho pouco dinheiro, quero um cachorro-quente. Você quer um hambúrguer e um copo de leite, ou peixe e arroz?",
+    "sourceIds": [
+      "a2c09cc3-342d-45b4-89aa-b0af095e348a",
+      "a426f89e-0398-40eb-a83f-85f3247b16aa"
+    ]
+  },
+  {
+    "id": "443205ac-fe71-57bd-9eec-8c48e755aa19",
+    "hanzi": "我要一瓶汽水，不要喝酒。他要一杯茶。",
+    "pinyin": "Wǒ yào yì píng qìshuǐ, bú yào hē jiǔ. Tā yào yì bēi chá.",
+    "meaning": "Quero uma garrafa de refrigerante, não quero beber álcool. Ele quer uma xícara de chá.",
+    "sourceIds": [
+      "7b3c23fe-e5c5-4058-acf4-751f2944c378",
+      "0147078b-166c-4cce-a821-4fdee1b168e9"
+    ]
+  },
+  {
+    "id": "077b97a4-a150-5972-bdb8-ab1b377024f7",
+    "hanzi": "他喜欢喝可乐和啤酒，我喜欢喝果汁。你为什么买红葡萄酒？因为我爸爸爱喝。",
+    "pinyin": "Tā xǐhuan hē kělè hé píjiǔ, wǒ xǐhuan hē guǒzhī. Nǐ wèishénme mǎi hóng pútaojiǔ? Yīnwèi wǒ bàba ài hē.",
+    "meaning": "Ele gosta de coca-cola e cerveja, eu gosto de suco. Por que você compra vinho tinto? Porque meu pai adora beber.",
+    "sourceIds": [
+      "d339169a-fa3c-4866-9e59-59c1e2399e2f",
+      "15f50f1c-b92a-4ec4-95a7-47fcbb750fb2"
+    ]
+  },
+  {
+    "id": "dcc617cd-b108-5cb1-b386-5f6904ba0149",
+    "hanzi": "进来坐。你要喝什么？茶？咖啡？我只喝茶。",
+    "pinyin": "Jìn lái zuò. Nǐ yào hē shénme? Chá? Kāfēi? Wǒ zhǐ hē chá.",
+    "meaning": "Entre e sente-se. O que você quer beber? Chá? Café? Eu só bebo chá.",
+    "sourceIds": [
+      "8e52ea77-ee52-48de-b85a-69055aab645f",
+      "bd4a6b36-7dcf-47df-a297-376357bd68bc"
+    ]
+  },
+  {
+    "id": "2973cef0-37ea-5afb-a766-02800b70ccea",
+    "hanzi": "我们去饭馆吃中餐，怎么样？好，我吃素。这家酒店很有名，也有西餐。",
+    "pinyin": "Wǒmen qù fànguǎn chī zhōngcān, zěnmeyàng? Hǎo, wǒ chīsù. Zhè jiā jiǔdiàn hěn yǒumíng, yě yǒu xīcān.",
+    "meaning": "Que tal irmos ao restaurante comer comida chinesa? Está bem, eu sou vegetariana. Este hotel é muito famoso e também tem comida ocidental.",
+    "sourceIds": [
+      "7e4c21bf-2575-494f-98ae-c6bcaf9ebe05",
+      "9aa7b1e4-0652-4e3a-8f04-c743493ab562"
+    ]
+  },
+  {
+    "id": "2c749f92-3bcf-57c5-a35c-efa38a125bec",
+    "hanzi": "寿面很可口，蛋糕也很可口。早上我吃面包和鸭蛋，我的杯子很大。",
+    "pinyin": "Shòumiàn hěn kěkǒu, dàngāo yě hěn kěkǒu. Zǎoshang wǒ chī miànbāo hé yādàn, wǒ de bēizi hěn dà.",
+    "meaning": "O macarrão da longevidade é delicioso, e o bolo também. De manhã eu como pão e ovo de pata; a minha caneca é grande.",
+    "sourceIds": [
+      "ff0341b8-b2cf-4725-9982-71219ed7fee3",
+      "46538cf0-327c-472c-8823-1c99fe3f1405"
+    ]
+  },
+  {
+    "id": "abd0fc69-cb67-58eb-bf3f-3f5c4c40ea8a",
+    "hanzi": "我很饿，也很渴，还很累，很困。你吸烟不吸烟？我不吸烟。",
+    "pinyin": "Wǒ hěn è, yě hěn kě, hái hěn lèi, hěn kùn. Nǐ xīyān bù xīyān? Wǒ bù xīyān.",
+    "meaning": "Estou com fome, sede, cansaço e sono. Você fuma? Eu não fumo.",
+    "sourceIds": [
+      "259f0419-93f6-4514-bd4d-50580eba3472",
+      "794d7508-2c14-4939-afe8-b13c8e5eb18f"
+    ]
+  },
+  {
+    "id": "205f08d5-619d-5d26-8888-3888b05cf67e",
+    "hanzi": "公园里有两只鸭。我爱我的猫，也爱我的狗。",
+    "pinyin": "Gōngyuán lǐ yǒu liǎng zhī yā. Wǒ ài wǒ de māo, yě ài wǒ de gǒu.",
+    "meaning": "No parque há dois patos. Amo meu gato e também meu cachorro.",
+    "sourceIds": [
+      "35f2d984-a5f4-44e1-b722-301d0c5bbb53",
+      "253877d4-8e94-4702-9801-c0d33c502e43"
+    ]
+  },
+  {
+    "id": "59e806fa-9b7d-55ae-b0b3-1bb5df1a9edf",
+    "hanzi": "我们去公园散步，怎么样？他常常去体育馆游泳，我开车去玩儿。",
+    "pinyin": "Wǒmen qù gōngyuán sànbù, zěnmeyàng? Tā chángcháng qù tǐyùguǎn yóuyǒng, wǒ kāichē qù wánr.",
+    "meaning": "Que tal irmos passear no parque? Ele costuma ir ao ginásio nadar; eu vou de carro passear.",
+    "sourceIds": [
+      "0bcdee64-703d-4aa6-96ea-08ce9da5ee39",
+      "37863d78-a033-41cd-9a08-bd4c854f34c4",
+      "cc024a17-1bd1-4b8e-a546-993db59ff121"
+    ]
+  },
+  {
+    "id": "452e7734-f307-565e-a7f7-7c917be3ae8e",
+    "hanzi": "师傅，我们去医院，这条路怎么样？你应该打的去，不该开车。",
+    "pinyin": "Shīfu, wǒmen qù yīyuàn, zhè tiáo lù zěnmeyàng? Nǐ yīnggāi dǎdī qù, bù gāi kāichē.",
+    "meaning": "Motorista, vamos ao hospital. Que tal esta rua? Você deveria ir de táxi, não dirigir.",
+    "sourceIds": [
+      "505ce6d7-2814-4ba5-aa5b-03e38e7289fd",
+      "070052c7-ccf2-4c5d-ba8c-9853dbe9b96e"
+    ]
+  },
+  {
+    "id": "854947fc-7bdb-58e3-860d-29a9eff04058",
+    "hanzi": "我在餐厅前等你。我等你十分钟。很抱歉！没关系。",
+    "pinyin": "Wǒ zài cāntīng qián děng nǐ. Wǒ děng nǐ shí fēnzhōng. Hěn bàoqiàn! Méi guānxi.",
+    "meaning": "Espero você na frente do restaurante. Espero você por dez minutos. Sinto muito! Não tem problema.",
+    "sourceIds": [
+      "e6e752fe-059d-42aa-a37d-a23d1e347dfa",
+      "e2728a47-4e34-4bf3-be81-300a4d8e05a0"
+    ]
+  },
+  {
+    "id": "71ae38e9-2652-5fe4-8c52-d54d89285552",
+    "hanzi": "商店里有一台电脑和一辆车。银行在那儿，学院在这儿。厕所在哪儿？在三层。",
+    "pinyin": "Shāngdiàn lǐ yǒu yì tái diànnǎo hé yí liàng chē. Yínháng zài nàr, xuéyuàn zài zhèr. Cèsuǒ zài nǎr? Zài sān céng.",
+    "meaning": "Na loja há um computador e um carro. O banco fica ali, a faculdade fica aqui. Onde fica o banheiro? No terceiro andar.",
+    "sourceIds": [
+      "cc8da405-31a3-4774-a23f-ad56d057afd7",
+      "d4260f9a-6192-4f63-858e-93123929d934",
+      "bb012c41-b3b1-4914-97b0-ddf34c74b653"
+    ]
+  },
+  {
+    "id": "b60223d9-1624-5090-b42b-aecea4e81e30",
+    "hanzi": "我家在巴西，你是哪儿人？真巧！我也在这儿。",
+    "pinyin": "Wǒ jiā zài Bāxī, nǐ shì nǎr rén? Zhēn qiǎo! Wǒ yě zài zhèr.",
+    "meaning": "Minha casa fica no Brasil; de onde você é? Que coincidência! Eu também estou aqui.",
+    "sourceIds": [
+      "cd4d348a-0972-4cfe-91d4-214c7d974c14",
+      "ae1bb9b0-09fa-4d9a-85bd-2fad40b2907d"
+    ]
+  },
+  {
+    "id": "dd7201d0-ac71-5065-937d-3f722b31c276",
+    "hanzi": "我知道，当然可以。谢谢你！不用谢。再见！拜拜！",
+    "pinyin": "Wǒ zhīdào, dāngrán kěyǐ. Xièxie nǐ! Búyòng xiè. Zàijiàn! Báibái!",
+    "meaning": "Eu sei, claro que pode. Obrigada! De nada. Até logo! Tchau!",
+    "sourceIds": [
+      "6a73c35d-8947-4f68-98e7-a7d72e521b38",
+      "7fecf7f3-5e7d-40af-9d87-9bedd456b33f"
+    ]
+  },
+  {
+    "id": "445fe726-2c1f-565b-b6ec-5b175afefeea",
+    "hanzi": "我不会功夫，恐怕不行。我恐怕不能和你一起去。对不起！没事儿。",
+    "pinyin": "Wǒ bú huì gōngfu, kǒngpà bù xíng. Wǒ kǒngpà bù néng hé nǐ yìqǐ qù. Duìbuqǐ! Méi shìr.",
+    "meaning": "Não sei kung fu; receio que não dê certo. Receio não poder ir junto com você. Desculpe! Tudo bem.",
+    "sourceIds": [
+      "0a95956a-b0f8-4350-908d-b9f88c807374",
+      "2bda069b-fd4d-4b4f-b448-7d9ca1be5410"
+    ]
+  },
+  {
+    "id": "cec9a29d-7ac6-589d-8323-3c62b685cbe5",
+    "hanzi": "我今天有点儿不舒服，想去医院看病。在医院看病要挂号。医生说我的病不难。",
+    "pinyin": "Wǒ jīntiān yǒudiǎnr bù shūfu, xiǎng qù yīyuàn kànbìng. Zài yīyuàn kànbìng yào guàhào. Yīshēng shuō wǒ de bìng bù nán.",
+    "meaning": "Hoje estou me sentindo um pouco mal e quero ir ao hospital consultar o médico. Para consultar no hospital, é preciso fazer o registro. O médico disse que a minha doença não é difícil (de tratar).",
+    "sourceIds": [
+      "7333dde6-6648-452b-9de3-08b4e1dae13c",
+      "f058160e-40ce-4cac-a249-706ac08337fe",
+      "1932d3d6-b24c-4c64-a5d9-03185bbcbb2d"
+    ]
+  },
+  {
+    "id": "35f66a22-0eb1-55e4-814a-675118b96e5c",
+    "hanzi": "我嗓子发炎，还有点儿发烧，不能唱歌。",
+    "pinyin": "Wǒ sǎngzi fāyán, hái yǒudiǎnr fāshāo, bù néng chànggē.",
+    "meaning": "Minha garganta está inflamada, ainda estou com um pouco de febre e não consigo cantar.",
+    "sourceIds": [
+      "f70105cf-cd01-4d7f-82f6-5c53b16f9008",
+      "f65448ac-c6b1-41e0-a1dd-3e719f0c665e"
+    ]
+  },
+  {
+    "id": "e4e9ac4c-c205-5b93-96cf-cbc00bc86ba8",
+    "hanzi": "他牙疼，头也疼，不能吃东西。肚子不舒服，不能上课，要写请假条。",
+    "pinyin": "Tā yá téng, tóu yě téng, bù néng chī dōngxi. Dùzi bù shūfu, bù néng shàngkè, yào xiě qǐngjiàtiáo.",
+    "meaning": "Ele está com dor de dente e de cabeça, não consegue comer. Está com a barriga ruim, não pode ir à aula e precisa escrever um pedido de licença.",
+    "sourceIds": [
+      "a83af66f-554b-469c-b3fd-b32b231c0053",
+      "e42b282f-8999-4571-ac36-d0d9942bf266"
+    ]
+  },
+  {
+    "id": "c0907e8c-5e89-59bd-ad79-140c7859fa28",
+    "hanzi": "医生说我恐怕要开刀，还要打针。我愿意住院，因为我全身都疼。",
+    "pinyin": "Yīshēng shuō wǒ kǒngpà yào kāidāo, hái yào dǎzhēn. Wǒ yuànyì zhùyuàn, yīnwèi wǒ quánshēn dōu téng.",
+    "meaning": "O médico disse que talvez eu precise operar e ainda tomar injeção. Aceito ficar internado, porque meu corpo inteiro dói.",
+    "sourceIds": [
+      "5c90e5bb-80b0-453e-8934-5768801fe785",
+      "fac92a20-5279-405e-b392-711cbb45b069"
+    ]
+  },
+  {
+    "id": "888ab961-419d-5c97-8c6f-dc327dd87d60",
+    "hanzi": "医生要化验我的血、大便和小便。这个医院的医生全都很好。",
+    "pinyin": "Yīshēng yào huàyàn wǒ de xuè, dàbiàn hé xiǎobiàn. Zhège yīyuàn de yīshēng quán dōu hěn hǎo.",
+    "meaning": "O médico vai pedir exame do meu sangue, das fezes e da urina. Os médicos deste hospital são todos muito bons.",
+    "sourceIds": [
+      "daaa14ed-6eb4-4d0e-a6aa-c9b73331f904",
+      "49279fc6-82ee-465d-aa54-39feb261c3f8"
+    ]
+  },
+  {
+    "id": "52052962-e06e-555e-9052-ffd85cc60e85",
+    "hanzi": "你想吃中药还是西药？这个药有点儿贵。",
+    "pinyin": "Nǐ xiǎng chī zhōngyào háishi xīyào? Zhège yào yǒudiǎnr guì.",
+    "meaning": "Você quer tomar remédio chinês ou remédio ocidental? Este remédio é um pouco caro.",
+    "sourceIds": [
+      "18510217-c681-4f3a-8ec1-03e6e7ba80c1",
+      "37c3aade-c473-4ae8-b23a-a2cd59b98cbe"
+    ]
+  },
+  {
+    "id": "6cc58b93-f702-5431-aeb9-d6875a9e00cc",
+    "hanzi": "她每天早上锻炼，身体很好。天冷，你应该多穿衣服，多休息。",
+    "pinyin": "Tā měi tiān zǎoshang duànliàn, shēntǐ hěn hǎo. Tiān lěng, nǐ yīnggāi duō chuān yīfu, duō xiūxi.",
+    "meaning": "Ela se exercita toda manhã e tem boa saúde. Está frio; você deveria vestir mais roupa e descansar mais.",
+    "sourceIds": [
+      "7ee3c936-37f3-4d13-9e58-90f33728743b",
+      "b0b7ad14-471f-4546-89a8-5f2d4571a4fe",
+      "72d97f4e-ed08-48d7-b1be-9e022dcb6a6b"
+    ]
+  },
+  {
+    "id": "22261338-a88c-5339-b0be-02026c7a7891",
+    "hanzi": "我想租一套新房子，有两间卧室、一个客厅和厨房。这儿很方便，也很合适。",
+    "pinyin": "Wǒ xiǎng zū yí tào xīn fángzi, yǒu liǎng jiān wòshì, yí ge kètīng hé chúfáng. Zhèr hěn fāngbiàn, yě hěn héshì.",
+    "meaning": "Quero alugar um apartamento novo, com dois quartos, uma sala e cozinha. Aqui é muito prático e também muito adequado.",
+    "sourceIds": [
+      "dab73d19-5f0c-4310-9257-2cf64310a4e4",
+      "0136774c-b434-4668-b251-3f7cb93a9966"
+    ]
+  },
+  {
+    "id": "68af659f-58e7-594f-bfe0-aa0b8f443a97",
+    "hanzi": "租房公司可能能帮助你。听说那个姑娘很热心。",
+    "pinyin": "Zūfáng gōngsī kěnéng néng bāngzhù nǐ. Tīngshuō nàge gūniang hěn rèxīn.",
+    "meaning": "A imobiliária talvez possa te ajudar. Ouvi dizer que aquela moça é muito prestativa.",
+    "sourceIds": [
+      "5c4c0ee8-0747-4d09-a0e9-6d94acd96369",
+      "ce4aebf3-47b7-4ed1-83e8-9023cf4c2649"
+    ]
+  },
+  {
+    "id": "b2f0a2cd-54a4-54a9-a791-27f80dfb4924",
+    "hanzi": "喂，你好！我想找经理。我让他给我打电话。你的电话是多少？",
+    "pinyin": "Wèi, nǐ hǎo! Wǒ xiǎng zhǎo jīnglǐ. Wǒ ràng tā gěi wǒ dǎ diànhuà. Nǐ de diànhuà shì duōshao?",
+    "meaning": "Alô, oi! Quero falar com (procuro) o gerente. Pedi para ele me telefonar. Qual é o seu telefone?",
+    "sourceIds": [
+      "7ba0e446-5b4c-4c51-8d84-b3c16ebdab94",
+      "bf04049b-358e-4f6e-841d-48c7bdf9c269",
+      "870a0d31-2cf2-4ca1-b405-32749ff71809"
+    ]
+  },
+  {
+    "id": "526aca7b-0720-5117-ae70-82592c3bea8b",
+    "hanzi": "我得告诉你一件事儿。这件事儿怎么办？",
+    "pinyin": "Wǒ děi gàosu nǐ yí jiàn shìr. Zhè jiàn shìr zěnme bàn?",
+    "meaning": "Eu tenho que te contar uma coisa. Como resolver esse assunto?",
+    "sourceIds": [
+      "c0087ace-7564-4713-8774-5b04643e6f80",
+      "8939c2b6-f066-4104-8ac7-b128f8565fec"
+    ]
+  },
+  {
+    "id": "5a36ab27-3f91-54e7-9ac1-0e6a0b74f6a3",
+    "hanzi": "亲爱的妈妈，我很想你！去年我没回信，很抱歉。我跟妈妈说，她给我写一个便条。",
+    "pinyin": "Qīn'ài de māma, wǒ hěn xiǎng nǐ! Qùnián wǒ méi huíxìn, hěn bàoqiàn. Wǒ gēn māma shuō, tā gěi wǒ xiě yí ge biàntiáo.",
+    "meaning": "Querida mamãe, sinto muita saudade de você! Não respondi à carta no ano passado, sinto muito. Falo com minha mãe; ela escreve um bilhete para mim.",
+    "sourceIds": [
+      "55efcef6-4f14-47f9-a7f7-4fb6db4ae141",
+      "a43c8440-1438-4280-ade1-bb1ea0ef5485",
+      "de3ef1ce-fa24-48d4-b3e5-7bbb7a9cf7e1"
+    ]
+  },
+  {
+    "id": "2a9a4945-077c-5403-805c-48c696069cfc",
+    "hanzi": "房租包括水电费。我们过去吧。",
+    "pinyin": "Fángzū bāokuò shuǐdiànfèi. Wǒmen guòqù ba.",
+    "meaning": "O aluguel inclui água e luz. Vamos até lá.",
+    "sourceIds": [
+      "ecc4dda0-e676-417d-8789-860759d345c7",
+      "c217b6ad-e09d-4ca4-ac8b-e572d929bfd7"
+    ]
+  },
+  {
+    "id": "c7bf5cd3-e7a7-5257-a4ad-0b1ddf12261d",
+    "hanzi": "这个多少钱？便宜一点儿吧！我给你钱，你找钱。找我钱。一块钱是十毛钱，一毛钱是十分钱。",
+    "pinyin": "Zhège duōshao qián? Piányi yìdiǎnr ba! Wǒ gěi nǐ qián, nǐ zhǎoqián. Zhǎo wǒ qián. Yí kuài qián shì shí máo qián, yì máo qián shì shí fēn qián.",
+    "meaning": "Quanto custa isto? Faça um pouquinho mais barato! Eu te pago, você dá o troco. Me dê o troco. Um yuan equivale a dez jiao; um jiao equivale a dez fen.",
+    "sourceIds": []
+  },
+  {
+    "id": "784aa852-3f42-5bcf-beac-82c88dbe4f13",
+    "hanzi": "厨房在下，卧室在上。你出来吧，客厅很大。",
+    "pinyin": "Chúfáng zài xià, wòshì zài shàng. Nǐ chū lái ba, kètīng hěn dà.",
+    "meaning": "A cozinha fica embaixo, o quarto em cima. Venha para fora; a sala é grande.",
+    "sourceIds": []
+  },
+  {
+    "id": "fbad27fd-54ae-59ad-b448-dabee8309041",
+    "hanzi": "这个瓶子里有气。这儿没电，我想去饭馆吃面。",
+    "pinyin": "Zhège píngzi lǐ yǒu qì. Zhèr méi diàn, wǒ xiǎng qù fànguǎn chī miàn.",
+    "meaning": "Há ar nesta garrafa. Aqui está sem eletricidade; quero ir ao restaurante comer macarrão.",
+    "sourceIds": []
+  },
+  {
+    "id": "8d7c9695-378a-5c95-9418-a716dcacc9b1",
+    "hanzi": "介绍人说房租是一百块钱。这个数很小，你数一下钱。",
+    "pinyin": "Jièshàorén shuō fángzū shì yìbǎi kuài qián. Zhège shù hěn xiǎo, nǐ shǔ yíxià qián.",
+    "meaning": "O intermediário diz que o aluguel é cem yuan. Esse valor é pequeno; conte o dinheiro.",
+    "sourceIds": []
+  },
+  {
+    "id": "a8c1b751-b6ba-5461-a1e1-6548ea9c1cf9",
+    "hanzi": "二乘四等于八，十除二等于五。零加五等于五，九减四等于五。",
+    "pinyin": "Èr chéng sì děngyú bā, shí chú èr děngyú wǔ. Líng jiā wǔ děngyú wǔ, jiǔ jiǎn sì děngyú wǔ.",
+    "meaning": "Dois vezes quatro é igual a oito, dez dividido por dois é igual a cinco. Zero mais cinco é igual a cinco, nove menos quatro é igual a cinco.",
+    "sourceIds": [
+      "2ee581fa-7b97-498b-b169-6c294915bbdf",
+      "b887d34c-7e19-44db-abeb-70c0de120d73"
+    ]
+  }
+]

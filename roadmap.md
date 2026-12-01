@@ -24,6 +24,7 @@
 - [x] Conferir o verso das frases em uma sessão real, sem alterar respostas ou fila salva.
 
 # Vocabulário de moradia e revisão integral
+- [ ] Consolidar o conjunto completo solicitado em dezembro, com auditoria explícita de palavras, sentidos, componentes e radicais.
 - [ ] Cadastrar as palavras e radicais novos e atualizar os sentidos confirmados.
 - [ ] Consolidar frases sem perder cobertura de palavras completas, classificadores ou sentidos.
 - [ ] Preservar histórico e posição ao reduzir as frases das novas sessões.
