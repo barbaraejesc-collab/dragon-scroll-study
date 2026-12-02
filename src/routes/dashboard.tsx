@@ -41,7 +41,7 @@ function Dashboard() {
 
     const loadStats = async () => {
       const [{ count: totalCards }, { data: progress }, { data: sessions }, { data: profile }] = await Promise.all([
-        supabase.from("cards").select("*", { count: "exact", head: true }),
+        supabase.from("cards").select("*", { count: "exact", head: true }).eq("is_active", true),
         supabase.from("card_progress").select("card_id,correct_count,wrong_count").eq("user_id", user.id),
         supabase.from("study_sessions").select("study_date").eq("user_id", user.id).order("study_date", { ascending: false }),
         supabase.from("profiles").select("display_name").eq("id", user.id).maybeSingle(),

@@ -6,7 +6,7 @@ import { supabaseAdmin } from "@/integrations/supabase/client.server";
 let vocabCache: string | null = null;
 async function getVocab() {
   if (vocabCache) return vocabCache;
-  const { data } = await supabaseAdmin.from("cards").select("hanzi,pinyin,meaning");
+  const { data } = await supabaseAdmin.from("cards").select("hanzi,pinyin,meaning").eq("is_active", true);
   vocabCache = (data ?? [])
     .map((c) => `${c.hanzi} (${c.pinyin}) ${c.meaning}`)
     .join("\n");

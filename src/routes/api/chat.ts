@@ -12,6 +12,7 @@ async function getVocab() {
   const { data, error } = await supabaseAdmin
     .from("cards")
     .select("hanzi,pinyin,meaning,category")
+    .eq("is_active", true)
     .order("category");
   if (error || !data) return { vocab: "", hanziArr: [] as string[] };
   cachedVocab = data.map((c) => `${c.hanzi} | ${c.pinyin} | ${c.meaning} [${c.category}]`).join("\n");

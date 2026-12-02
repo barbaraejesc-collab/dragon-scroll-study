@@ -8,7 +8,7 @@ export const Route = createFileRoute("/api/vocab")({
     handlers: {
       GET: async () => {
         if (!cached) {
-          const { data } = await supabaseAdmin.from("cards").select("hanzi");
+          const { data } = await supabaseAdmin.from("cards").select("hanzi").eq("is_active", true);
           cached = (data ?? []).map((c) => c.hanzi as string).filter(Boolean);
         }
         return new Response(JSON.stringify({ hanzi: cached }), {
