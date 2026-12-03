@@ -44,7 +44,12 @@
     "可是",
     "才",
     "练习",
-    "只"
+    "只",
+    "与",
+    "雪",
+    "下雪",
+    "什么样",
+    "请"
   ],
   "forbiddenLexicalCompounds": [
     "大家",
@@ -518,7 +523,12 @@
     "鱼",
     "鸭",
     "鸭蛋",
-    "学习"
+    "学习",
+    "与",
+    "雪",
+    "下雪",
+    "什么样",
+    "请"
   ],
   "learnedWordSenses": [
     {
@@ -574,6 +584,24 @@
       "pinyin": "shǔ",
       "sense": "count",
       "cardId": "e88c7aac-7be6-414a-b1d9-51270bff189b"
+    },
+    {
+      "hanzi": "请",
+      "pinyin": "qǐng",
+      "sense": "invite",
+      "cardId": "762be074-c7d1-5e8c-9206-05b436709a35"
+    },
+    {
+      "hanzi": "请",
+      "pinyin": "qǐng",
+      "sense": "request",
+      "cardId": "762be074-c7d1-5e8c-9206-05b436709a35"
+    },
+    {
+      "hanzi": "请",
+      "pinyin": "qǐng",
+      "sense": "polite-request",
+      "cardId": "762be074-c7d1-5e8c-9206-05b436709a35"
     }
   ],
   "phrases": [
@@ -3133,7 +3161,7 @@
         "9d1fcd3e-a932-4511-a5c9-1dbfe2ad697e",
         "735095e0-145a-496b-a9e4-6831fa4fb808"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "cf1eab50-b383-55ba-9d1c-792f8cace333",
@@ -3164,7 +3192,7 @@
         "bb78e5ae-6d46-4fb3-aa94-bb3c63403fc3",
         "5b2e88f0-a3b4-4a00-a062-19970064f54a"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "c55fa5dd-3215-56c4-b942-1a8e77b13b33",
@@ -3187,7 +3215,7 @@
       "sourceIds": [
         "b4e9f2b0-f6a1-4701-a3d2-3cf10d442b4c"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "b59798a8-654c-5526-a902-e7b1001a4135",
@@ -3215,7 +3243,7 @@
         "52919cf2-2d83-4902-a5a9-fd51ca33694a",
         "f4ebd3f7-26e5-4822-85aa-ded8385b550e"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "218d7610-d012-5616-9dab-54d50a41fe59",
@@ -3242,7 +3270,7 @@
         "3ad2ccd4-f344-4375-a37b-c7725ea73d45",
         "fb780770-9ae1-4569-bd32-a3154c054cc3"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "d90026ef-930f-549f-be71-e678dfac4e33",
@@ -3268,7 +3296,7 @@
       "sourceIds": [
         "68a79451-2648-4c72-8f63-767156d34238"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "69c07dfe-0359-5a56-a771-8bf7dfd31704",
@@ -3301,7 +3329,7 @@
         "cbf7b878-71e3-48d1-8d7c-322d5bc8d40f",
         "1e378cfc-cd22-49b5-90c4-7eec06bdc53c"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "a1d65c20-7041-56a2-9efb-15a654b0d31b",
@@ -3326,7 +3354,7 @@
       "sourceIds": [
         "2a07ff84-9001-4529-b1ab-15e1cd3ce942"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "301572c5-9a10-58ef-a014-d8f9d9763d77",
@@ -3361,7 +3389,7 @@
         "e854ba39-6d93-4993-bf20-40eb199099cc",
         "193e49cc-bdb2-4ae0-bb51-336a00ad10d2"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "82cc9af4-777e-5ae3-aed8-9dd77da26c81",
@@ -3388,7 +3416,7 @@
         "938d641d-985d-44d8-8e5e-ce7c045f38cd",
         "bec3e518-f85e-4c4e-8638-c4c3efc60db9"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "e4d0c1a2-7dc7-5179-b8c5-652f431bcba9",
@@ -3412,7 +3440,7 @@
         "14e5a9da-33b6-47c1-8ec1-d5f572333e0e",
         "5366994b-a64f-4c16-9322-970974b2472c"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "f671fa05-1f0e-5192-a8e1-c8bf7d6ed2fd",
@@ -3441,7 +3469,7 @@
         "a5d65565-1767-4e9c-baa6-5693173fdea9",
         "a22276f2-9aec-452a-9ab0-34ecc00dd1b9"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "190f0b73-19ec-5e5e-953e-87333e3f4913",
@@ -3473,7 +3501,7 @@
         "916887ff-cf14-4ff3-a317-a8d2836d8c5c",
         "9ec96f06-4a1b-4658-bd06-8fc23a4c1749"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "7dd97d90-2785-5600-b912-962a2bfeff61",
@@ -3494,7 +3522,7 @@
       "sourceIds": [
         "ddecd9d0-4acb-4093-9003-a92fbcf583cc"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "0eb6b8d0-7691-5ba6-bb97-be3041653c3f",
@@ -3525,7 +3553,7 @@
       "sourceIds": [
         "840879ad-2ce8-4785-9132-2f4707b2d077"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "cd811602-40f9-5abd-bed6-68dbd552d59a",
@@ -3558,7 +3586,7 @@
         "160b6f88-fa49-43c4-81a5-81e6dfbce7af",
         "ba7386e2-02fb-40f9-b215-875ca4e4b999"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "6efae7b7-0f92-566a-962d-c90e6616e560",
@@ -3588,7 +3616,7 @@
         "a534ba1d-5c60-4877-af20-bbf897b57b47",
         "c23300d7-81da-49a6-85ed-e070eca7c037"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "4abe92f0-7301-5c98-a2c6-7f0332caf5ef",
@@ -3616,7 +3644,7 @@
         "b642cc7a-4d43-4627-b263-08d39e1d5df9",
         "d6295123-370b-4199-96f4-f71b25b74a0b"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "8a19e6bd-8ed1-554d-a1c8-4c1bdddbdc7c",
@@ -3650,7 +3678,7 @@
         "a2dabd99-6632-4a44-b15d-3519717d4306",
         "96b8766f-a9ab-4c0a-bfb9-e79596a45321"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "e618bfc6-1b4d-52a1-94d0-4d9a9396f20d",
@@ -3678,7 +3706,7 @@
         "b244aa7d-719e-4199-9270-5a06442e41f8",
         "ee57cff9-daed-470a-8516-bee0316a8582"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "5f9e2b51-4f1b-55ad-b35c-d98b237b2d7a",
@@ -3706,7 +3734,7 @@
         "e97b5a5e-1dcd-4f71-87a7-cf1e67c5bb41",
         "178c3624-7968-4aca-8cff-35fa1fb98daa"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "bccc2850-5f30-50f5-955e-998d7b17dc00",
@@ -3735,7 +3763,7 @@
         "9a8e5de5-d73f-4e70-9b24-83cecf19378b",
         "f22d524a-b77a-4a71-9314-333b770ac3fb"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "0e8fd894-a034-54a0-8947-f3df8f527d14",
@@ -3764,7 +3792,7 @@
         "593c2425-21c0-4b02-b03a-013f60d76ffc",
         "432d6f8a-3b0e-4b96-84e9-917be7e21dd2"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "3c9d0a0c-5bbf-5321-8007-305f81822534",
@@ -3796,7 +3824,7 @@
         "18741e74-c0ff-452e-b255-e1c3bf957cc7",
         "29067d22-d027-4613-9b8f-787f47705ae4"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "aae3f9d5-f88b-5ddc-9892-9a116038fbf2",
@@ -3835,7 +3863,7 @@
         "7eb60fa9-6da1-486b-8153-49503463c33d",
         "e847a36f-5648-4bea-8e0a-e257ea390a3d"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "3120a3c7-5d1c-59d9-880f-d198ff0b4340",
@@ -3869,7 +3897,7 @@
         "78c700ea-41c9-4bb7-9998-49bdd3b89660",
         "24ed2065-d749-4bb4-944e-c31b8b74b435"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "9605a491-58ed-5c16-b2a7-90331ff507ed",
@@ -3890,7 +3918,7 @@
       "sourceIds": [
         "8330cacc-0929-4413-9498-c5dafbf401e9"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "48ce9551-03dd-51bd-9fb8-a1b943801fec",
@@ -3916,7 +3944,7 @@
         "f18ed9a7-9970-404c-836a-91816ce10378",
         "56ca7578-2420-4770-8caa-e330ad2a804c"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "a893dc5b-df1d-51cd-88b1-3c0288a22d6d",
@@ -3950,7 +3978,7 @@
         "5fe70acf-c418-487b-a6a6-3ff3a3a81292",
         "18a1b979-3c37-41e8-b468-243e3a5d7c04"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "0618d110-2648-5d74-900e-817d2624a3ff",
@@ -3990,7 +4018,7 @@
         "2c929a8b-d731-47d1-bc23-9aef7710e2c6",
         "d41f8fb7-797c-4768-b05c-553c7a66c28c"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "973f2d0f-aa25-54da-98e6-38079c1f5480",
@@ -4023,7 +4051,7 @@
         "dbbe78bd-8530-40e8-9465-6784fe6471ed",
         "2eca12d4-000d-4fa1-86fa-8727e6b270fc"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "95eb8263-9316-5958-b7f7-202295b85aea",
@@ -4058,7 +4086,7 @@
         "6fd5cb13-8a97-4417-8a50-8998e791bc01",
         "77e0d63d-656e-4d0e-92b0-cdadb7262ec5"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "b155386c-03f5-5fcf-827a-d42155ec7003",
@@ -4095,7 +4123,7 @@
         "ec942e67-fe60-405f-9b95-30cbde0559de",
         "299fa83e-4dd0-4247-87e8-1aba56d28019"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "03f148ed-80f6-5d90-81dc-33fa51519f81",
@@ -4124,7 +4152,7 @@
         "407c7ad6-fc27-473c-8f00-9e86039acb7b",
         "0af32b04-5800-47eb-a778-c845e13baf73"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "8454461c-b574-5438-bdf9-a7fef7158ac3",
@@ -4149,7 +4177,7 @@
         "672cb3f1-5943-4fc6-b559-d5a17508343f",
         "00a8de55-4c6c-44ba-a1fc-07913624e3a0"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "ed3801ee-f052-5247-8f8c-36a8c826e167",
@@ -4167,7 +4195,7 @@
       "sourceIds": [
         "de12861b-40b3-4c2e-bec6-8ce93a0466df"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "160cf5c7-767e-57c3-a461-e180f61600fe",
@@ -4188,7 +4216,7 @@
         "adeafe26-402a-4e62-aa2a-484d71a71ad0",
         "4861d905-7b3e-4c6f-883e-9f058fb7c125"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "f3d36823-f591-50a7-a2e8-b9c5d27f9f51",
@@ -4225,7 +4253,7 @@
         "a2c09cc3-342d-45b4-89aa-b0af095e348a",
         "a426f89e-0398-40eb-a83f-85f3247b16aa"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "443205ac-fe71-57bd-9eec-8c48e755aa19",
@@ -4253,7 +4281,7 @@
         "7b3c23fe-e5c5-4058-acf4-751f2944c378",
         "0147078b-166c-4cce-a821-4fdee1b168e9"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "077b97a4-a150-5972-bdb8-ab1b377024f7",
@@ -4286,7 +4314,7 @@
         "d339169a-fa3c-4866-9e59-59c1e2399e2f",
         "15f50f1c-b92a-4ec4-95a7-47fcbb750fb2"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "dcc617cd-b108-5cb1-b386-5f6904ba0149",
@@ -4313,7 +4341,7 @@
         "8e52ea77-ee52-48de-b85a-69055aab645f",
         "bd4a6b36-7dcf-47df-a297-376357bd68bc"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "2973cef0-37ea-5afb-a766-02800b70ccea",
@@ -4345,7 +4373,7 @@
         "7e4c21bf-2575-494f-98ae-c6bcaf9ebe05",
         "9aa7b1e4-0652-4e3a-8f04-c743493ab562"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "2c749f92-3bcf-57c5-a35c-efa38a125bec",
@@ -4377,7 +4405,7 @@
         "ff0341b8-b2cf-4725-9982-71219ed7fee3",
         "46538cf0-327c-472c-8823-1c99fe3f1405"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "abd0fc69-cb67-58eb-bf3f-3f5c4c40ea8a",
@@ -4409,7 +4437,7 @@
         "259f0419-93f6-4514-bd4d-50580eba3472",
         "794d7508-2c14-4939-afe8-b13c8e5eb18f"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "205f08d5-619d-5d26-8888-3888b05cf67e",
@@ -4439,7 +4467,7 @@
         "35f2d984-a5f4-44e1-b722-301d0c5bbb53",
         "253877d4-8e94-4702-9801-c0d33c502e43"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "59e806fa-9b7d-55ae-b0b3-1bb5df1a9edf",
@@ -4469,7 +4497,7 @@
         "37863d78-a033-41cd-9a08-bd4c854f34c4",
         "cc024a17-1bd1-4b8e-a546-993db59ff121"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "452e7734-f307-565e-a7f7-7c917be3ae8e",
@@ -4499,7 +4527,7 @@
         "505ce6d7-2814-4ba5-aa5b-03e38e7289fd",
         "070052c7-ccf2-4c5d-ba8c-9853dbe9b96e"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "854947fc-7bdb-58e3-860d-29a9eff04058",
@@ -4527,7 +4555,7 @@
         "e6e752fe-059d-42aa-a37d-a23d1e347dfa",
         "e2728a47-4e34-4bf3-be81-300a4d8e05a0"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "71ae38e9-2652-5fe4-8c52-d54d89285552",
@@ -4564,7 +4592,7 @@
         "d4260f9a-6192-4f63-858e-93123929d934",
         "bb012c41-b3b1-4914-97b0-ddf34c74b653"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "b60223d9-1624-5090-b42b-aecea4e81e30",
@@ -4591,7 +4619,7 @@
         "cd4d348a-0972-4cfe-91d4-214c7d974c14",
         "ae1bb9b0-09fa-4d9a-85bd-2fad40b2907d"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "dd7201d0-ac71-5065-937d-3f722b31c276",
@@ -4614,7 +4642,7 @@
         "6a73c35d-8947-4f68-98e7-a7d72e521b38",
         "7fecf7f3-5e7d-40af-9d87-9bedd456b33f"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "445fe726-2c1f-565b-b6ec-5b175afefeea",
@@ -4645,7 +4673,7 @@
         "0a95956a-b0f8-4350-908d-b9f88c807374",
         "2bda069b-fd4d-4b4f-b448-7d9ca1be5410"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "cec9a29d-7ac6-589d-8323-3c62b685cbe5",
@@ -4681,7 +4709,7 @@
         "f058160e-40ce-4cac-a249-706ac08337fe",
         "1932d3d6-b24c-4c64-a5d9-03185bbcbb2d"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "35f66a22-0eb1-55e4-814a-675118b96e5c",
@@ -4704,7 +4732,7 @@
         "f70105cf-cd01-4d7f-82f6-5c53b16f9008",
         "f65448ac-c6b1-41e0-a1dd-3e719f0c665e"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "e4e9ac4c-c205-5b93-96cf-cbc00bc86ba8",
@@ -4737,7 +4765,7 @@
         "a83af66f-554b-469c-b3fd-b32b231c0053",
         "e42b282f-8999-4571-ac36-d0d9942bf266"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "c0907e8c-5e89-59bd-ad79-140c7859fa28",
@@ -4768,7 +4796,7 @@
         "5c90e5bb-80b0-453e-8934-5768801fe785",
         "fac92a20-5279-405e-b392-711cbb45b069"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "888ab961-419d-5c97-8c6f-dc327dd87d60",
@@ -4800,7 +4828,7 @@
         "daaa14ed-6eb4-4d0e-a6aa-c9b73331f904",
         "49279fc6-82ee-465d-aa54-39feb261c3f8"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "52052962-e06e-555e-9052-ffd85cc60e85",
@@ -4825,7 +4853,7 @@
         "18510217-c681-4f3a-8ec1-03e6e7ba80c1",
         "37c3aade-c473-4ae8-b23a-a2cd59b98cbe"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "6cc58b93-f702-5431-aeb9-d6875a9e00cc",
@@ -4857,7 +4885,7 @@
         "b0b7ad14-471f-4546-89a8-5f2d4571a4fe",
         "72d97f4e-ed08-48d7-b1be-9e022dcb6a6b"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "22261338-a88c-5339-b0be-02026c7a7891",
@@ -4893,7 +4921,7 @@
         "dab73d19-5f0c-4310-9257-2cf64310a4e4",
         "0136774c-b434-4668-b251-3f7cb93a9966"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "68af659f-58e7-594f-bfe0-aa0b8f443a97",
@@ -4918,7 +4946,7 @@
         "5c4c0ee8-0747-4d09-a0e9-6d94acd96369",
         "ce4aebf3-47b7-4ed1-83e8-9023cf4c2649"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "b2f0a2cd-54a4-54a9-a791-27f80dfb4924",
@@ -4951,7 +4979,7 @@
         "bf04049b-358e-4f6e-841d-48c7bdf9c269",
         "870a0d31-2cf2-4ca1-b405-32749ff71809"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "526aca7b-0720-5117-ae70-82592c3bea8b",
@@ -4977,7 +5005,7 @@
         "c0087ace-7564-4713-8774-5b04643e6f80",
         "8939c2b6-f066-4104-8ac7-b128f8565fec"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "5a36ab27-3f91-54e7-9ac1-0e6a0b74f6a3",
@@ -5016,7 +5044,7 @@
         "a43c8440-1438-4280-ade1-bb1ea0ef5485",
         "de3ef1ce-fa24-48d4-b3e5-7bbb7a9cf7e1"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "2a9a4945-077c-5403-805c-48c696069cfc",
@@ -5037,7 +5065,7 @@
         "ecc4dda0-e676-417d-8789-860759d345c7",
         "c217b6ad-e09d-4ca4-ac8b-e572d929bfd7"
       ],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "c7bf5cd3-e7a7-5257-a4ad-0b1ddf12261d",
@@ -5067,7 +5095,7 @@
         "十分钱"
       ],
       "sourceIds": [],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "784aa852-3f42-5bcf-beac-82c88dbe4f13",
@@ -5091,7 +5119,7 @@
         "大"
       ],
       "sourceIds": [],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "fbad27fd-54ae-59ad-b448-dabee8309041",
@@ -5117,7 +5145,7 @@
         "面"
       ],
       "sourceIds": [],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "8d7c9695-378a-5c95-9418-a716dcacc9b1",
@@ -5143,7 +5171,7 @@
         "钱"
       ],
       "sourceIds": [],
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "a8c1b751-b6ba-5461-a1e1-6548ea9c1cf9",
@@ -5177,6 +5205,1594 @@
         "2ee581fa-7b97-498b-b169-6c294915bbdf",
         "b887d34c-7e19-44db-abeb-70c0de120d73"
       ],
+      "is_active": false
+    },
+    {
+      "id": "edcfaa14-d8f1-5d8c-ac39-a144ee0acd66",
+      "category": "frase",
+      "hanzi": "你好，你叫什么名字？请问，你贵姓？她是谁？她姓什么？你是哪儿人？我家在巴西。真巧！我也在这儿。",
+      "pinyin": "nǐ hǎo ， nǐ jiào shén me míng zì ？ qǐng wèn ， nǐ guì xìng ？ tā shì shuí ？ tā xìng shén me ？ nǐ shì nǎ ér rén ？ wǒ jiā zài bā xī 。 zhēn qiǎo ！ wǒ yě zài zhè ér 。",
+      "meaning": "Olá, como você se chama? Com licença, qual é seu sobrenome? Quem é ela? Qual é o sobrenome dela? De onde você é? Minha família é do Brasil. Que coincidência! Eu também estou aqui.",
+      "tokens": [
+        "你",
+        "好",
+        "你",
+        "叫",
+        "什么",
+        "名字",
+        "请问",
+        "你",
+        "贵姓",
+        "她",
+        "是",
+        "谁",
+        "她",
+        "姓",
+        "什么",
+        "你",
+        "是",
+        "哪儿人",
+        "我",
+        "家",
+        "在",
+        "巴西",
+        "真",
+        "巧",
+        "我",
+        "也",
+        "在",
+        "这儿"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "bd9ca752-d003-522c-ade8-6d631e01c8cc",
+      "category": "frase",
+      "hanzi": "我介绍一下，这是我的朋友。认识你很高兴！这是我的名片。",
+      "pinyin": "wǒ jiè shào yí xià ， zhè shì wǒ de péng yǒu 。 rèn shi nǐ hěn gāo xìng ！ zhè shì wǒ de míng piàn 。",
+      "meaning": "Deixa eu apresentar: este é meu amigo. Prazer em conhecer você! Este é meu cartão de visita.",
+      "tokens": [
+        "我",
+        "介绍",
+        "一下",
+        "这",
+        "是",
+        "我",
+        "的",
+        "朋友",
+        "认识",
+        "你",
+        "很",
+        "高兴",
+        "这",
+        "是",
+        "我",
+        "的",
+        "名片"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "06f07d6f-561c-5fd5-93b3-6da61a796a84",
+      "category": "frase",
+      "hanzi": "这位先生是作家，那位小姐是教授。我哥哥是老师，姐姐是记者。",
+      "pinyin": "zhè wèi xiān shēng shì zuò jiā ， nà wèi xiǎo jiě shì jiào shòu 。 wǒ gē ge shì lǎo shī ， jiě jie shì jì zhě 。",
+      "meaning": "Este senhor é escritor, aquela senhorita é professora universitária. Meu irmão mais velho é professor, e minha irmã mais velha é jornalista.",
+      "tokens": [
+        "这",
+        "位",
+        "先生",
+        "是",
+        "作家",
+        "那",
+        "位",
+        "小姐",
+        "是",
+        "教授",
+        "我",
+        "哥哥",
+        "是",
+        "老师",
+        "姐姐",
+        "是",
+        "记者"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "1b3fb036-fabe-5057-a241-ac2ba68dc044",
+      "category": "frase",
+      "hanzi": "我爸爸是律师，妈妈是医生。她弟弟是司机，妹妹是售货员。她男朋友是企业家，很帅。我在公司工作，你做什么工作？",
+      "pinyin": "wǒ bà bà shì lǜ shī ， mā ma shì yī shēng 。 tā dì di shì sī jī ， mèi mei shì shòu huò yuán 。 tā nán péng yǒu shì qǐ yè jiā ， hěn shuài 。 wǒ zài gōng sī gōng zuò ， nǐ zuò shén me gōng zuò ？",
+      "meaning": "Meu pai é advogado, e minha mãe é médica. O irmão mais novo dela é motorista, e a irmã mais nova é vendedora. O namorado dela é empresário e muito charmoso. Eu trabalho numa empresa; qual é o seu trabalho?",
+      "tokens": [
+        "我",
+        "爸爸",
+        "是",
+        "律师",
+        "妈妈",
+        "是",
+        "医生",
+        "她",
+        "弟弟",
+        "是",
+        "司机",
+        "妹妹",
+        "是",
+        "售货员",
+        "她",
+        "男朋友",
+        "是",
+        "企业家",
+        "很",
+        "帅",
+        "我",
+        "在",
+        "公司",
+        "工作",
+        "你",
+        "做",
+        "什么",
+        "工作"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "7fcd288d-d62e-5665-911b-b46788a8c6f2",
+      "category": "frase",
+      "hanzi": "我有一个儿子和两个女儿，孩子们很可爱。我家有五口人：爸爸、妈妈、哥哥、妹妹和我。",
+      "pinyin": "wǒ yǒu yí gè ér zi hé liǎng gè nǚ ér ， hái zi men hěn kě ài 。 wǒ jiā yǒu wǔ kǒu rén ： bà ba 、 mā ma 、 gē ge 、 mèi mei hé wǒ 。",
+      "meaning": "Tenho um filho e duas filhas; as crianças são muito fofas. Na minha família somos cinco pessoas: papai, mamãe, meu irmão mais velho, minha irmã mais nova e eu.",
+      "tokens": [
+        "我",
+        "有",
+        "一",
+        "个",
+        "儿子",
+        "和",
+        "两",
+        "个",
+        "女儿",
+        "孩子",
+        "们",
+        "很",
+        "可爱",
+        "我",
+        "家",
+        "有",
+        "五",
+        "口",
+        "人",
+        "爸爸",
+        "妈妈",
+        "哥哥",
+        "妹妹",
+        "和",
+        "我"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "19acc273-cc62-533b-8faf-f6fde38a6a24",
+      "category": "frase",
+      "hanzi": "他的孙子、孙女、外孙和外孙女都在家。爷爷奶奶、外公外婆都很好，今天兄弟姐妹聚会。",
+      "pinyin": "tā de sūn zi 、 sūn nǚ 、 wài sūn hé wài sūn nǚ dōu zài jiā 。 yé ye nǎi nai 、 wài gōng wài pó dōu hěn hǎo ， jīn tiān xiōng dì jiě mèi jù huì 。",
+      "meaning": "Os netos e netas dele, tanto pelos filhos quanto pelas filhas, estão todos em casa. Os avós paternos e maternos estão bem; hoje os irmãos se reúnem.",
+      "tokens": [
+        "他",
+        "的",
+        "孙子",
+        "孙女",
+        "外孙",
+        "和",
+        "外孙女",
+        "都",
+        "在",
+        "家",
+        "爷爷",
+        "奶奶",
+        "外公",
+        "外婆",
+        "都",
+        "很",
+        "好",
+        "今天",
+        "兄弟姐妹",
+        "聚会"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "3510dee5-afb4-5c02-b0a0-3ea683ff9ddc",
+      "category": "frase",
+      "hanzi": "我一九九八年三月十四号出生，我属牛。孩子，你几岁？我六岁，我属狗。爷爷，你多大岁数？我七十九岁。",
+      "pinyin": "wǒ yī jiǔ jiǔ bā nián sān yuè shí sì hào chū shēng ， wǒ shǔ niú 。 hái zi ， nǐ jǐ suì ？ wǒ liù suì ， wǒ shǔ gǒu 。 yé ye ， nǐ duō dà suì shù ？ wǒ qī shí jiǔ suì 。",
+      "meaning": "Nasci em 14 de março de 1998 e sou do signo do boi. Criança, quantos anos você tem? Tenho seis e sou do signo do cão. Vovô, qual é a sua idade? Tenho setenta e nove anos.",
+      "tokens": [
+        "我",
+        "一九九八",
+        "年",
+        "三月",
+        "十四",
+        "号",
+        "出生",
+        "我",
+        "属",
+        "牛",
+        "孩子",
+        "你",
+        "几",
+        "岁",
+        "我",
+        "六",
+        "岁",
+        "我",
+        "属",
+        "狗",
+        "爷爷",
+        "你",
+        "多大",
+        "岁数",
+        "我",
+        "七十九",
+        "岁"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "e18081b3-7cc1-56de-9964-184c14fd44df",
+      "category": "frase",
+      "hanzi": "你的生日是什么时候？明天我过生日。祝你生日快乐！祝贺你！这是送给你的礼物。我们一起吃寿面和蛋糕吧，都很可口。",
+      "pinyin": "nǐ de shēng rì shì shén me shí hòu ？ míng tiān wǒ guò shēng rì 。 zhù nǐ shēng rì kuài lè ！ zhù hè nǐ ！ zhè shì sòng gěi nǐ de lǐ wù 。 wǒ men yì qǐ chī shòu miàn hé dàn gāo ba ， dōu hěn kě kǒu 。",
+      "meaning": "Quando é seu aniversário? Amanhã eu comemoro o meu. Feliz aniversário! Parabéns! Este presente é para você. Vamos comer macarrão da longevidade e bolo juntos; os dois são deliciosos.",
+      "tokens": [
+        "你",
+        "的",
+        "生日",
+        "是",
+        "什么时候",
+        "明天",
+        "我",
+        "过",
+        "生日",
+        "祝你生日快乐",
+        "祝贺",
+        "你",
+        "这",
+        "是",
+        "送",
+        "给",
+        "你",
+        "的",
+        "礼物",
+        "我",
+        "们",
+        "一起",
+        "吃",
+        "寿面",
+        "和",
+        "蛋糕",
+        "吧",
+        "都",
+        "很",
+        "可口"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "e3b4ea7f-5d18-54e8-9338-8436ba2cb9f4",
+      "category": "frase",
+      "hanzi": "一月、二月、三月很冷，四月、五月、六月很热。七月、八月也很热，九月、十月、十一月有点儿冷。今年十二月我想去中国，在中国生活很有意思。今天天气怎么样？下雪，雪很美。",
+      "pinyin": "yī yuè 、 èr yuè 、 sān yuè hěn lěng ， sì yuè 、 wǔ yuè 、 liù yuè hěn rè 。 qī yuè 、 bā yuè yě hěn rè ， jiǔ yuè 、 shí yuè 、 shí yī yuè yǒu diǎn er lěng 。 jīn nián shí èr yuè wǒ xiǎng qù zhōng guó ， zài zhōng guó shēng huó hěn yǒu yì sī 。 jīn tiān tiān qì zěn me yàng ？ xià xuě ， xuě hěn měi 。",
+      "meaning": "Janeiro, fevereiro e março são frios; abril, maio e junho são quentes. Julho e agosto também são quentes; setembro, outubro e novembro são um pouco frios. Em dezembro deste ano quero ir à China; viver lá é interessante. Como está o tempo hoje? Está nevando, e a neve é bonita.",
+      "tokens": [
+        "一月",
+        "二月",
+        "三月",
+        "很",
+        "冷",
+        "四月",
+        "五月",
+        "六月",
+        "很",
+        "热",
+        "七月",
+        "八月",
+        "也",
+        "很",
+        "热",
+        "九月",
+        "十月",
+        "十一月",
+        "有点儿",
+        "冷",
+        "今年",
+        "十二月",
+        "我",
+        "想",
+        "去",
+        "中国",
+        "在",
+        "中国",
+        "生活",
+        "很",
+        "有意思",
+        "今天",
+        "天气",
+        "怎么样",
+        "下雪",
+        "雪",
+        "很",
+        "美"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "ee599f9c-0054-57d1-a6dc-4bef8da11b36",
+      "category": "frase",
+      "hanzi": "一个星期有七天。星期一、星期二、星期三我很忙，星期四、星期五也很忙。星期六，一百多个学生参加聚会；星期天和星期日我都休息。昨天是星期日，明天是星期二。",
+      "pinyin": "yí gè xīng qī yǒu qī tiān 。 xīng qī yī 、 xīng qī èr 、 xīng qī sān wǒ hěn máng ， xīng qī sì 、 xīng qī wǔ yě hěn máng 。 xīng qī liù ， yì bǎi duō gè xué shēng cān jiā jù huì ； xīng qī tiān hé xīng qī rì wǒ dōu xiū xi 。 zuó tiān shì xīng qī rì ， míng tiān shì xīng qī èr 。",
+      "meaning": "Uma semana tem sete dias. Estou ocupada de segunda a quarta, e também na quinta e na sexta. No sábado, mais de cem estudantes participam do encontro; nos dois nomes para domingo, eu descanso. Ontem foi domingo, e amanhã é terça-feira.",
+      "tokens": [
+        "一",
+        "个",
+        "星期",
+        "有",
+        "七",
+        "天",
+        "星期一",
+        "星期二",
+        "星期三",
+        "我",
+        "很",
+        "忙",
+        "星期四",
+        "星期五",
+        "也",
+        "很",
+        "忙",
+        "星期六",
+        "一百多个",
+        "学生",
+        "参加",
+        "聚会",
+        "星期天",
+        "和",
+        "星期日",
+        "我",
+        "都",
+        "休息",
+        "昨天",
+        "是",
+        "星期日",
+        "明天",
+        "是",
+        "星期二"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "32838018-b99d-5e04-8864-53d6a0facff8",
+      "category": "frase",
+      "hanzi": "我上午九点钟上课，中午十二点钟吃饭，下午两点钟回宿舍睡觉。你几点钟起床？我早上六点钟起床，晚上十点钟睡。他十点钟才起床。",
+      "pinyin": "wǒ shàng wǔ jiǔ diǎn zhōng shàng kè ， zhōng wǔ shí èr diǎn zhōng chī fàn ， xià wǔ liǎng diǎn zhōng huí sù shè shuì jiào 。 nǐ jǐ diǎn zhōng qǐ chuáng ？ wǒ zǎo shàng liù diǎn zhōng qǐ chuáng ， wǎn shàng shí diǎn zhōng shuì 。 tā shí diǎn zhōng cái qǐ chuáng 。",
+      "meaning": "Tenho aula às nove da manhã, como ao meio-dia e volto ao dormitório às duas da tarde para dormir. A que horas você acorda? Acordo às seis da manhã e durmo às dez da noite. Ele só se levanta às dez.",
+      "tokens": [
+        "我",
+        "上午",
+        "九",
+        "点钟",
+        "上课",
+        "中午",
+        "十二",
+        "点钟",
+        "吃饭",
+        "下午",
+        "两",
+        "点钟",
+        "回",
+        "宿舍",
+        "睡觉",
+        "你",
+        "几",
+        "点钟",
+        "起床",
+        "我",
+        "早上",
+        "六",
+        "点钟",
+        "起床",
+        "晚上",
+        "十",
+        "点钟",
+        "睡",
+        "他",
+        "十",
+        "点钟",
+        "才",
+        "起床"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "3a167514-7b33-52b2-a5b1-4f89152da57c",
+      "category": "frase",
+      "hanzi": "现在几点钟？差一刻八点钟。很晚，我要回家。你什么时候来？我下午两点钟到。",
+      "pinyin": "xiàn zài jǐ diǎn zhōng ？ chà yí kè bā diǎn zhōng 。 hěn wǎn ， wǒ yào huí jiā 。 nǐ shén me shí hòu lái ？ wǒ xià wǔ liǎng diǎn zhōng dào 。",
+      "meaning": "Que horas são agora? Quinze para as oito. Está tarde, preciso voltar para casa. Quando você vem? Chego às duas da tarde.",
+      "tokens": [
+        "现在",
+        "几",
+        "点钟",
+        "差",
+        "一",
+        "刻",
+        "八",
+        "点钟",
+        "很",
+        "晚",
+        "我",
+        "要",
+        "回",
+        "家",
+        "你",
+        "什么时候",
+        "来",
+        "我",
+        "下午",
+        "两",
+        "点钟",
+        "到"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "a325cf12-04c7-5228-83d2-cdc55b90e01e",
+      "category": "frase",
+      "hanzi": "我想去，可是今天很忙，因为我要上课。明天有时间，我们一起去看电影吧。",
+      "pinyin": "wǒ xiǎng qù ， kě shì jīn tiān hěn máng ， yīn wèi wǒ yào shàng kè 。 míng tiān yǒu shí jiān ， wǒ men yì qǐ qù kàn diàn yǐng ba 。",
+      "meaning": "Quero ir, mas hoje estou ocupada porque tenho aula. Amanhã tenho tempo; vamos ver um filme juntos.",
+      "tokens": [
+        "我",
+        "想",
+        "去",
+        "可是",
+        "今天",
+        "很",
+        "忙",
+        "因为",
+        "我",
+        "要",
+        "上课",
+        "明天",
+        "有",
+        "时间",
+        "我",
+        "们",
+        "一起",
+        "去",
+        "看电影",
+        "吧"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "330ff43a-aad9-5eac-b9dc-9eb25e7d31c5",
+      "category": "frase",
+      "hanzi": "我们在学校学习，老师教我们写汉字。老师很有耐心，常常问问题。我请老师帮助我。你的中文真好啊！",
+      "pinyin": "wǒ men zài xué xiào xué xí ， lǎo shī jiào wǒ men xiě hàn zì 。 lǎo shī hěn yǒu nài xīn ， cháng cháng wèn wèn tí 。 wǒ qǐng lǎo shī bāng zhù wǒ 。 nǐ de zhōng wén zhēn hǎo a ！",
+      "meaning": "Estudamos na escola, e a professora nos ensina a escrever caracteres chineses. Ela é muito paciente e faz perguntas com frequência. Peço que a professora me ajude. Seu chinês é muito bom!",
+      "tokens": [
+        "我",
+        "们",
+        "在",
+        "学校",
+        "学习",
+        "老师",
+        "教",
+        "我",
+        "们",
+        "写",
+        "汉字",
+        "老师",
+        "很",
+        "有",
+        "耐心",
+        "常常",
+        "问",
+        "问题",
+        "我",
+        "请",
+        "老师",
+        "帮助",
+        "我",
+        "你",
+        "的",
+        "中文",
+        "真",
+        "好",
+        "啊"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "5fcb1fa0-cc89-5858-a909-e8157510e5c3",
+      "category": "frase",
+      "hanzi": "学中文容易不容易？不太容易。语言很有意思，汉字也不难。上课的时候，这张光盘很有意思。",
+      "pinyin": "xué zhōng wén róng yì bù róng yì ？ bú tài róng yì 。 yǔ yán hěn yǒu yì sī ， hàn zì yě bù nán 。 shàng kè de shí hòu ， zhè zhāng guāng pán hěn yǒu yì sī 。",
+      "meaning": "Aprender chinês é fácil? Não muito. Idiomas são interessantes, e os caracteres também não são difíceis. Durante a aula, este CD é muito interessante.",
+      "tokens": [
+        "学",
+        "中文",
+        "容易",
+        "不",
+        "容易",
+        "不",
+        "太",
+        "容易",
+        "语言",
+        "很",
+        "有意思",
+        "汉字",
+        "也",
+        "不",
+        "难",
+        "上课",
+        "的",
+        "时候",
+        "这",
+        "张",
+        "光盘",
+        "很",
+        "有意思"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "d99d604c-adff-5d01-861b-f9731906fa5a",
+      "category": "frase",
+      "hanzi": "你读一遍，再回答问题。第一个问题是这个，第二个呢？我的专业是英语，他是中文系的。",
+      "pinyin": "nǐ dú yí biàn ， zài huí dá wèn tí 。 dì yī gè wèn tí shì zhè ge ， dì èr gè ne ？ wǒ de zhuān yè shì yīng yǔ ， tā shì zhōng wén xì de 。",
+      "meaning": "Leia uma vez e depois responda. A primeira pergunta é esta; e a segunda? Minha especialização é inglês, e ele é do departamento de chinês.",
+      "tokens": [
+        "你",
+        "读",
+        "一",
+        "遍",
+        "再",
+        "回答",
+        "问题",
+        "第",
+        "一",
+        "个",
+        "问题",
+        "是",
+        "这",
+        "个",
+        "第",
+        "二",
+        "个",
+        "呢",
+        "我",
+        "的",
+        "专业",
+        "是",
+        "英语",
+        "他",
+        "是",
+        "中文",
+        "系",
+        "的"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "b89dc370-aac7-5a3b-84e5-656a4319bc4e",
+      "category": "frase",
+      "hanzi": "我会说一点儿汉语，也很快乐。这个外语课很有意思。我每天都练习汉字，我一步一步学习汉语。你在哪个学校学习？我在学院学习。",
+      "pinyin": "wǒ huì shuō yì diǎn ér hàn yǔ ， yě hěn kuài lè 。 zhè ge wài yǔ kè hěn yǒu yì sī 。 wǒ měi tiān dōu liàn xí hàn zì ， wǒ yí bù yi bù xué xí hàn yǔ 。 nǐ zài nǎ gè xué xiào xué xí ？ wǒ zài xué yuàn xué xí 。",
+      "meaning": "Sei falar um pouco de chinês e também sou muito feliz. Esta aula de língua estrangeira é interessante. Pratico caracteres todos os dias e aprendo chinês passo a passo. Em qual escola você estuda? Eu estudo nesta faculdade.",
+      "tokens": [
+        "我",
+        "会",
+        "说",
+        "一点儿",
+        "汉语",
+        "也",
+        "很",
+        "快乐",
+        "这",
+        "个",
+        "外语",
+        "课",
+        "很",
+        "有意思",
+        "我",
+        "每",
+        "天",
+        "都",
+        "练习",
+        "汉字",
+        "我",
+        "一",
+        "步",
+        "一",
+        "步",
+        "学习",
+        "汉语",
+        "你",
+        "在",
+        "哪",
+        "个",
+        "学校",
+        "学习",
+        "我",
+        "在",
+        "学院",
+        "学习"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "499d9524-ada8-58a9-a9a8-51e9d8f72295",
+      "category": "frase",
+      "hanzi": "我喜欢唱歌、跳舞，也喜欢听音乐。你听，他在唱歌。这个电影很有意思。他看报纸。",
+      "pinyin": "wǒ xǐ huan chàng gē 、 tiào wǔ ， yě xǐ huān tīng yīn yuè 。 nǐ tīng ， tā zài chàng gē 。 zhè ge diàn yǐng hěn yǒu yì sī 。 tā kàn bào zhǐ 。",
+      "meaning": "Gosto de cantar, dançar e também de ouvir música. Escute, ele está cantando. Este filme é muito interessante. Ele lê o jornal.",
+      "tokens": [
+        "我",
+        "喜欢",
+        "唱歌",
+        "跳舞",
+        "也",
+        "喜欢",
+        "听音乐",
+        "你",
+        "听",
+        "他",
+        "在",
+        "唱歌",
+        "这",
+        "个",
+        "电影",
+        "很",
+        "有意思",
+        "他",
+        "看",
+        "报纸"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "440752c1-540f-5ad4-94c9-14c07ba8195a",
+      "category": "frase",
+      "hanzi": "这是我的照片，我们在这儿拍照。我的手机里有一张她的照片，照片里的影很美。",
+      "pinyin": "zhè shì wǒ de zhào piàn ， wǒ men zài zhè ér pāi zhào 。 wǒ de shǒu jī lǐ yǒu yì zhāng tā de zhào piàn ， zhào piàn lǐ de yǐng hěn měi 。",
+      "meaning": "Esta é minha foto; vamos tirar fotos aqui. Há uma foto dela no meu celular, e a sombra na foto é bonita.",
+      "tokens": [
+        "这",
+        "是",
+        "我",
+        "的",
+        "照片",
+        "我",
+        "们",
+        "在",
+        "这儿",
+        "拍照",
+        "我",
+        "的",
+        "手机",
+        "里",
+        "有",
+        "一",
+        "张",
+        "她",
+        "的",
+        "照片",
+        "照片",
+        "里",
+        "的",
+        "影",
+        "很",
+        "美"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "0352d462-bb9f-56ff-8452-403540a63f44",
+      "category": "frase",
+      "hanzi": "我买一支笔、一个本子和一本书。这是我的尺子和橡皮。",
+      "pinyin": "wǒ mǎi yì zhī bǐ 、 yí gè běn zi hé yì běn shū 。 zhè shì wǒ de chǐ zi hé xiàng pí 。",
+      "meaning": "Compro uma caneta, um caderno e um livro. Esta é minha régua, e esta é minha borracha.",
+      "tokens": [
+        "我",
+        "买",
+        "一",
+        "支",
+        "笔",
+        "一",
+        "个",
+        "本子",
+        "和",
+        "一",
+        "本",
+        "书",
+        "这",
+        "是",
+        "我",
+        "的",
+        "尺子",
+        "和",
+        "橡皮"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "23b7ea4b-1fc1-5884-8206-b45a5ed9045f",
+      "category": "frase",
+      "hanzi": "那个笔袋很小，是我的。那是我的表，很漂亮。嗯，这家商店的包有很多颜色，这个包是红的。商店九点钟开，快来吧！",
+      "pinyin": "nà ge bǐ dài hěn xiǎo ， shì wǒ de 。 nà shì wǒ de biǎo ， hěn piào liang 。 ǹg ， zhè jiā shāng diàn de bāo yǒu hěn duō yán sè ， zhè ge bāo shì hóng de 。 shāng diàn jiǔ diǎn zhōng kāi ， kuài lái ba ！",
+      "meaning": "Aquele estojo é pequeno e é meu. Aquele é meu relógio, muito bonito. Aham, as bolsas desta loja têm muitas cores; esta é vermelha. A loja abre às nove, venha logo!",
+      "tokens": [
+        "那",
+        "个",
+        "笔袋",
+        "很",
+        "小",
+        "是",
+        "我",
+        "的",
+        "那",
+        "是",
+        "我",
+        "的",
+        "表",
+        "很",
+        "漂亮",
+        "嗯",
+        "这",
+        "家",
+        "商店",
+        "的",
+        "包",
+        "有",
+        "很",
+        "多",
+        "颜色",
+        "这",
+        "个",
+        "包",
+        "是",
+        "红",
+        "的",
+        "商店",
+        "九",
+        "点钟",
+        "开",
+        "快",
+        "来",
+        "吧"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "aa82957e-fb67-52fd-b2ed-a5809199e74a",
+      "category": "frase",
+      "hanzi": "她在商场买一件红衣服。这件衣服很合适，可是太贵了！可以便宜吗？便宜一点儿吧！他卖很多东西。",
+      "pinyin": "tā zài shāng chǎng mǎi yí jiàn hóng yī fu 。 zhè jiàn yī fu hěn hé shì ， kě shì tài guì le ！ kě yǐ pián yi ma ？ pián yi yì diǎn ér ba ！ tā mài hěn duō dōng xī 。",
+      "meaning": "Ela compra uma roupa vermelha no shopping. Esta roupa é muito adequada, mas está cara demais! Pode ser mais barato? Faça um pouquinho mais barato! Ele vende muitas coisas.",
+      "tokens": [
+        "她",
+        "在",
+        "商场",
+        "买",
+        "一",
+        "件",
+        "红",
+        "衣服",
+        "这",
+        "件",
+        "衣服",
+        "很",
+        "合适",
+        "可是",
+        "太贵了！",
+        "可以便宜吗？",
+        "便宜一点儿",
+        "吧",
+        "他",
+        "卖",
+        "很",
+        "多",
+        "东西"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "9139eec5-78c5-5580-a29a-55f83ead27d4",
+      "category": "frase",
+      "hanzi": "苹果、香蕉、葡萄都很便宜。我要半斤苹果。一斤多少钱？两块五毛钱。",
+      "pinyin": "píng guǒ 、 xiāng jiāo 、 pú táo dōu hěn pián yi 。 wǒ yào bàn jīn píng guǒ 。 yì jīn duō shǎo qián ？ liǎng kuài wǔ máo qián 。",
+      "meaning": "Maçãs, bananas e uvas estão todas baratas. Quero meio jin de maçãs. Quanto custa um jin? Dois yuan e cinquenta.",
+      "tokens": [
+        "苹果",
+        "香蕉",
+        "葡萄",
+        "都",
+        "很",
+        "便宜",
+        "我",
+        "要",
+        "半",
+        "斤",
+        "苹果",
+        "一",
+        "斤",
+        "多少",
+        "钱",
+        "两块五毛钱"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "5f7625ff-20a0-5ef6-843a-55fee2845199",
+      "category": "frase",
+      "hanzi": "这个多少钱？五块钱，不用找钱。苹果和香蕉一共多少钱？我给你钱，你找钱。请找我钱。",
+      "pinyin": "zhè ge duō shǎo qián ？ wǔ kuài qián ， bú yòng zhǎo qián 。 píng guǒ hé xiāng jiāo yí gòng duō shǎo qián ？ wǒ gěi nǐ qián ， nǐ zhǎo qián 。 qǐng zhǎo wǒ qián 。",
+      "meaning": "Quanto custa isto? Cinco yuan, sem precisar de troco. Quanto custam as maçãs e as bananas no total? Eu te pago, e você dá o troco. Por favor, me dê o troco.",
+      "tokens": [
+        "这",
+        "个",
+        "多少",
+        "钱",
+        "五块钱",
+        "不用找钱",
+        "苹果",
+        "和",
+        "香蕉",
+        "一共",
+        "多少",
+        "钱",
+        "我",
+        "给",
+        "你",
+        "钱",
+        "你",
+        "找钱",
+        "请",
+        "找我钱"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "aab3baaa-60d8-5193-a515-1c1a560f4a29",
+      "category": "frase",
+      "hanzi": "一块钱是十毛钱，一毛钱是十分钱。二乘四等于八，十除二等于五。零加五等于五，九减四等于五。",
+      "pinyin": "yí kuài qián shì shí máo qián ， yì máo qián shì shí fēn qián 。 èr chéng sì děng yú bā ， shí chú èr děng yú wǔ 。 líng jiā wǔ děng yú wǔ ， jiǔ jiǎn sì děng yú wǔ 。",
+      "meaning": "Um yuan equivale a dez jiao, e um jiao equivale a dez fen. Dois vezes quatro é oito; dez dividido por dois é cinco. Zero mais cinco é cinco; nove menos quatro é cinco.",
+      "tokens": [
+        "一块钱",
+        "是",
+        "十毛钱",
+        "一毛钱",
+        "是",
+        "十分钱",
+        "二",
+        "乘",
+        "四",
+        "等于",
+        "八",
+        "十",
+        "除",
+        "二",
+        "等于",
+        "五",
+        "零",
+        "加",
+        "五",
+        "等于",
+        "五",
+        "九",
+        "减",
+        "四",
+        "等于",
+        "五"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "f0f91528-ff74-556c-8cf2-66f58e19118e",
+      "category": "frase",
+      "hanzi": "我请朋友吃中餐。我们去饭馆，怎么样？好，我吃素。这家酒店很有名，也有西餐。",
+      "pinyin": "wǒ qǐng péng yǒu chī zhōng cān 。 wǒ men qù fàn guǎn ， zěn me yàng ？ hǎo ， wǒ chī sù 。 zhè jiā jiǔ diàn hěn yǒu míng ， yě yǒu xī cān 。",
+      "meaning": "Convido meu amigo para comer comida chinesa. Que tal irmos ao restaurante? Está bem, eu sou vegetariana. Este hotel é famoso e também tem comida ocidental.",
+      "tokens": [
+        "我",
+        "请",
+        "朋友",
+        "吃",
+        "中餐",
+        "我",
+        "们",
+        "去",
+        "饭馆",
+        "怎么样",
+        "好",
+        "我",
+        "吃素",
+        "这",
+        "家",
+        "酒店",
+        "很",
+        "有名",
+        "也",
+        "有",
+        "西餐"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "0eed5511-4e30-5e38-b301-80c48fae699a",
+      "category": "frase",
+      "hanzi": "我很饿，也很渴。我要一个热狗和一杯牛奶。你要一份汉堡，还是鱼和米饭？",
+      "pinyin": "wǒ hěn è ， yě hěn kě 。 wǒ yào yí gè rè gǒu hé yì bēi niú nǎi 。 nǐ yào yí fèn hàn bǎo ， hái shì yú hé mǐ fàn ？",
+      "meaning": "Estou com muita fome e também com sede. Quero um cachorro-quente e um copo de leite. Você quer um hambúrguer ou peixe com arroz?",
+      "tokens": [
+        "我",
+        "很",
+        "饿",
+        "也",
+        "很",
+        "渴",
+        "我",
+        "要",
+        "一",
+        "个",
+        "热狗",
+        "和",
+        "一",
+        "杯",
+        "牛奶",
+        "你",
+        "要",
+        "一",
+        "份",
+        "汉堡",
+        "还是",
+        "鱼",
+        "和",
+        "米饭"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "6ce10378-7e95-5f21-b36f-325a4814cdd2",
+      "category": "frase",
+      "hanzi": "我要一瓶汽水，不要喝酒。他要一杯茶。她喜欢喝可乐和啤酒，我喜欢喝果汁。他喝很少酒。",
+      "pinyin": "wǒ yào yì píng qì shuǐ ， bú yào hē jiǔ 。 tā yào yì bēi chá 。 tā xǐ huan hē kě lè hé pí jiǔ ， wǒ xǐ huan hē guǒ zhī 。 tā hē hěn shǎo jiǔ 。",
+      "meaning": "Quero uma garrafa de refrigerante e não quero beber álcool. Ele quer uma xícara de chá. Ela gosta de cola e cerveja; eu gosto de suco. Ele bebe pouco álcool.",
+      "tokens": [
+        "我",
+        "要",
+        "一",
+        "瓶",
+        "汽水",
+        "不",
+        "要",
+        "喝",
+        "酒",
+        "他",
+        "要",
+        "一",
+        "杯",
+        "茶",
+        "她",
+        "喜欢",
+        "喝",
+        "可乐",
+        "和",
+        "啤酒",
+        "我",
+        "喜欢",
+        "喝",
+        "果汁",
+        "他",
+        "喝",
+        "很",
+        "少",
+        "酒"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "e4b990cd-b689-50b0-b8be-118d1b31ab77",
+      "category": "frase",
+      "hanzi": "你为什么买红葡萄酒？因为我爸爸爱喝。进来坐，你要喝咖啡还是茶？我只喝茶。",
+      "pinyin": "nǐ wèi shén me mǎi hóng pú táo jiǔ ？ yīn wèi wǒ bà ba ài hē 。 jìn lái zuò ， nǐ yào hē kā fēi hái shì chá ？ wǒ zhī hē chá 。",
+      "meaning": "Por que você compra vinho tinto? Porque meu pai adora beber. Entre e sente-se; você quer café ou chá? Eu só bebo chá.",
+      "tokens": [
+        "你",
+        "为什么",
+        "买",
+        "红葡萄酒",
+        "因为",
+        "我",
+        "爸爸",
+        "爱",
+        "喝",
+        "进",
+        "来",
+        "坐",
+        "你",
+        "要",
+        "喝",
+        "咖啡",
+        "还是",
+        "茶",
+        "我",
+        "只",
+        "喝",
+        "茶"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "00e8064c-0c81-5933-a85d-039dd7e94364",
+      "category": "frase",
+      "hanzi": "早上我吃面包和鸭蛋，我的杯子很大。这个汽水瓶子里有气。晚上我去饭馆吃面。",
+      "pinyin": "zǎo shàng wǒ chī miàn bāo hé yā dàn ， wǒ de bēi zi hěn dà 。 zhè ge qì shuǐ píng zi lǐ yǒu qì 。 wǎn shàng wǒ qù fàn guǎn chī miàn 。",
+      "meaning": "De manhã como pão e ovo de pata; meu copo é grande. Há gás nesta garrafa de refrigerante. À noite vou ao restaurante comer macarrão.",
+      "tokens": [
+        "早上",
+        "我",
+        "吃",
+        "面包",
+        "和",
+        "鸭蛋",
+        "我",
+        "的",
+        "杯子",
+        "很",
+        "大",
+        "这",
+        "个",
+        "汽水",
+        "瓶子",
+        "里",
+        "有",
+        "气",
+        "晚上",
+        "我",
+        "去",
+        "饭馆",
+        "吃",
+        "面"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "75067709-a506-5b06-99d4-9dbcdbceab89",
+      "category": "frase",
+      "hanzi": "公园里有两只鸭。我爱我的猫，也爱我的狗。我们去公园散步，他常常去体育馆游泳。",
+      "pinyin": "gōng yuán lǐ yǒu liǎng zhī yā 。 wǒ ài wǒ de māo ， yě ài wǒ de gǒu 。 wǒ men qù gōng yuán sàn bù ， tā cháng cháng qù tǐ yù guǎn yóu yǒng 。",
+      "meaning": "Há dois patos no parque. Amo meu gato e também meu cachorro. Vamos caminhar no parque; ele costuma nadar no ginásio.",
+      "tokens": [
+        "公园",
+        "里",
+        "有",
+        "两",
+        "只",
+        "鸭",
+        "我",
+        "爱",
+        "我",
+        "的",
+        "猫",
+        "也",
+        "爱",
+        "我",
+        "的",
+        "狗",
+        "我",
+        "们",
+        "去",
+        "公园",
+        "散步",
+        "他",
+        "常常",
+        "去",
+        "体育馆",
+        "游泳"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "39dfc3df-b7e6-5d45-8d76-3c3c0ffd1070",
+      "category": "frase",
+      "hanzi": "这是一辆车。我开车去玩儿。师傅，我们去医院，这条路怎么样？你应该打的去，不该开车。",
+      "pinyin": "zhè shì yí liàng chē 。 wǒ kāi chē qù wán ér 。 shī fu ， wǒ men qù yī yuàn ， zhè tiáo lù zěn me yàng ？ nǐ yīng gāi dǎ de qù ， bù gāi kāi chē 。",
+      "meaning": "Este é um carro. Vou passear de carro. Motorista, vamos ao hospital; como é este caminho? Você deveria ir de táxi, não deveria dirigir.",
+      "tokens": [
+        "这",
+        "是",
+        "一",
+        "辆",
+        "车",
+        "我",
+        "开车",
+        "去",
+        "玩儿",
+        "师傅",
+        "我",
+        "们",
+        "去",
+        "医院",
+        "这",
+        "条",
+        "路",
+        "怎么样",
+        "你",
+        "应该",
+        "打的",
+        "去",
+        "不",
+        "该",
+        "开车"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "389dbd53-dcdc-5bfa-ac17-428fd3754c7c",
+      "category": "frase",
+      "hanzi": "商店里有一台电脑。银行在那儿，厕所在哪儿？在三层。我在餐厅前等你，等十分钟。很抱歉！没关系。",
+      "pinyin": "shāng diàn lǐ yǒu yì tái diàn nǎo 。 yín háng zài nà ér ， cè suǒ zài nǎ ér ？ zài sān céng 。 wǒ zài cān tīng qián děng nǐ ， děng shí fēn zhōng 。 hěn bào qiàn ！ méi guān xì 。",
+      "meaning": "Há um computador na loja. O banco fica ali; onde fica o banheiro? No terceiro andar. Espero você em frente ao restaurante, por dez minutos. Sinto muito! Não tem problema.",
+      "tokens": [
+        "商店",
+        "里",
+        "有",
+        "一",
+        "台",
+        "电脑",
+        "银行",
+        "在",
+        "那儿",
+        "厕所",
+        "在",
+        "哪儿",
+        "在",
+        "三",
+        "层",
+        "我",
+        "在",
+        "餐厅",
+        "前",
+        "等",
+        "你",
+        "等",
+        "十",
+        "分钟",
+        "很",
+        "抱歉",
+        "没关系"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "341efb5f-83d9-58e3-ac9e-5cb2138d1b48",
+      "category": "frase",
+      "hanzi": "我知道，当然可以。谢谢你！不用谢。再见！拜拜！我不会功夫，恐怕不行。对不起！没事儿。",
+      "pinyin": "wǒ zhī dào ， dāng rán kě yǐ 。 xiè xiè nǐ ！ bú yòng xiè 。 zài jiàn ！ bài bài ！ wǒ bú huì gōng fū ， kǒng pà bù xíng 。 duì bù qǐ ！ méi shì ér 。",
+      "meaning": "Eu sei, claro que pode. Obrigada! De nada. Até logo! Tchau! Não sei kung fu e receio não conseguir. Desculpe! Tudo bem.",
+      "tokens": [
+        "我",
+        "知道",
+        "当然",
+        "可以",
+        "谢谢",
+        "你",
+        "不用谢",
+        "再见",
+        "拜拜",
+        "我",
+        "不",
+        "会",
+        "功夫",
+        "恐怕",
+        "不",
+        "行",
+        "对不起",
+        "没事儿"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "5d684f7f-7548-5994-a860-fef40708753d",
+      "category": "frase",
+      "hanzi": "我今天有点儿不舒服，想去医院看病。在医院看病要挂号。医生，我的病怎么样？我嗓子发炎，还有点儿发烧。他牙疼，头也疼，肚子不舒服。我很累，也很困。我请医生帮助我。我常常感冒。",
+      "pinyin": "wǒ jīn tiān yǒu diǎn er bù shū fú ， xiǎng qù yī yuàn kàn bìng 。 zài yī yuàn kàn bìng yào guà hào 。 yī shēng ， wǒ de bìng zěn me yàng ？ wǒ sǎng zi fā yán ， hái yǒu diǎn er fā shāo 。 tā yá téng ， tóu yě téng ， dù zǐ bù shū fú 。 wǒ hěn lèi ， yě hěn kùn 。 wǒ qǐng yī shēng bāng zhù wǒ 。 wǒ cháng cháng gǎn mào 。",
+      "meaning": "Hoje estou me sentindo um pouco mal e quero consultar no hospital. Para consultar, preciso fazer o registro. Doutor, como está minha doença? Minha garganta está inflamada, e ainda estou com um pouco de febre. Ele está com dor de dente e de cabeça, e a barriga está ruim. Estou cansada e com sono. Peço que o médico me ajude. Costumo ficar resfriada.",
+      "tokens": [
+        "我",
+        "今天",
+        "有点儿",
+        "不",
+        "舒服",
+        "想",
+        "去",
+        "医院",
+        "看病",
+        "在",
+        "医院",
+        "看病",
+        "要",
+        "挂号",
+        "医生",
+        "我",
+        "的",
+        "病",
+        "怎么样",
+        "我",
+        "嗓子",
+        "发炎",
+        "还",
+        "有点儿",
+        "发烧",
+        "他",
+        "牙",
+        "疼",
+        "头",
+        "也",
+        "疼",
+        "肚子",
+        "不",
+        "舒服",
+        "我",
+        "很",
+        "累",
+        "也",
+        "很",
+        "困",
+        "我",
+        "请",
+        "医生",
+        "帮助",
+        "我",
+        "我",
+        "常常",
+        "感冒"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "4c079287-3d18-5e96-9e6c-c350148d5362",
+      "category": "frase",
+      "hanzi": "他不能上课，要写请假条。医生说我恐怕要开刀，还要打针。我愿意住院，因为我全身都疼。医生要化验我的血、大便和小便。",
+      "pinyin": "tā bù néng shàng kè ， yào xiě qǐng jiǎ tiáo 。 yī shēng shuō wǒ kǒng pà yào kāi dāo ， hái yào dǎ zhēn 。 wǒ yuàn yì zhù yuàn ， yīn wèi wǒ quán shēn dōu téng 。 yī shēng yào huà yàn wǒ de xuè 、 dà biàn hé xiǎo biàn 。",
+      "meaning": "Ele não pode ir à aula e precisa escrever um pedido de licença. O médico diz que receio precisar operar e ainda tomar injeção. Aceito ficar internado porque meu corpo inteiro dói. O médico vai pedir exames do meu sangue, fezes e urina.",
+      "tokens": [
+        "他",
+        "不",
+        "能",
+        "上课",
+        "要",
+        "写",
+        "请假条",
+        "医生",
+        "说",
+        "我",
+        "恐怕",
+        "要",
+        "开刀",
+        "还",
+        "要",
+        "打针",
+        "我",
+        "愿意",
+        "住院",
+        "因为",
+        "我",
+        "全身",
+        "都",
+        "疼",
+        "医生",
+        "要",
+        "化验",
+        "我",
+        "的",
+        "血",
+        "大便",
+        "和",
+        "小便"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "5d666f2d-a7d1-5f2c-979a-e05e2ee8a8a1",
+      "category": "frase",
+      "hanzi": "你想吃中药还是西药？这个药有点儿贵。这个医院的医生全都很好。她每天早上锻炼，身体很好。天很冷，你应该多穿衣服，多休息，少吸烟。",
+      "pinyin": "nǐ xiǎng chī zhōng yào hái shì xī yào ？ zhè ge yào yǒu diǎn er guì 。 zhè ge yī yuàn de yī shēng quán dōu hěn hǎo 。 tā měi tiān zǎo shàng duàn liàn ， shēn tǐ hěn hǎo 。 tiān hěn lěng ， nǐ yīng gāi duō chuān yī fu ， duō xiū xi ， shǎo xī yān 。",
+      "meaning": "Você quer tomar remédio chinês ou ocidental? Este remédio é um pouco caro. Os médicos deste hospital são todos muito bons. Ela se exercita toda manhã e tem boa saúde. Está frio; você deveria vestir mais roupa, descansar mais e fumar menos.",
+      "tokens": [
+        "你",
+        "想",
+        "吃",
+        "中药",
+        "还是",
+        "西药",
+        "这",
+        "个",
+        "药",
+        "有点儿",
+        "贵",
+        "这",
+        "个",
+        "医院",
+        "的",
+        "医生",
+        "全",
+        "都",
+        "很",
+        "好",
+        "她",
+        "每",
+        "天",
+        "早上",
+        "锻炼",
+        "身体",
+        "很",
+        "好",
+        "天",
+        "很",
+        "冷",
+        "你",
+        "应该",
+        "多",
+        "穿",
+        "衣服",
+        "多",
+        "休息",
+        "少",
+        "吸烟"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "48e2f2aa-91e5-50a0-9d41-d186eb948404",
+      "category": "frase",
+      "hanzi": "经理问我：“你想租什么样的房子？”我与男朋友回答：“我们想找一套新房子，有两间卧室、一个客厅和厨房。这儿很方便，也很合适。”",
+      "pinyin": "jīng lǐ wèn wǒ ：“ nǐ xiǎng zū shén me yàng de fáng zǐ ？” wǒ yǔ nán péng yǒu huí dá ：“ wǒ men xiǎng zhǎo yí tào xīn fáng zi ， yǒu liǎng jiān wò shì 、 yí gè kè tīng hé chú fáng 。 zhè ér hěn fāng biàn ， yě hěn hé shì 。”",
+      "meaning": "O gerente me pergunta: “Que tipo de imóvel você quer alugar?” Meu namorado e eu respondemos: “Procuramos um imóvel novo com dois quartos, uma sala e uma cozinha. Aqui é prático e muito adequado.”",
+      "tokens": [
+        "经理",
+        "问",
+        "我",
+        "你",
+        "想",
+        "租",
+        "什么样",
+        "的",
+        "房子",
+        "我",
+        "与",
+        "男朋友",
+        "回答",
+        "我",
+        "们",
+        "想",
+        "找",
+        "一",
+        "套",
+        "新",
+        "房子",
+        "有",
+        "两",
+        "间",
+        "卧室",
+        "一",
+        "个",
+        "客厅",
+        "和",
+        "厨房",
+        "这儿",
+        "很",
+        "方便",
+        "也",
+        "很",
+        "合适"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "c63c852f-7b81-5618-ac93-f101b7e25227",
+      "category": "frase",
+      "hanzi": "租房公司可能能帮助你。听说那个姑娘很热心。请问，房租包括水电费？房子没电，怎么办？",
+      "pinyin": "zū fáng gōng sī kě néng néng bāng zhù nǐ 。 tīng shuō nà ge gū niáng hěn rè xīn 。 qǐng wèn ， fáng zū bāo kuò shuǐ diàn fèi ？ fáng zi méi diàn ， zěn me bàn ？",
+      "meaning": "A imobiliária talvez possa ajudar você. Ouvi dizer que aquela moça é muito prestativa. Com licença, o aluguel inclui água e eletricidade? O imóvel está sem eletricidade; como resolvemos?",
+      "tokens": [
+        "租房公司",
+        "可能",
+        "能",
+        "帮助",
+        "你",
+        "听说",
+        "那",
+        "个",
+        "姑娘",
+        "很",
+        "热心",
+        "请问",
+        "房租",
+        "包括",
+        "水电费",
+        "房子",
+        "没",
+        "电",
+        "怎么",
+        "办"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "a773c9e1-3964-5019-9940-5fd007d7c97d",
+      "category": "frase",
+      "hanzi": "上一个房子很大，下一个房子很小。你出来吧，我们过去吧。介绍人说房租是一百块钱。这个数很小，你数一下钱。",
+      "pinyin": "shàng yí gè fáng zi hěn dà ， xià yí gè fáng zi hěn xiǎo 。 nǐ chū lái ba ， wǒ men guò qù ba 。 jiè shào rén shuō fáng zū shì yì bǎi kuài qián 。 zhè ge shù hěn xiǎo ， nǐ shù yí xià qián 。",
+      "meaning": "O imóvel anterior era grande, e o próximo é pequeno. Venha para fora; vamos até lá. O intermediário diz que o aluguel é cem yuan. Esse número é pequeno; conte o dinheiro.",
+      "tokens": [
+        "上",
+        "一",
+        "个",
+        "房子",
+        "很",
+        "大",
+        "下",
+        "一",
+        "个",
+        "房子",
+        "很",
+        "小",
+        "你",
+        "出",
+        "来",
+        "吧",
+        "我",
+        "们",
+        "过去",
+        "吧",
+        "介绍人",
+        "说",
+        "房租",
+        "是",
+        "一百",
+        "块钱",
+        "这",
+        "个",
+        "数",
+        "很",
+        "小",
+        "你",
+        "数",
+        "一下",
+        "钱"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "91178a62-29e1-51dc-888b-92261558fba8",
+      "category": "frase",
+      "hanzi": "喂，你好！我想找经理。我让他给我打电话。你的电话是多少？我得告诉你一件事儿。这件事儿怎么办？",
+      "pinyin": "wèi ， nǐ hǎo ！ wǒ xiǎng zhǎo jīng lǐ 。 wǒ ràng tā gěi wǒ dǎ diàn huà 。 nǐ de diàn huà shì duō shǎo ？ wǒ dé gào sù nǐ yí jiàn shì ér 。 zhè jiàn shì ér zěn me bàn ？",
+      "meaning": "Alô, oi! Quero falar com o gerente. Vou pedir que ele me telefone. Qual é o seu número de telefone? Preciso contar uma coisa a você. Como resolvemos esse assunto?",
+      "tokens": [
+        "喂",
+        "你",
+        "好",
+        "我",
+        "想",
+        "找",
+        "经理",
+        "我",
+        "让",
+        "他",
+        "给",
+        "我",
+        "打电话",
+        "你",
+        "的",
+        "电话",
+        "是",
+        "多少",
+        "我",
+        "得",
+        "告诉",
+        "你",
+        "一",
+        "件",
+        "事儿",
+        "这",
+        "件",
+        "事儿",
+        "怎么",
+        "办"
+      ],
+      "sourceIds": [],
+      "is_active": true
+    },
+    {
+      "id": "5e5a61f0-f11e-5a9b-afed-3230f6e4be92",
+      "category": "frase",
+      "hanzi": "我跟妈妈说：“亲爱的妈妈，我很想你！去年我没回信，很抱歉。这个便条是给你的。”",
+      "pinyin": "wǒ gēn mā ma shuō ：“ qīn ài de mā ma ， wǒ hěn xiǎng nǐ ！ qù nián wǒ méi huí xìn ， hěn bào qiàn 。 zhè ge biàn tiáo shì gěi nǐ de 。”",
+      "meaning": "Eu digo à minha mãe: “Querida mamãe, sinto muita saudade de você! Não respondi à sua carta no ano passado, sinto muito. Este bilhete é para você.”",
+      "tokens": [
+        "我",
+        "跟",
+        "妈妈",
+        "说",
+        "亲爱",
+        "的",
+        "妈妈",
+        "我",
+        "很",
+        "想",
+        "你",
+        "去年",
+        "我",
+        "没",
+        "回信",
+        "很",
+        "抱歉",
+        "这",
+        "个",
+        "便条",
+        "是",
+        "给",
+        "你",
+        "的"
+      ],
+      "sourceIds": [],
       "is_active": true
     }
   ],
