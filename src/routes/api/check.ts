@@ -1,30 +1,33 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { generateText } from "ai";
+import type { SupabaseClient } from "@supabase/supabase-js";
+import type { Database } from "@/integrations/supabase/types";
 import { createLovableAiGatewayProvider } from "@/lib/ai-gateway";
-import { supabaseAdmin } from "@/integrations/supabase/client.server";
+import { authenticateApiRequest } from "@/lib/api-auth";
 
-let vocabCache: string | null = null;
-async function getVocab() {
-  if (vocabCache) return vocabCache;
-  const { data } = await supabaseAdmin.from("cards").select("hanzi,pinyin,meaning").eq("is_active", true);
-  vocabCache = (data ?? [])
+async function getVocab(supabase: SupabaseClient<Database>) {
+  const { data } = await supabase.from("cards").select("hanzi,pinyin,meaning").eq("is_active", true);
+  return (data ?? [])
     .map((c) => `${c.hanzi} (${c.pinyin}) ${c.meaning}`)
     .join("\n");
-  return vocabCache;
 }
 
 export const Route = createFileRoute("/api/check")({
   server: {
     handlers: {
       POST: async ({ request }: { request: Request }) => {
-        const { text } = (await request.json()) as { text?: string };
-        if (!text || !text.trim()) {
+        const auth = await authenticateApiRequest(request);
+        if (!auth.ok) return auth.response;
+
+        const body = (await request.json().catch(() => null)) as { text?: unknown } | null;
+        const text = typeof body?.text === "string" ? body.text.trim() : "";
+        if (!text || text.length > 1000) {
           return new Response("Missing text", { status: 400 });
         }
-        const key = process.env.LOVABLE_API_KEY;
+        const key = process.env["LOVABLE_API_KEY"];
         if (!key) return new Response("Missing LOVABLE_API_KEY", { status: 500 });
 
-        const vocab = await getVocab();
+        const vocab = await getVocab(auth.supabase);
         const gateway = createLovableAiGatewayProvider(key);
         const { text: out } = await generateText({
           model: gateway("google/gemini-2.5-flash"),

@@ -1,23 +1,21 @@
 import "@tanstack/react-start";
 import { createFileRoute } from "@tanstack/react-router";
 import { convertToModelMessages, streamText, type UIMessage } from "ai";
+import type { SupabaseClient } from "@supabase/supabase-js";
+import type { Database } from "@/integrations/supabase/types";
 import { createLovableAiGatewayProvider } from "@/lib/ai-gateway";
-import { supabaseAdmin } from "@/integrations/supabase/client.server";
+import { authenticateApiRequest } from "@/lib/api-auth";
 
-let cachedVocab: string | null = null;
-let cachedHanziArr: string[] | null = null;
-
-async function getVocab() {
-  if (cachedVocab && cachedHanziArr) return { vocab: cachedVocab, hanziArr: cachedHanziArr };
-  const { data, error } = await supabaseAdmin
+async function getVocab(supabase: SupabaseClient<Database>) {
+  const { data, error } = await supabase
     .from("cards")
     .select("hanzi,pinyin,meaning,category")
     .eq("is_active", true)
     .order("category");
   if (error || !data) return { vocab: "", hanziArr: [] as string[] };
-  cachedVocab = data.map((c) => `${c.hanzi} | ${c.pinyin} | ${c.meaning} [${c.category}]`).join("\n");
-  cachedHanziArr = data.map((c) => c.hanzi);
-  return { vocab: cachedVocab, hanziArr: cachedHanziArr };
+  const vocab = data.map((c) => `${c.hanzi} | ${c.pinyin} | ${c.meaning} [${c.category}]`).join("\n");
+  const hanziArr = data.map((c) => c.hanzi);
+  return { vocab, hanziArr };
 }
 
 // Extract conversation text and compute which vocab entries have appeared.
@@ -126,11 +124,18 @@ export const Route = createFileRoute("/api/chat")({
   server: {
     handlers: {
       POST: async ({ request }: { request: Request }) => {
-        const { messages } = (await request.json()) as { messages: UIMessage[] };
-        const key = process.env.LOVABLE_API_KEY;
+        const auth = await authenticateApiRequest(request);
+        if (!auth.ok) return auth.response;
+
+        const body = (await request.json().catch(() => null)) as { messages?: UIMessage[] } | null;
+        if (!body || !Array.isArray(body.messages)) {
+          return new Response("Invalid messages", { status: 400 });
+        }
+        const { messages } = body;
+        const key = process.env["LOVABLE_API_KEY"];
         if (!key) return new Response("Missing LOVABLE_API_KEY", { status: 500 });
 
-        const { vocab, hanziArr } = await getVocab();
+        const { vocab, hanziArr } = await getVocab(auth.supabase);
         const { used, remaining } = computeUsage(messages, hanziArr);
         const hanziList = hanziArr.join(" ");
 

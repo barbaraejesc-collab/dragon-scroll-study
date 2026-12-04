@@ -197,8 +197,7 @@ function FlashcardsPage() {
       }
 
       setLoaded(true);
-      const today = new Date().toISOString().slice(0, 10);
-      supabase.from("study_sessions").insert({ user_id: user.id, study_date: today }).then(() => {});
+      supabase.rpc("record_study_session").then(() => {});
     })();
   }, [user, errorsMode, sem, types]);
 
@@ -247,23 +246,17 @@ function FlashcardsPage() {
     };
     setProgress((p) => ({ ...p, [current.id]: next }));
 
-    const row = {
-      user_id: user.id,
-      card_id: current.id,
-      correct_count: next.correct,
-      wrong_count: next.wrong,
-      last_seen_at: new Date().toISOString(),
-      updated_at: new Date().toISOString(),
-    };
+    const answerEvent = { card_id: current.id, is_correct: correct };
     if (!isOnline()) {
-      queueProgress(row);
+      queueProgress(answerEvent);
     } else {
-      const { error: upsertErr } = await supabase
-        .from("card_progress")
-        .upsert(row, { onConflict: "user_id,card_id" });
-      if (upsertErr) {
-        console.error("[flashcards] falha ao salvar pontuação:", upsertErr);
-        queueProgress(row);
+      const { error: rpcErr } = await supabase.rpc("record_card_answer", {
+        _card_id: current.id,
+        _is_correct: correct,
+      });
+      if (rpcErr) {
+        console.error("[flashcards] falha ao salvar pontuação:", rpcErr);
+        queueProgress(answerEvent);
       }
     }
 
@@ -302,10 +295,16 @@ function FlashcardsPage() {
       setOffline(false);
       const pending = takePendingProgress();
       if (!pending.length) return;
-      const { error } = await supabase
-        .from("card_progress")
-        .upsert(pending, { onConflict: "user_id,card_id" });
-      if (error) restorePendingProgress(pending);
+      const failed: typeof pending = [];
+      for (const item of pending) {
+        if (typeof item.card_id !== "string" || typeof item.is_correct !== "boolean") continue;
+        const { error } = await supabase.rpc("record_card_answer", {
+          _card_id: item.card_id,
+          _is_correct: item.is_correct,
+        });
+        if (error) failed.push(item);
+      }
+      if (failed.length) restorePendingProgress(failed);
     };
     void sync();
     const onOffline = () => setOffline(true);

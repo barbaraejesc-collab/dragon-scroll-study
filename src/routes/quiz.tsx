@@ -54,8 +54,7 @@ function QuizPage() {
       setCards(c);
       setQuestions(shuffle(c).slice(0, Math.min(QUIZ_SIZE, c.length)));
       setLoaded(true);
-      const today = new Date().toISOString().slice(0, 10);
-      supabase.from("study_sessions").insert({ user_id: user.id, study_date: today }).then(() => {});
+      supabase.rpc("record_study_session").then(() => {});
     })();
   }, [user]);
 
@@ -78,25 +77,10 @@ function QuizPage() {
       playWrong();
       setScore((s) => ({ ...s, wrong: s.wrong + 1 }));
     }
-    // persist progress
-    const { data: existing } = await supabase
-      .from("card_progress")
-      .select("correct_count,wrong_count")
-      .eq("user_id", user.id)
-      .eq("card_id", current.id)
-      .maybeSingle();
-    const prev = existing ?? { correct_count: 0, wrong_count: 0 };
-    await supabase.from("card_progress").upsert(
-      {
-        user_id: user.id,
-        card_id: current.id,
-        correct_count: prev.correct_count + (correct ? 1 : 0),
-        wrong_count: prev.wrong_count + (correct ? 0 : 1),
-        last_seen_at: new Date().toISOString(),
-        updated_at: new Date().toISOString(),
-      },
-      { onConflict: "user_id,card_id" }
-    );
+    await supabase.rpc("record_card_answer", {
+      _card_id: current.id,
+      _is_correct: correct,
+    });
   }, [picked, current, user]);
 
   const next = useCallback(() => {

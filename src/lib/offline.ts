@@ -17,13 +17,9 @@ type CachedSession = {
   savedAt: number;
 };
 
-type PendingProgress = {
-  user_id: string;
+export type PendingProgress = {
   card_id: string;
-  correct_count: number;
-  wrong_count: number;
-  last_seen_at: string;
-  updated_at: string;
+  is_correct: boolean;
 };
 
 const SESSION_PREFIX = "offline-session:";
@@ -72,11 +68,10 @@ export function loadOfflineSession(scope: string): CachedSession | null {
   return read<CachedSession>(SESSION_PREFIX + scope);
 }
 
-/** Store a progress row locally so it can be pushed once the connection is back. */
+/** Store an answer event locally so it can be pushed once the connection is back. */
 export function queueProgress(row: PendingProgress) {
   const pending = read<PendingProgress[]>(PENDING_KEY) ?? [];
-  const rest = pending.filter((p) => !(p.user_id === row.user_id && p.card_id === row.card_id));
-  write(PENDING_KEY, [...rest, row]);
+  write(PENDING_KEY, [...pending, row]);
 }
 
 export function takePendingProgress(): PendingProgress[] {

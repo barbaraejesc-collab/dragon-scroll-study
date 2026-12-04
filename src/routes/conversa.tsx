@@ -5,6 +5,7 @@ import { DefaultChatTransport } from "ai";
 import { ArrowLeft, Send, Volume2, Eye, EyeOff, Languages, CheckCircle2, Loader2 } from "lucide-react";
 import { pinyin } from "pinyin-pro";
 import { useAuth } from "@/lib/auth-context";
+import { supabase } from "@/integrations/supabase/client";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { speakZh } from "@/lib/tts";
@@ -69,7 +70,18 @@ function ConversaPage() {
       .catch(() => {});
   }, []);
 
-  const transport = useMemo(() => new DefaultChatTransport({ api: "/api/chat" }), []);
+  const transport = useMemo(
+    () =>
+      new DefaultChatTransport({
+        api: "/api/chat",
+        headers: async (): Promise<Record<string, string>> => {
+          const { data } = await supabase.auth.getSession();
+          const token = data.session?.access_token;
+          return token ? { Authorization: `Bearer ${token}` } : {};
+        },
+      }),
+    []
+  );
   const { messages, sendMessage, status, error } = useChat({ transport });
 
   const isLoading = status === "submitted" || status === "streaming";
@@ -113,9 +125,14 @@ function ConversaPage() {
   const handleCheck = async (id: string, text: string) => {
     setChecks((s) => ({ ...s, [id]: { loading: true } }));
     try {
+      const { data: sessionData } = await supabase.auth.getSession();
+      const token = sessionData.session?.access_token;
       const r = await fetch("/api/check", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: {
+          "Content-Type": "application/json",
+          ...(token ? { Authorization: `Bearer ${token}` } : {}),
+        },
         body: JSON.stringify({ text }),
       });
       const d = await r.json();

@@ -24,6 +24,7 @@ export type Database = {
           user_id: string
           wrong_count: number
         }
+        ComputedFields: never
         Insert: {
           card_id: string
           correct_count?: number
@@ -64,6 +65,7 @@ export type Database = {
           pinyin: string
           semester: number
         }
+        ComputedFields: never
         Insert: {
           card_type?: string
           category: string
@@ -99,6 +101,7 @@ export type Database = {
           titulo: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           conteudo: string
           created_at?: string
@@ -131,6 +134,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           current_index?: number
           queue?: string[]
@@ -157,6 +161,7 @@ export type Database = {
           display_name: string | null
           id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           display_name?: string | null
@@ -176,6 +181,7 @@ export type Database = {
           study_date: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -195,7 +201,14 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      [_ in never]: never
+      record_card_answer: {
+        Args: { _card_id: string; _is_correct: boolean }
+        Returns: undefined
+      }
+      record_study_session: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
     }
     Enums: {
       [_ in never]: never
