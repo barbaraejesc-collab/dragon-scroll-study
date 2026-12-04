@@ -8,13 +8,13 @@ const active = audit.phrases.filter((phrase) => phrase.is_active);
 const activeById = new Map(active.map((phrase) => [phrase.id, phrase]));
 const hanziOnly = (text: string) => text.replace(/[^\u3400-\u9fff]/g, '');
 
-test('consolidates to 70 contexts preserving 458 existing vocabulary cards, confirmed 学习 and 45 radicals', () => {
-  expect(active).toHaveLength(70);
-  expect(cards).toHaveLength(70);
-  expect(coverage.inventory).toHaveLength(504);
-  expect(coverage.inventory.filter((card) => card.card_type === 'word')).toHaveLength(459);
+test('consolidates to 42 strategic dialogues preserving 464 vocabulary words and 45 radicals', () => {
+  expect(active).toHaveLength(42);
+  expect(cards).toHaveLength(42);
+  expect(coverage.inventory).toHaveLength(509);
+  expect(coverage.inventory.filter((card) => card.card_type === 'word')).toHaveLength(464);
   expect(coverage.inventory.filter((card) => card.card_type === 'radical')).toHaveLength(45);
-  expect(new Set(coverage.inventory.map((card) => card.id)).size).toBe(504);
+  expect(new Set(coverage.inventory.map((card) => card.id)).size).toBe(509);
   expect(new Set(coverage.activePhraseIds)).toEqual(new Set(active.map((phrase) => phrase.id)));
 });
 
@@ -63,7 +63,7 @@ for (const sense of coverage.senses) {
   });
 }
 
-for (const word of ['姑娘', '听说', '听', '得', '告诉', '件', '步', '电', '影', '电影', '找', '房子', '租', '套', '厨房', '房租', '租房公司', '办', '打电话', '电话', '让', '帮助', '喂', '间', '卧室', '客厅', '经理', '可能', '等', '包括', '水电费', '亲爱', '想', '方便', '巧', '热心', '合适', '新', '回信', '过去', '去年']) {
+for (const word of ['姑娘', '听说', '听', '得', '告诉', '件', '步', '电', '影', '电影', '找', '房子', '租', '套', '厨房', '房租', '租房公司', '办', '打电话', '电话', '让', '帮助', '喂', '间', '卧室', '客厅', '经理', '可能', '等', '包括', '水电费', '亲爱', '想', '方便', '巧', '热心', '合适', '新', '回信', '过去', '去年', '与', '雪', '下雪', '什么样', '请']) {
   test(`practices the complete newly supplied word ${word}`, () => {
     expect(active.some((phrase) => phrase.tokens.includes(word))).toBe(true);
   });
@@ -82,7 +82,7 @@ test('keeps the nine bound components distinct from independently practiced word
 
 test('retains explanations for every archived ID and exact historical text', () => {
   const historical = audit.phrases.filter((phrase) => !phrase.is_active);
-  expect(historical).toHaveLength(146);
+  expect(historical).toHaveLength(216);
   for (const phrase of historical) {
     expect(getPhraseLogic(phrase.id, phrase.hanzi)?.segments.map((segment) => segment.hanzi)).toEqual(phrase.tokens);
     expect(activeById.has(phrase.id)).toBe(false);

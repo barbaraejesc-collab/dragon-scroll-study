@@ -8,7 +8,7 @@ const hanziOnly = (text: string) => text.replace(/[^\u3400-\u9fff]/g, '');
 
 describe('Literal phrase explanations', () => {
   test('covers every existing phrase in its original word order', () => {
-    expect(Object.keys(entries)).toHaveLength(216);
+    expect(Object.keys(entries)).toHaveLength(258);
     for (const phrase of audit.phrases) {
       const item = entries[phrase.id];
       expect(item?.hanzi).toBe(phrase.hanzi);

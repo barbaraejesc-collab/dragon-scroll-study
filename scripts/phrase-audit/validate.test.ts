@@ -6,11 +6,11 @@ const learned = new Set(audit.learnedWords);
 const numerals = new Set(audit.numeralUnits.map((unit) => unit.hanzi));
 
 describe('Phrase vocabulary audit', () => {
-  test('keeps 146 historical phrases and 70 consolidated contexts distinct', () => {
-    expect(audit.phrases).toHaveLength(216);
-    expect(new Set(audit.phrases.map((phrase) => phrase.id)).size).toBe(216);
-    expect(audit.phrases.filter((phrase) => phrase.is_active)).toHaveLength(70);
-    expect(audit.phrases.filter((phrase) => !phrase.is_active)).toHaveLength(146);
+  test('keeps 216 historical phrases and 42 strategic dialogues distinct', () => {
+    expect(audit.phrases).toHaveLength(258);
+    expect(new Set(audit.phrases.map((phrase) => phrase.id)).size).toBe(258);
+    expect(audit.phrases.filter((phrase) => phrase.is_active)).toHaveLength(42);
+    expect(audit.phrases.filter((phrase) => !phrase.is_active)).toHaveLength(216);
   });
 
   test('distinguishes learned 只 zhǐ only from 只 zhī animal classifier', () => {
