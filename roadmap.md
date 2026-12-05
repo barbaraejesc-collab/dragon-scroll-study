@@ -29,3 +29,9 @@
 - [x] Consolidar frases sem perder cobertura de palavras completas, classificadores ou sentidos.
 - [x] Preservar histórico e posição ao reduzir as frases das novas sessões.
 - [x] Validar cobertura, tradução literal e conferir o aplicativo.
+
+# Ativação dos 42 diálogos estratégicos
+- [x] Ativar as cinco palavras novas e os 42 diálogos sem apagar frases antigas ou sessões.
+- [x] Completar o card de 学习 já confirmado como aprendido.
+- [x] Revisar pinyin e glosses e atualizar as verificações para 42 diálogos.
+- [x] Rodar as 863 verificações e conferir os diálogos no aplicativo autenticado.
