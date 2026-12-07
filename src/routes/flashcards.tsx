@@ -390,7 +390,7 @@ function FlashcardsPage() {
   const finished = loaded && idx >= total;
 
   return (
-    <main className={`${flipped && current?.card_type === "phrase" ? "min-h-dvh" : "h-dvh min-h-[620px]"} px-4 py-6 max-w-2xl mx-auto flex flex-col`}>
+    <main className={`${current?.card_type === "phrase" ? "min-h-dvh" : "h-dvh min-h-[620px]"} px-4 py-6 max-w-2xl mx-auto flex flex-col`}>
       <header className="flex items-center justify-between mb-4">
         <Button variant="ghost" size="sm" asChild>
           <Link to="/dashboard"><ArrowLeft className="w-4 h-4 mr-1" /> Voltar</Link>
@@ -454,6 +454,15 @@ function FlashcardsPage() {
   );
 }
 
+// Frases longas precisam de letra menor para caber inteira na frente do card.
+function frontTextClass(card: Card) {
+  if (card.card_type !== "phrase") return "text-[20vw] md:text-[160px] leading-none";
+  const len = card.hanzi.length;
+  if (len <= 30) return "text-[11vw] md:text-[72px] leading-tight";
+  if (len <= 50) return "text-[8.5vw] md:text-[54px] leading-snug";
+  return "text-[7vw] md:text-[44px] leading-relaxed";
+}
+
 function FlashcardView({
   card, flipped, onFlip, onAnswer, hanziFont,
 }: {
@@ -461,21 +470,21 @@ function FlashcardView({
   hanziFont: { name: string; family: string };
 }) {
   return (
-    <div className={`${flipped && card.card_type === "phrase" ? "flex-none" : "flex-1"} flex flex-col`}>
+    <div className={`${card.card_type === "phrase" ? "flex-none" : "flex-1"} flex flex-col`}>
       <div
         role="button"
         tabIndex={0}
         aria-label={flipped ? "Frase revelada" : "Virar card"}
         onKeyDown={(event) => { if (event.key === "Enter" && !flipped) onFlip(); }}
-        className={`flip-card flex-1 min-h-[380px] ${flipped ? "flipped" : "cursor-pointer"} ${flipped && card.card_type === "phrase" ? "phrase-expanded" : ""}`}
+        className={`flip-card flex-1 min-h-[380px] ${card.card_type === "phrase" ? "phrase-card" : ""} ${flipped ? "flipped" : "cursor-pointer"}`}
         onClick={() => !flipped && onFlip()}
       >
         <div className="flip-card-inner">
           {/* Frente */}
-          <div className="flip-face bg-gradient-to-br from-card to-secondary border border-border rounded-3xl shadow-[var(--shadow-elegant)] flex flex-col overflow-hidden" aria-hidden={flipped}>
+          <div className="flip-face flip-front bg-gradient-to-br from-card to-secondary border border-border rounded-3xl shadow-[var(--shadow-elegant)] flex flex-col overflow-hidden" aria-hidden={flipped}>
             <div className="flex-1 flex items-center justify-center p-6 min-h-0">
               <span
-                className={`${card.card_type === "phrase" ? "text-[11vw] md:text-[72px] leading-tight" : "text-[20vw] md:text-[160px] leading-none"} text-cream drop-shadow-[0_0_40px_rgba(255,215,0,0.1)] break-all text-center`}
+                className={`${frontTextClass(card)} text-cream drop-shadow-[0_0_40px_rgba(255,215,0,0.1)] break-all text-center`}
                 style={{ fontFamily: hanziFont.family }}
               >
                 {card.hanzi}

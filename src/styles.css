@@ -113,17 +113,28 @@
   transform: rotateY(180deg);
 }
 
-/* Revealed phrases grow with their explanations; the page scrolls as one surface. */
-.phrase-expanded .flip-card-inner {
+/* Phrase cards grow with their own text on both sides; the page scrolls as one surface. */
+.phrase-card .flip-card-inner {
   position: relative;
   height: auto;
   min-height: 380px;
 }
-.phrase-expanded .flip-back {
+.phrase-card .flip-face {
   position: relative;
   inset: auto;
   min-height: 380px;
   overflow: visible;
+}
+/* A face que ainda não foi revelada fica fora do fluxo, para o card ter uma única altura. */
+.phrase-card:not(.flipped) .flip-back {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.phrase-card.flipped .flip-front {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
 }
 
 @keyframes shimmer {
