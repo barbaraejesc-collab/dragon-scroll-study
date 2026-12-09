@@ -51,7 +51,8 @@ function pickRandomFont(_excludeName?: string) {
 }
 
 function speakHanzi(text: string) {
-  void speakZh(text);
+  // Scene cards label speakers ("A：") per line; read only the dialogue.
+  void speakZh(text.replace(/^[A-Z]：/gm, "").replace(/\n/g, "。"));
 }
 
 function FlashcardsPage() {
@@ -484,7 +485,7 @@ function FlashcardView({
           <div className="flip-face flip-front bg-gradient-to-br from-card to-secondary border border-border rounded-3xl shadow-[var(--shadow-elegant)] flex flex-col overflow-hidden" aria-hidden={flipped}>
             <div className="flex-1 flex items-center justify-center p-6 min-h-0">
               <span
-                className={`${frontTextClass(card)} text-cream drop-shadow-[0_0_40px_rgba(255,215,0,0.1)] break-all text-center`}
+                className={`${frontTextClass(card)} text-cream drop-shadow-[0_0_40px_rgba(255,215,0,0.1)] break-all text-center whitespace-pre-line`}
                 style={{ fontFamily: hanziFont.family }}
               >
                 {card.hanzi}
@@ -507,13 +508,13 @@ function FlashcardView({
               </Button>
             </div>
             <div className={`flex-1 min-h-0 px-5 md:px-6 pb-6 text-center flex flex-col items-center gap-4 ${card.card_type === "phrase" ? "justify-start [&>*]:shrink-0" : "overflow-y-auto overscroll-contain justify-center"}`}>
-              <div className="text-accent text-xl md:text-3xl font-serif italic break-words max-w-full">{card.pinyin}</div>
-              <div className="text-cream text-base md:text-2xl font-serif leading-snug break-words max-w-full">
+              <div className="text-accent text-xl md:text-3xl font-serif italic break-words max-w-full whitespace-pre-line">{card.pinyin}</div>
+              <div className="text-cream text-base md:text-2xl font-serif leading-snug break-words max-w-full whitespace-pre-line">
                 {card.meaning}
               </div>
               {card.card_type === "phrase" && <PhraseLogicView id={card.id} hanzi={card.hanzi} />}
               <div
-                className={`${card.card_type === "phrase" ? "text-xl md:text-2xl leading-relaxed" : "text-4xl md:text-5xl leading-none"} text-accent/50 break-all max-w-full`}
+                className={`${card.card_type === "phrase" ? "text-xl md:text-2xl leading-relaxed" : "text-4xl md:text-5xl leading-none"} text-accent/50 break-all max-w-full whitespace-pre-line`}
                 style={{ fontFamily: hanziFont.family }}
               >
                 {card.hanzi}

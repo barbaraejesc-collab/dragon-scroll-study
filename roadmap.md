@@ -35,3 +35,7 @@
 - [x] Completar o card de 学习 já confirmado como aprendido.
 - [x] Revisar pinyin e glosses e atualizar as verificações para 42 diálogos.
 - [x] Rodar as 863 verificações e conferir os diálogos no aplicativo autenticado.
+# Cenas do documento "Frases do Dragon Scroll"
+- [x] Cadastrar 36 cenas e 7 cartões soltos ao lado das 42 frases antigas (nada apagado).
+- [x] Registrar as duas leituras de 数 e rodar a conferência por script.
+- [ ] Aguardando a Bárbara: comparar e aprovar antes de arquivar as 42 frases antigas; decidir sobre 拍照.

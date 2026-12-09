@@ -1,0 +1,1347 @@
+{
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Apresentações",
+   "lines": [
+    [
+     "A：你好，请问，你贵姓？",
+     "Nǐ hǎo, qǐngwèn, nǐ guìxìng?",
+     "Olá, com licença, qual é o seu sobrenome?"
+    ],
+    [
+     "B：我姓高。你叫什么名字？",
+     "Wǒ xìng Gāo. Nǐ jiào shénme míngzi?",
+     "Meu sobrenome é Gao. Como você se chama?"
+    ],
+    [
+     "A：我叫小美。你是哪儿人？",
+     "Wǒ jiào Xiǎo Měi. Nǐ shì nǎr rén?",
+     "Me chamo Xiao Mei. De onde você é?"
+    ],
+    [
+     "B：我是中国人。你呢？",
+     "Wǒ shì Zhōngguó rén. Nǐ ne?",
+     "Sou chinês. E você?"
+    ],
+    [
+     "A：我家在巴西。",
+     "Wǒ jiā zài Bāxī.",
+     "Minha família é do Brasil."
+    ],
+    [
+     "B：真巧！我的朋友也是巴西人。",
+     "Zhēn qiǎo! Wǒ de péngyou yě shì Bāxī rén.",
+     "Que coincidência! Meu amigo também é brasileiro."
+    ],
+    [
+     "A：认识你很高兴！这是我的名片。",
+     "Rènshi nǐ hěn gāoxìng! Zhè shì wǒ de míngpiàn.",
+     "Prazer em conhecer você! Este é meu cartão de visita."
+    ],
+    [
+     "B：谢谢！我来介绍一下，这是我的朋友，他是老师。",
+     "Xièxie! Wǒ lái jièshào yíxià, zhè shì wǒ de péngyou, tā shì lǎoshī.",
+     "Obrigado! Deixa eu apresentar: este é meu amigo, ele é professor."
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Foto da família",
+   "lines": [
+    [
+     "A：这是我的照片。",
+     "Zhè shì wǒ de zhàopiàn.",
+     "Esta é minha foto."
+    ],
+    [
+     "B：这是谁？",
+     "Zhè shì shéi?",
+     "Quem é este?"
+    ],
+    [
+     "A：这是我爸爸和妈妈。这是我哥哥、弟弟、姐姐和妹妹。",
+     "Zhè shì wǒ bàba hé māma. Zhè shì wǒ gēge, dìdi, jiějie hé mèimei.",
+     "Estes são meu pai e minha mãe. Estes são meu irmão mais velho, meu irmão mais novo, minha irmã mais velha e minha irmã mais nova."
+    ],
+    [
+     "B：你家有几口人？",
+     "Nǐ jiā yǒu jǐ kǒu rén?",
+     "Quantas pessoas tem sua família?"
+    ],
+    [
+     "A：七口人。我们兄弟姐妹有五个人。",
+     "Qī kǒu rén. Wǒmen xiōngdì jiěmèi yǒu wǔ gè rén.",
+     "Sete. Somos cinco irmãos."
+    ],
+    [
+     "B：这是你爷爷和奶奶吗？",
+     "Zhè shì nǐ yéye hé nǎinai ma?",
+     "São seu avô e sua avó paternos?"
+    ],
+    [
+     "A：不是，他们是我外公和外婆。",
+     "Bú shì, tāmen shì wǒ wàigōng hé wàipó.",
+     "Não, são meu avô e minha avó maternos."
+    ],
+    [
+     "B：你外婆真漂亮！",
+     "Nǐ wàipó zhēn piàoliang!",
+     "Sua avó é muito bonita!"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Avô e netos",
+   "lines": [
+    [
+     "A：爷爷，你有几个孙子和孙女？",
+     "Yéye, nǐ yǒu jǐ gè sūnzi hé sūnnǚ?",
+     "Vovô, quantos netos e netas (filhos do seu filho) o senhor tem?"
+    ],
+    [
+     "B：我有两个儿子和一个女儿。孙子有三个，孙女有两个，还有一个外孙和一个外孙女。",
+     "Wǒ yǒu liǎng gè érzi hé yí gè nǚ'ér. Sūnzi yǒu sān gè, sūnnǚ yǒu liǎng gè, hái yǒu yí gè wàisūn hé yí gè wàisūnnǚ.",
+     "Tenho dois filhos e uma filha. São três netos e duas netas, e ainda um neto e uma neta (filhos da filha)."
+    ],
+    [
+     "A：孩子们都很可爱！",
+     "Háizimen dōu hěn kě'ài!",
+     "As crianças são todas muito fofas!"
+    ],
+    [
+     "B：是啊，今天他们都来我家，我很高兴。",
+     "Shì a, jīntiān tāmen dōu lái wǒ jiā, wǒ hěn gāoxìng.",
+     "É, hoje todos vêm à minha casa, e estou muito feliz."
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Que trabalho você faz?",
+   "lines": [
+    [
+     "A：你做什么工作？",
+     "Nǐ zuò shénme gōngzuò?",
+     "Que trabalho você faz?"
+    ],
+    [
+     "B：我是记者。你呢？",
+     "Wǒ shì jìzhě. Nǐ ne?",
+     "Sou jornalista. E você?"
+    ],
+    [
+     "A：我在公司工作，我是经理。",
+     "Wǒ zài gōngsī gōngzuò, wǒ shì jīnglǐ.",
+     "Trabalho numa empresa, sou gerente."
+    ],
+    [
+     "B：你家人都在公司工作吗？",
+     "Nǐ jiārén dōu zài gōngsī gōngzuò ma?",
+     "Sua família toda trabalha em empresa?"
+    ],
+    [
+     "A：不，我爸爸是律师，妈妈是医生，哥哥是司机，妹妹是售货员。",
+     "Bù, wǒ bàba shì lǜshī, māma shì yīshēng, gēge shì sījī, mèimei shì shòuhuòyuán.",
+     "Não: meu pai é advogado, minha mãe é médica, meu irmão é motorista e minha irmã é vendedora."
+    ],
+    [
+     "B：真有意思！我的男朋友是企业家，很帅。",
+     "Zhēn yǒu yìsi! Wǒ de nán péngyou shì qǐyèjiā, hěn shuài.",
+     "Que interessante! Meu namorado é empresário e muito bonito."
+    ],
+    [
+     "A：他很忙吧？",
+     "Tā hěn máng ba?",
+     "Ele deve ser ocupado, né?"
+    ],
+    [
+     "B：对，他每天都很忙。",
+     "Duì, tā měitiān dōu hěn máng.",
+     "Sim, ele é ocupado todos os dias."
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Numa festa",
+   "lines": [
+    [
+     "A：我来介绍一下，这位先生是作家，那位小姐是教授。",
+     "Wǒ lái jièshào yíxià, zhè wèi xiānsheng shì zuòjiā, nà wèi xiǎojiě shì jiàoshòu.",
+     "Deixa eu apresentar: este senhor é escritor e aquela senhorita é professora universitária."
+    ],
+    [
+     "B：你们好！认识你们很高兴。",
+     "Nǐmen hǎo! Rènshi nǐmen hěn gāoxìng.",
+     "Olá a todos! Prazer em conhecer vocês."
+    ],
+    [
+     "C：你好！你是学生吗？",
+     "Nǐ hǎo! Nǐ shì xuésheng ma?",
+     "Olá! Você é estudante?"
+    ],
+    [
+     "B：是，我在学院学习，我的专业是英语。",
+     "Shì, wǒ zài xuéyuàn xuéxí, wǒ de zhuānyè shì Yīngyǔ.",
+     "Sou, estudo numa faculdade e meu curso é inglês."
+    ],
+    [
+     "C：嗯，我也想学英语。",
+     "Ǹg, wǒ yě xiǎng xué Yīngyǔ.",
+     "Hum, eu também quero aprender inglês."
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "title": "No restaurante",
+   "lines": [
+    [
+     "A：你饿吗？我很饿，也很渴。",
+     "Nǐ è ma? Wǒ hěn è, yě hěn kě.",
+     "Você está com fome? Estou com muita fome e com sede."
+    ],
+    [
+     "B：我也是！我们去饭馆吃饭吧。",
+     "Wǒ yě shì! Wǒmen qù fànguǎn chī fàn ba.",
+     "Eu também! Vamos comer num restaurante."
+    ],
+    [
+     "A：好。你喝什么？茶还是咖啡？",
+     "Hǎo. Nǐ hē shénme? Chá háishi kāfēi?",
+     "Certo. O que você bebe? Chá ou café?"
+    ],
+    [
+     "B：我喝茶。你呢？",
+     "Wǒ hē chá. Nǐ ne?",
+     "Eu bebo chá. E você?"
+    ],
+    [
+     "A：我要一杯啤酒。你也喝吗？",
+     "Wǒ yào yì bēi píjiǔ. Nǐ yě hē ma?",
+     "Quero um copo de cerveja. Você também bebe?"
+    ],
+    [
+     "B：我不喝酒。我吃素，要一份面。你吃什么？",
+     "Wǒ bù hē jiǔ. Wǒ chīsù, yào yí fèn miàn. Nǐ chī shénme?",
+     "Não bebo álcool. Sou vegetariano e quero uma porção de macarrão. O que você come?"
+    ],
+    [
+     "A：我要鱼和米饭。我请你，你不用给钱。",
+     "Wǒ yào yú hé mǐfàn. Wǒ qǐng nǐ, nǐ bú yòng gěi qián.",
+     "Quero peixe e arroz. Eu convido, você não precisa pagar."
+    ],
+    [
+     "B：谢谢你！",
+     "Xièxie nǐ!",
+     "Obrigado!"
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Em casa de manhã",
+   "lines": [
+    [
+     "A：早上好！进来坐。你要喝咖啡还是茶？",
+     "Zǎoshang hǎo! Jìnlái zuò. Nǐ yào hē kāfēi háishi chá?",
+     "Bom dia! Entre e sente-se. Você quer café ou chá?"
+    ],
+    [
+     "B：我只喝茶。你吃什么？",
+     "Wǒ zhǐ hē chá. Nǐ chī shénme?",
+     "Só bebo chá. O que você come?"
+    ],
+    [
+     "A：我吃面包和鸭蛋，还喝一杯牛奶。我爸爸在看报纸，喝果汁。",
+     "Wǒ chī miànbāo hé yādàn, hái hē yì bēi niúnǎi. Wǒ bàba zài kàn bàozhǐ, hē guǒzhī.",
+     "Como pão e ovo de pato e ainda bebo um copo de leite. Meu pai está lendo o jornal e bebendo suco."
+    ],
+    [
+     "B：你的杯子真大！",
+     "Nǐ de bēizi zhēn dà!",
+     "Seu copo é enorme!"
+    ],
+    [
+     "A：对，这个杯子是我的。",
+     "Duì, zhège bēizi shì wǒ de.",
+     "Pois é, este copo é meu."
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Lanchonete",
+   "lines": [
+    [
+     "A：我很饿！我想吃热狗，你呢？",
+     "Wǒ hěn è! Wǒ xiǎng chī règǒu, nǐ ne?",
+     "Estou com muita fome! Quero um cachorro-quente, e você?"
+    ],
+    [
+     "B：我要一个汉堡。你喝可乐还是汽水？",
+     "Wǒ yào yí gè hànbǎo. Nǐ hē kělè háishi qìshuǐ?",
+     "Quero um hambúrguer. Você bebe cola ou refrigerante?"
+    ],
+    [
+     "A：我喝可乐。这个瓶子很大，我们一起喝吧。",
+     "Wǒ hē kělè. Zhège píngzi hěn dà, wǒmen yìqǐ hē ba.",
+     "Cola. Esta garrafa é grande, vamos beber juntos."
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Aniversário",
+   "lines": [
+    [
+     "A：今天我过生日。",
+     "Jīntiān wǒ guò shēngrì.",
+     "Hoje é meu aniversário."
+    ],
+    [
+     "B：祝贺你！祝你生日快乐！这是送给你的礼物。",
+     "Zhùhè nǐ! Zhù nǐ shēngrì kuàilè! Zhè shì sòng gěi nǐ de lǐwù.",
+     "Parabéns! Feliz aniversário! Este presente é para você."
+    ],
+    [
+     "A：谢谢你！我们吃蛋糕，也吃寿面吧。",
+     "Xièxie nǐ! Wǒmen chī dàngāo, yě chī shòumiàn ba.",
+     "Obrigada! Vamos comer bolo e também o macarrão da longevidade."
+    ],
+    [
+     "B：好啊，寿面和蛋糕都很可口。",
+     "Hǎo a, shòumiàn hé dàngāo dōu hěn kěkǒu.",
+     "Boa ideia, o macarrão e o bolo são deliciosos."
+    ],
+    [
+     "A：我们开一瓶红葡萄酒吧！你喝红葡萄酒还是啤酒？",
+     "Wǒmen kāi yì píng hóng pútáojiǔ ba! Nǐ hē hóng pútáojiǔ háishi píjiǔ?",
+     "Vamos abrir uma garrafa de vinho tinto! Você bebe vinho tinto ou cerveja?"
+    ],
+    [
+     "B：我只喝一点儿红葡萄酒，也想喝果汁。",
+     "Wǒ zhǐ hē yìdiǎnr hóng pútáojiǔ, yě xiǎng hē guǒzhī.",
+     "Só bebo um pouquinho de vinho tinto e também quero suco."
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Idade e signo",
+   "lines": [
+    [
+     "A：你的生日是什么时候？",
+     "Nǐ de shēngrì shì shénme shíhou?",
+     "Quando é o seu aniversário?"
+    ],
+    [
+     "B：三月十四号。我一九九七年出生，属牛。你多大？",
+     "Sān yuè shísì hào. Wǒ yī jiǔ jiǔ qī nián chūshēng, shǔ niú. Nǐ duō dà?",
+     "14 de março. Nasci em 1997 e sou do signo do boi. E você, quantos anos tem?"
+    ],
+    [
+     "A：我今年二十九岁，也属牛！",
+     "Wǒ jīnnián èrshíjiǔ suì, yě shǔ niú!",
+     "Tenho 29 anos este ano e também sou do boi!"
+    ],
+    [
+     "B：真巧！孩子，你几岁？",
+     "Zhēn qiǎo! Háizi, nǐ jǐ suì?",
+     "Que coincidência! Criança, quantos anos você tem?"
+    ],
+    [
+     "C：我八岁，我属狗。",
+     "Wǒ bā suì, wǒ shǔ gǒu.",
+     "Tenho oito anos, sou do cão."
+    ],
+    [
+     "B：爷爷，你多大岁数？",
+     "Yéye, nǐ duō dà suìshu?",
+     "Vovô, qual é a sua idade?"
+    ],
+    [
+     "D：我七十九岁。",
+     "Wǒ qīshíjiǔ suì.",
+     "Tenho setenta e nove anos."
+    ]
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Que horas são?",
+   "lines": [
+    [
+     "A：现在几点钟？",
+     "Xiànzài jǐ diǎn zhōng?",
+     "Que horas são agora?"
+    ],
+    [
+     "B：差一刻八点。",
+     "Chà yí kè bā diǎn.",
+     "Faltam quinze para as oito."
+    ],
+    [
+     "A：太晚了！八点半我有课。",
+     "Tài wǎn le! Bā diǎn bàn wǒ yǒu kè.",
+     "Estou muito atrasado! Às oito e meia tenho aula."
+    ],
+    [
+     "B：快一点儿，我等你十分钟。",
+     "Kuài yìdiǎnr, wǒ děng nǐ shí fēnzhōng.",
+     "Mais rápido, eu espero você dez minutos."
+    ],
+    [
+     "A：好，我们去吧。",
+     "Hǎo, wǒmen qù ba.",
+     "Está bem, vamos."
+    ]
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Rotina",
+   "lines": [
+    [
+     "A：你几点起床？",
+     "Nǐ jǐ diǎn qǐchuáng?",
+     "A que horas você levanta?"
+    ],
+    [
+     "B：我早上六点起床，晚上十点睡觉。你呢？",
+     "Wǒ zǎoshang liù diǎn qǐchuáng, wǎnshang shí diǎn shuìjiào. Nǐ ne?",
+     "Levanto às seis da manhã e durmo às dez da noite. E você?"
+    ],
+    [
+     "A：我七点才起床。中午十二点钟吃饭，下午两点钟回宿舍。",
+     "Wǒ qī diǎn cái qǐchuáng. Zhōngwǔ shí'èr diǎn zhōng chīfàn, xiàwǔ liǎng diǎn zhōng huí sùshè.",
+     "Só levanto às sete. Almoço ao meio-dia e volto ao alojamento às duas da tarde."
+    ],
+    [
+     "B：你什么时候上课？",
+     "Nǐ shénme shíhou shàngkè?",
+     "Quando você tem aula?"
+    ],
+    [
+     "A：上午九点钟。",
+     "Shàngwǔ jiǔ diǎn zhōng.",
+     "De manhã, às nove."
+    ]
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Semana",
+   "lines": [
+    [
+     "A：今天星期几？",
+     "Jīntiān xīngqī jǐ?",
+     "Que dia da semana é hoje?"
+    ],
+    [
+     "B：今天星期三，昨天星期二，明天星期四。",
+     "Jīntiān xīngqī sān, zuótiān xīngqī èr, míngtiān xīngqī sì.",
+     "Hoje é quarta, ontem foi terça, amanhã é quinta."
+    ],
+    [
+     "A：一个星期有七天，你星期几休息？",
+     "Yí gè xīngqī yǒu qī tiān, nǐ xīngqī jǐ xiūxi?",
+     "A semana tem sete dias, em que dia você descansa?"
+    ],
+    [
+     "B：星期六和星期天。星期一到星期五我都很忙。",
+     "Xīngqīliù hé xīngqītiān. Xīngqīyī dào xīngqīwǔ wǒ dōu hěn máng.",
+     "No sábado e no domingo. De segunda a sexta estou sempre ocupado."
+    ],
+    [
+     "A：星期五有聚会，你参加吗？",
+     "Xīngqīwǔ yǒu jùhuì, nǐ cānjiā ma?",
+     "Na sexta tem uma reunião de amigos, você vai?"
+    ],
+    [
+     "B：我想去。一百多个学生都参加！",
+     "Wǒ xiǎng qù. Yì bǎi duō gè xuésheng dōu cānjiā!",
+     "Quero ir. Mais de cem estudantes vão!"
+    ]
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Meses e clima",
+   "lines": [
+    [
+     "A：你想什么时候去中国？",
+     "Nǐ xiǎng shénme shíhou qù Zhōngguó?",
+     "Quando você quer ir à China?"
+    ],
+    [
+     "B：十二月。中国十二月的天气怎么样？",
+     "Shí'èr yuè. Zhōngguó shí'èr yuè de tiānqì zěnmeyàng?",
+     "Em dezembro. Como é o tempo na China em dezembro?"
+    ],
+    [
+     "A：很冷，常常下雪，雪很美！一月、二月、三月也很冷。",
+     "Hěn lěng, chángcháng xià xuě, xuě hěn měi! Yī yuè, èr yuè, sān yuè yě hěn lěng.",
+     "Muito frio, neva sempre, e a neve é linda! Janeiro, fevereiro e março também são frios."
+    ],
+    [
+     "B：四月、五月呢？",
+     "Sì yuè, wǔ yuè ne?",
+     "E abril e maio?"
+    ],
+    [
+     "A：很舒服。六月、七月、八月很热，九月、十月、十一月有点儿冷。",
+     "Hěn shūfu. Liù yuè, qī yuè, bā yuè hěn rè, jiǔ yuè, shí yuè, shíyī yuè yǒudiǎnr lěng.",
+     "Agradável. Junho, julho e agosto são quentes; setembro, outubro e novembro, um pouco frios."
+    ],
+    [
+     "B：太好了，在中国生活很有意思！",
+     "Tài hǎo le, zài Zhōngguó shēnghuó hěn yǒu yìsi!",
+     "Que ótimo, viver na China é muito interessante!"
+    ]
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Mercado de frutas",
+   "lines": [
+    [
+     "A：苹果一斤多少钱？",
+     "Píngguǒ yì jīn duōshao qián?",
+     "Quanto custa meio quilo de maçã?"
+    ],
+    [
+     "B：两块五毛钱。",
+     "Liǎng kuài wǔ máo qián.",
+     "Dois yuans e cinquenta."
+    ],
+    [
+     "A：香蕉呢？葡萄呢？",
+     "Xiāngjiāo ne? Pútao ne?",
+     "E a banana? E a uva?"
+    ],
+    [
+     "B：香蕉三块，葡萄五块。都很便宜！",
+     "Xiāngjiāo sān kuài, pútao wǔ kuài. Dōu hěn piányi!",
+     "Banana três, uva cinco. Tudo bem barato!"
+    ],
+    [
+     "A：我要半斤苹果和一斤香蕉。一共多少钱？",
+     "Wǒ yào bàn jīn píngguǒ hé yì jīn xiāngjiāo. Yígòng duōshao qián?",
+     "Quero 250 g de maçã e 500 g de banana. Quanto fica no total?"
+    ],
+    [
+     "B：一共四块二毛五分钱。",
+     "Yígòng sì kuài èr máo wǔ fēn qián.",
+     "No total, quatro yuans e vinte e cinco."
+    ],
+    [
+     "A：我给你五块钱。",
+     "Wǒ gěi nǐ wǔ kuài qián.",
+     "Te dou cinco yuans."
+    ],
+    [
+     "B：我找你七毛五分钱，你数一下钱。",
+     "Wǒ zhǎo nǐ qī máo wǔ fēn qián, nǐ shǔ yíxià qián.",
+     "Te devolvo setenta e cinco centavos, confira o dinheiro."
+    ]
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Loja de roupas",
+   "lines": [
+    [
+     "A：你好，我想买一件衣服，这个多少钱？",
+     "Nǐ hǎo, wǒ xiǎng mǎi yí jiàn yīfu, zhège duōshao qián?",
+     "Olá, quero comprar uma roupa. Quanto custa esta?"
+    ],
+    [
+     "B：一百块钱。",
+     "Yì bǎi kuài qián.",
+     "Cem yuans."
+    ],
+    [
+     "A：太贵了！可以便宜吗？",
+     "Tài guì le! Kěyǐ piányi ma?",
+     "Caro demais! Dá para baixar o preço?"
+    ],
+    [
+     "B：便宜一点儿吧，八十块钱。你穿这件红衣服很合适。",
+     "Piányi yìdiǎnr ba, bāshí kuài qián. Nǐ chuān zhè jiàn hóng yīfu hěn héshì.",
+     "Um pouco mais barato então: oitenta. Esta roupa vermelha combina bem com você."
+    ],
+    [
+     "A：这件衣服很漂亮。这个包有很多颜色，我喜欢红的。",
+     "Zhè jiàn yīfu hěn piàoliang. Zhège bāo yǒu hěn duō yánsè, wǒ xǐhuan hóng de.",
+     "Esta roupa é linda. Esta bolsa tem muitas cores, gosto da vermelha."
+    ],
+    [
+     "B：好，我们商场卖衣服、包、表，还有很多东西。",
+     "Hǎo, wǒmen shāngchǎng mài yīfu, bāo, biǎo, hái yǒu hěn duō dōngxi.",
+     "Certo, nossa loja vende roupas, bolsas, relógios e muitas outras coisas."
+    ]
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Material escolar",
+   "lines": [
+    [
+     "A：你的笔袋里有什么？",
+     "Nǐ de bǐdài lǐ yǒu shénme?",
+     "O que tem no seu estojo?"
+    ],
+    [
+     "B：有三支笔，还有尺子和橡皮。",
+     "Yǒu sān zhī bǐ, hái yǒu chǐzi hé xiàngpí.",
+     "Três canetas, e também régua e borracha."
+    ],
+    [
+     "A：你的本子呢？",
+     "Nǐ de běnzi ne?",
+     "E o seu caderno?"
+    ],
+    [
+     "B：在包里。我有一个本子和两本书。",
+     "Zài bāo lǐ. Wǒ yǒu yí gè běnzi hé liǎng běn shū.",
+     "Na bolsa. Tenho um caderno e dois livros."
+    ],
+    [
+     "A：这个笔袋是新的吗？",
+     "Zhège bǐdài shì xīn de ma?",
+     "Este estojo é novo?"
+    ],
+    [
+     "B：不是，是我姐姐的。",
+     "Bú shì, shì wǒ jiějie de.",
+     "Não, é da minha irmã."
+    ]
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Celular e fotos",
+   "lines": [
+    [
+     "A：你的手机很漂亮！",
+     "Nǐ de shǒujī hěn piàoliang!",
+     "Seu celular é lindo!"
+    ],
+    [
+     "B：谢谢。我还有一台新电脑和一块表。",
+     "Xièxie. Wǒ hái yǒu yì tái xīn diànnǎo hé yí kuài biǎo.",
+     "Obrigada. Também tenho um computador novo e um relógio."
+    ],
+    [
+     "A：你的手机里有照片吗？",
+     "Nǐ de shǒujī lǐ yǒu zhàopiàn ma?",
+     "Tem fotos no seu celular?"
+    ],
+    [
+     "B：有很多！这张照片很美。",
+     "Yǒu hěn duō! Zhè zhāng zhàopiàn hěn měi.",
+     "Tem muitas! Esta foto é linda."
+    ],
+    [
+     "A：照片里的人是谁？",
+     "Zhàopiàn lǐ de rén shì shéi?",
+     "Quem é a pessoa da foto?"
+    ],
+    [
+     "B：是我的朋友，他们都很快乐。",
+     "Shì wǒ de péngyou, tāmen dōu hěn kuàilè.",
+     "São meus amigos, todos muito felizes."
+    ]
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Na imobiliária",
+   "lines": [
+    [
+     "A：你好，这是租房公司吗？",
+     "Nǐ hǎo, zhè shì zūfáng gōngsī ma?",
+     "Olá, esta é uma imobiliária de aluguel?"
+    ],
+    [
+     "B：是。你想租什么样的房子？",
+     "Shì. Nǐ xiǎng zū shénmeyàng de fángzi?",
+     "Sim. Que tipo de imóvel você quer alugar?"
+    ],
+    [
+     "A：我与男朋友想租一套新房子，有两间卧室、一个客厅和厨房。",
+     "Wǒ yǔ nán péngyou xiǎng zū yí tào xīn fángzi, yǒu liǎng jiān wòshì, yí gè kètīng hé chúfáng.",
+     "Quero alugar com meu namorado um imóvel novo, com dois quartos, uma sala e cozinha."
+    ],
+    [
+     "B：这套房子很合适，房租不太贵。",
+     "Zhè tào fángzi hěn héshì, fángzū bú tài guì.",
+     "Este imóvel é adequado e o aluguel não é muito caro."
+    ],
+    [
+     "A：房租包括水电费吗？",
+     "Fángzū bāokuò shuǐdiàn fèi ma?",
+     "O aluguel inclui água e luz?"
+    ],
+    [
+     "B：不包括。",
+     "Bù bāokuò.",
+     "Não inclui."
+    ],
+    [
+     "A：那儿方便吗？",
+     "Nàr fāngbiàn ma?",
+     "Lá é prático (bem localizado)?"
+    ],
+    [
+     "B：很方便，银行和商店都在那儿。",
+     "Hěn fāngbiàn, yínháng hé shāngdiàn dōu zài nàr.",
+     "Muito prático, banco e lojas ficam lá."
+    ],
+    [
+     "A：好，我们想看一下。",
+     "Hǎo, wǒmen xiǎng kàn yíxià.",
+     "Certo, queremos dar uma olhada."
+    ]
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Ver o imóvel",
+   "lines": [
+    [
+     "A：上一个房子很大，下一个房子很小。",
+     "Shàng yí gè fángzi hěn dà, xià yí gè fángzi hěn xiǎo.",
+     "O imóvel anterior é grande, o próximo é pequeno."
+    ],
+    [
+     "B：你们出来吧，我们过去看一下。",
+     "Nǐmen chūlái ba, wǒmen guòqù kàn yíxià.",
+     "Podem sair, vamos até lá dar uma olhada."
+    ],
+    [
+     "A：这个房子没电，怎么办？",
+     "Zhège fángzi méi diàn, zěnme bàn?",
+     "Este imóvel está sem luz, e agora?"
+    ],
+    [
+     "B：我给公司打电话。听说那个姑娘很热心，她可能能帮助你们。",
+     "Wǒ gěi gōngsī dǎ diànhuà. Tīngshuō nàge gūniang hěn rèxīn, tā kěnéng néng bāngzhù nǐmen.",
+     "Vou ligar para a empresa. Dizem que aquela moça é muito atenciosa, talvez ela consiga ajudar vocês."
+    ]
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Ligação para o gerente",
+   "lines": [
+    [
+     "A：喂，你好！我想找经理。",
+     "Wèi, nǐ hǎo! Wǒ xiǎng zhǎo jīnglǐ.",
+     "Alô, olá! Quero falar com o gerente."
+    ],
+    [
+     "B：他现在不在。你有什么事儿？",
+     "Tā xiànzài bú zài. Nǐ yǒu shénme shìr?",
+     "Ele não está agora. Qual é o assunto?"
+    ],
+    [
+     "A：我得告诉他一件事儿。你能让他给我打电话吗？",
+     "Wǒ děi gàosu tā yí jiàn shìr. Nǐ néng ràng tā gěi wǒ dǎ diànhuà ma?",
+     "Preciso contar uma coisa a ele. Você pode pedir que ele me ligue?"
+    ],
+    [
+     "B：当然可以。你的电话是多少？",
+     "Dāngrán kěyǐ. Nǐ de diànhuà shì duōshao?",
+     "Claro. Qual é o seu telefone?"
+    ],
+    [
+     "A：我的电话是一三五二四六八零九七。",
+     "Wǒ de diànhuà shì yāo sān wǔ èr sì liù bā líng jiǔ qī.",
+     "Meu telefone é 1352 46809 7."
+    ],
+    [
+     "B：好，我告诉他。",
+     "Hǎo, wǒ gàosu tā.",
+     "Certo, eu aviso a ele."
+    ],
+    [
+     "A：谢谢！再见！",
+     "Xièxie! Zàijiàn!",
+     "Obrigado! Tchau!"
+    ],
+    [
+     "B：不用谢，再见！拜拜！",
+     "Bú yòng xiè, zàijiàn! Báibái!",
+     "De nada, tchau! Tchau tchau!"
+    ]
+   ]
+  },
+  {
+   "n": 22,
+   "title": "No consultório",
+   "lines": [
+    [
+     "A：你好，我想看病。",
+     "Nǐ hǎo, wǒ xiǎng kànbìng.",
+     "Olá, quero me consultar."
+    ],
+    [
+     "B：你先挂号。",
+     "Nǐ xiān guàhào.",
+     "Primeiro faça a ficha de atendimento."
+    ],
+    [
+     "A：医生，你好！",
+     "Yīshēng, nǐ hǎo!",
+     "Olá, doutor!"
+    ],
+    [
+     "B：你哪儿不舒服？",
+     "Nǐ nǎr bù shūfu?",
+     "O que você está sentindo?"
+    ],
+    [
+     "A：我头疼，嗓子也疼，还有点儿发烧。我的病怎么样？",
+     "Wǒ tóu téng, sǎngzi yě téng, hái yǒudiǎnr fāshāo. Wǒ de bìng zěnmeyàng?",
+     "Estou com dor de cabeça, dor de garganta e um pouco de febre. Como está a minha doença?"
+    ],
+    [
+     "B：你的嗓子发炎了，可能感冒了。你应该多休息，多喝水，还要吃药。",
+     "Nǐ de sǎngzi fāyán le, kěnéng gǎnmào le. Nǐ yīnggāi duō xiūxi, duō hē shuǐ, hái yào chī yào.",
+     "Sua garganta inflamou, talvez seja resfriado. Descanse bastante, beba bastante água e ainda precisa tomar remédio."
+    ],
+    [
+     "A：要打针吗？",
+     "Yào dǎzhēn ma?",
+     "Precisa de injeção?"
+    ],
+    [
+     "B：不用打针。你吃西药还是中药？",
+     "Bú yòng dǎzhēn. Nǐ chī xīyào háishi zhōngyào?",
+     "Não precisa. Prefere remédio ocidental ou chinês?"
+    ],
+    [
+     "A：我吃西药吧。谢谢医生！",
+     "Wǒ chī xīyào ba. Xièxie yīshēng!",
+     "Vou de ocidental. Obrigada, doutor!"
+    ]
+   ]
+  },
+  {
+   "n": 23,
+   "title": "Exames e internação",
+   "lines": [
+    [
+     "A：医生，我全身都疼，牙也疼，肚子也不舒服。我很累，也很困。",
+     "Yīshēng, wǒ quánshēn dōu téng, yá yě téng, dùzi yě bù shūfu. Wǒ hěn lèi, yě hěn kùn.",
+     "Doutor, o corpo todo dói, o dente também, e a barriga está mal. Estou muito cansada e com sono."
+    ],
+    [
+     "B：恐怕要化验你的血、大便和小便。",
+     "Kǒngpà yào huàyàn nǐ de xiě, dàbiàn hé xiǎobiàn.",
+     "Temo que seja preciso examinar seu sangue, fezes e urina."
+    ],
+    [
+     "A：要开刀吗？",
+     "Yào kāidāo ma?",
+     "Vai precisar de cirurgia?"
+    ],
+    [
+     "B：现在不知道。你得住院。",
+     "Xiànzài bù zhīdào. Nǐ děi zhùyuàn.",
+     "Ainda não sei. Você precisa se internar."
+    ],
+    [
+     "A：好，我愿意住院。",
+     "Hǎo, wǒ yuànyì zhùyuàn.",
+     "Está bem, eu aceito me internar."
+    ]
+   ]
+  },
+  {
+   "n": 24,
+   "title": "Pedido de licença",
+   "lines": [
+    [
+     "A：老师，我感冒了，不能上课。",
+     "Lǎoshī, wǒ gǎnmào le, bù néng shàngkè.",
+     "Professor, estou resfriada e não posso ter aula."
+    ],
+    [
+     "B：你得写请假条。",
+     "Nǐ děi xiě qǐngjiàtiáo.",
+     "Você precisa escrever um atestado de ausência."
+    ],
+    [
+     "A：好，我现在写。",
+     "Hǎo, wǒ xiànzài xiě.",
+     "Está bem, escrevo agora."
+    ],
+    [
+     "B：你应该多休息。",
+     "Nǐ yīnggāi duō xiūxi.",
+     "Você deve descansar bastante."
+    ]
+   ]
+  },
+  {
+   "n": 25,
+   "title": "Saúde e hábitos",
+   "lines": [
+    [
+     "A：你的身体真好！",
+     "Nǐ de shēntǐ zhēn hǎo!",
+     "Seu corpo está ótimo!"
+    ],
+    [
+     "B：我每天早上锻炼。天很冷，你应该多穿衣服，少吸烟。",
+     "Wǒ měitiān zǎoshang duànliàn. Tiān hěn lěng, nǐ yīnggāi duō chuān yīfu, shǎo xīyān.",
+     "Eu me exercito toda manhã. O tempo está frio, você deve vestir mais roupa e fumar menos."
+    ],
+    [
+     "A：对，我也想多锻炼。",
+     "Duì, wǒ yě xiǎng duō duànliàn.",
+     "É, eu também quero me exercitar mais."
+    ]
+   ]
+  },
+  {
+   "n": 26,
+   "title": "De carro ou de táxi",
+   "lines": [
+    [
+     "A：你有车吗？",
+     "Nǐ yǒu chē ma?",
+     "Você tem carro?"
+    ],
+    [
+     "B：有，我有一辆新车。我常常开车去玩儿。",
+     "Yǒu, wǒ yǒu yí liàng xīn chē. Wǒ chángcháng kāichē qù wánr.",
+     "Tenho, um carro novo. Costumo dirigir para passear."
+    ],
+    [
+     "A：今天你有点儿不舒服，应该打的去，不该开车。",
+     "Jīntiān nǐ yǒudiǎnr bù shūfu, yīnggāi dǎdī qù, bù gāi kāichē.",
+     "Hoje você não está muito bem, deveria ir de táxi e não dirigir."
+    ],
+    [
+     "B：好。师傅，我们去医院，这条路快吗？",
+     "Hǎo. Shīfu, wǒmen qù yīyuàn, zhè tiáo lù kuài ma?",
+     "Está bem. Motorista, vamos ao hospital, esta rua é rápida?"
+    ],
+    [
+     "C：很快，你坐好。",
+     "Hěn kuài, nǐ zuòhǎo.",
+     "Bem rápida, sente-se direito."
+    ]
+   ]
+  },
+  {
+   "n": 27,
+   "title": "Encontro na porta",
+   "lines": [
+    [
+     "A：喂，你在哪儿？",
+     "Wèi, nǐ zài nǎr?",
+     "Alô, onde você está?"
+    ],
+    [
+     "B：我在餐厅前等你，等十分钟了。",
+     "Wǒ zài cāntīng qián děng nǐ, děng shí fēnzhōng le.",
+     "Estou esperando na frente do restaurante, já faz dez minutos."
+    ],
+    [
+     "A：对不起，我才到！",
+     "Duìbuqǐ, wǒ cái dào!",
+     "Desculpe, acabei de chegar!"
+    ],
+    [
+     "B：没关系，没事儿。我们进去吧。",
+     "Méi guānxi, méi shìr. Wǒmen jìnqù ba.",
+     "Sem problema, não foi nada. Vamos entrar."
+    ]
+   ]
+  },
+  {
+   "n": 28,
+   "title": "Banco e banheiro",
+   "lines": [
+    [
+     "A：请问，银行在哪儿？",
+     "Qǐngwèn, yínháng zài nǎr?",
+     "Com licença, onde fica o banco?"
+    ],
+    [
+     "B：银行在那儿。",
+     "Yínháng zài nàr.",
+     "O banco fica ali."
+    ],
+    [
+     "A：厕所呢？",
+     "Cèsuǒ ne?",
+     "E o banheiro?"
+    ],
+    [
+     "B：厕所在三层。",
+     "Cèsuǒ zài sān céng.",
+     "O banheiro fica no terceiro andar."
+    ],
+    [
+     "A：这个商场很大！",
+     "Zhège shāngchǎng hěn dà!",
+     "Este shopping é enorme!"
+    ],
+    [
+     "B：对，这儿有很多商店。",
+     "Duì, zhèr yǒu hěn duō shāngdiàn.",
+     "Sim, aqui tem muitas lojas."
+    ]
+   ]
+  },
+  {
+   "n": 29,
+   "title": "Parque e ginásio",
+   "lines": [
+    [
+     "A：你常常去哪儿？",
+     "Nǐ chángcháng qù nǎr?",
+     "Aonde você costuma ir?"
+    ],
+    [
+     "B：我常常去公园散步，也去体育馆游泳。",
+     "Wǒ chángcháng qù gōngyuán sànbù, yě qù tǐyùguǎn yóuyǒng.",
+     "Costumo ir ao parque caminhar e também ao ginásio nadar."
+    ],
+    [
+     "A：公园里有什么？",
+     "Gōngyuán lǐ yǒu shénme?",
+     "O que tem no parque?"
+    ],
+    [
+     "B：有两只鸭，也有很多狗。",
+     "Yǒu liǎng zhī yā, yě yǒu hěn duō gǒu.",
+     "Tem dois patos e muitos cachorros."
+    ],
+    [
+     "A：你有猫吗？",
+     "Nǐ yǒu māo ma?",
+     "Você tem gato?"
+    ],
+    [
+     "B：我有一只猫，也有一只狗。我爱我的猫，也爱我的狗。",
+     "Wǒ yǒu yì zhī māo, yě yǒu yì zhī gǒu. Wǒ ài wǒ de māo, yě ài wǒ de gǒu.",
+     "Tenho um gato e um cachorro. Amo o meu gato e também o meu cachorro."
+    ]
+   ]
+  },
+  {
+   "n": 30,
+   "title": "Cinema e música",
+   "lines": [
+    [
+     "A：你为什么喜欢看电影？",
+     "Nǐ wèishénme xǐhuan kàn diànyǐng?",
+     "Por que você gosta de ver filmes?"
+    ],
+    [
+     "B：因为很有意思。你喜欢听音乐吗？",
+     "Yīnwèi hěn yǒu yìsi. Nǐ xǐhuan tīng yīnyuè ma?",
+     "Porque são muito interessantes. Você gosta de ouvir música?"
+    ],
+    [
+     "A：喜欢，我也喜欢唱歌和跳舞。",
+     "Xǐhuan, wǒ yě xǐhuan chànggē hé tiàowǔ.",
+     "Gosto, e também gosto de cantar e dançar."
+    ],
+    [
+     "B：我们一起去看电影吧。你愿意跟我一起去吗？",
+     "Wǒmen yìqǐ qù kàn diànyǐng ba. Nǐ yuànyì gēn wǒ yìqǐ qù ma?",
+     "Vamos ao cinema juntos. Você quer ir comigo?"
+    ],
+    [
+     "A：我想去，可是今天很忙，因为我要上课。",
+     "Wǒ xiǎng qù, kěshì jīntiān hěn máng, yīnwèi wǒ yào shàngkè.",
+     "Eu quero ir, mas hoje estou ocupado, porque tenho aula."
+    ],
+    [
+     "B：明天呢？",
+     "Míngtiān ne?",
+     "E amanhã?"
+    ],
+    [
+     "A：明天有时间，我们明天去。",
+     "Míngtiān yǒu shíjiān, wǒmen míngtiān qù.",
+     "Amanhã tenho tempo, vamos amanhã."
+    ]
+   ]
+  },
+  {
+   "n": 31,
+   "title": "Na escola",
+   "lines": [
+    [
+     "A：你在哪个学校学习？",
+     "Nǐ zài nǎge xuéxiào xuéxí?",
+     "Em que escola você estuda?"
+    ],
+    [
+     "B：我在学院学习，我的专业是外语。你呢？",
+     "Wǒ zài xuéyuàn xuéxí, wǒ de zhuānyè shì wàiyǔ. Nǐ ne?",
+     "Estudo numa faculdade e meu curso é línguas estrangeiras. E você?"
+    ],
+    [
+     "A：我在中文系学习汉语。",
+     "Wǒ zài Zhōngwén xì xuéxí Hànyǔ.",
+     "Estudo chinês no departamento de língua chinesa."
+    ],
+    [
+     "B：学中文容易不容易？",
+     "Xué Zhōngwén róngyì bù róngyì?",
+     "Estudar chinês é fácil?"
+    ],
+    [
+     "A：不太容易。语言很有意思，可是汉字有点儿难。",
+     "Bú tài róngyì. Yǔyán hěn yǒu yìsi, kěshì Hànzì yǒudiǎnr nán.",
+     "Não muito. A língua é interessante, mas os caracteres são um pouco difíceis."
+    ],
+    [
+     "B：你怎么学习汉字？",
+     "Nǐ zěnme xuéxí Hànzì?",
+     "Como você estuda os caracteres?"
+    ],
+    [
+     "A：我每天都练习，一步一步学。老师很有耐心，常常教我们。",
+     "Wǒ měitiān dōu liànxí, yí bù yí bù xué. Lǎoshī hěn yǒu nàixīn, chángcháng jiāo wǒmen.",
+     "Pratico todo dia, passo a passo. O professor tem muita paciência e nos ensina sempre."
+    ]
+   ]
+  },
+  {
+   "n": 32,
+   "title": "Na aula",
+   "lines": [
+    [
+     "A：老师，请你再说一遍！",
+     "Lǎoshī, qǐng nǐ zài shuō yí biàn!",
+     "Professor, por favor repita mais uma vez!"
+    ],
+    [
+     "B：好。你读一遍，再回答问题。第一个问题：你喜欢什么外语？",
+     "Hǎo. Nǐ dú yí biàn, zài huídá wèntí. Dì-yī gè wèntí: nǐ xǐhuan shénme wàiyǔ?",
+     "Certo. Leia uma vez e depois responda às perguntas. Primeira pergunta: de que língua estrangeira você gosta?"
+    ],
+    [
+     "A：我喜欢中文，也喜欢英语。",
+     "Wǒ xǐhuan Zhōngwén, yě xǐhuan Yīngyǔ.",
+     "Gosto de chinês e também de inglês."
+    ],
+    [
+     "B：第二个问题：你每天都练习吗？",
+     "Dì-èr gè wèntí: nǐ měitiān dōu liànxí ma?",
+     "Segunda pergunta: você pratica todo dia?"
+    ],
+    [
+     "A：对，每天都练习。",
+     "Duì, měitiān dōu liànxí.",
+     "Sim, todo dia."
+    ],
+    [
+     "B：很好！今天我们听光盘。",
+     "Hěn hǎo! Jīntiān wǒmen tīng guāngpán.",
+     "Ótimo! Hoje vamos ouvir o CD."
+    ]
+   ]
+  },
+  {
+   "n": 33,
+   "title": "Contas",
+   "lines": [
+    [
+     "A：二加三等于几？",
+     "Èr jiā sān děngyú jǐ?",
+     "Dois mais três é quanto?"
+    ],
+    [
+     "B：等于五。九减四也等于五。",
+     "Děngyú wǔ. Jiǔ jiǎn sì yě děngyú wǔ.",
+     "É cinco. Nove menos quatro também é cinco."
+    ],
+    [
+     "A：二乘四等于几？十除二呢？",
+     "Èr chéng sì děngyú jǐ? Shí chú èr ne?",
+     "Dois vezes quatro é quanto? E dez dividido por dois?"
+    ],
+    [
+     "B：二乘四等于八，十除二等于五。五减五等于零。",
+     "Èr chéng sì děngyú bā, shí chú èr děngyú wǔ. Wǔ jiǎn wǔ děngyú líng.",
+     "Dois vezes quatro é oito, dez dividido por dois é cinco. Cinco menos cinco é zero."
+    ],
+    [
+     "A：一块钱是十毛钱，对吗？",
+     "Yí kuài qián shì shí máo qián, duì ma?",
+     "Um yuan são dez mao, certo?"
+    ],
+    [
+     "B：对，一毛钱是十分钱。",
+     "Duì, yì máo qián shì shí fēn qián.",
+     "Certo, um mao são dez fen."
+    ]
+   ]
+  },
+  {
+   "n": 34,
+   "title": "Restaurante de hotel",
+   "lines": [
+    [
+     "A：我想请朋友吃中餐，你知道哪儿有好饭馆吗？",
+     "Wǒ xiǎng qǐng péngyou chī zhōngcān, nǐ zhīdào nǎr yǒu hǎo fànguǎn ma?",
+     "Quero convidar um amigo para uma refeição chinesa. Você sabe onde tem um bom restaurante?"
+    ],
+    [
+     "B：知道。这家酒店很有名，也有西餐。",
+     "Zhīdào. Zhè jiā jiǔdiàn hěn yǒumíng, yě yǒu xīcān.",
+     "Sei. Este hotel é bem famoso e também tem comida ocidental."
+    ],
+    [
+     "A：酒店的饭馆贵吗？",
+     "Jiǔdiàn de fànguǎn guì ma?",
+     "O restaurante do hotel é caro?"
+    ],
+    [
+     "B：有点儿贵，可是很好吃。",
+     "Yǒudiǎnr guì, kěshì hěn hǎochī.",
+     "Um pouco, mas é muito gostoso."
+    ],
+    [
+     "A：太好了，我们一起去吧！",
+     "Tài hǎo le, wǒmen yìqǐ qù ba!",
+     "Ótimo, vamos juntos!"
+    ]
+   ]
+  },
+  {
+   "n": 35,
+   "title": "Kung fu",
+   "lines": [
+    [
+     "A：你会功夫吗？",
+     "Nǐ huì gōngfu ma?",
+     "Você sabe kung fu?"
+    ],
+    [
+     "B：我不会，恐怕不行。你呢？",
+     "Wǒ bú huì, kǒngpà bù xíng. Nǐ ne?",
+     "Não sei, acho que não dá. E você?"
+    ],
+    [
+     "A：我会一点儿。我可以教你。",
+     "Wǒ huì yìdiǎnr. Wǒ kěyǐ jiāo nǐ.",
+     "Sei um pouquinho. Posso te ensinar."
+    ],
+    [
+     "B：好啊！谢谢你！",
+     "Hǎo a! Xièxie nǐ!",
+     "Boa! Obrigado!"
+    ]
+   ]
+  },
+  {
+   "n": 36,
+   "title": "Bilhete",
+   "lines": [
+    [
+     "我给妈妈写了一个便条：“亲爱的妈妈，我很想你！去年我没回信，很抱歉。”",
+     "Wǒ gěi māma xiěle yí gè biàntiáo: “Qīn'ài de māma, wǒ hěn xiǎng nǐ! Qùnián wǒ méi huíxìn, hěn bàoqiàn.”",
+     "Escrevi um bilhete para minha mãe: “Querida mãe, sinto muito a sua falta! No ano passado não respondi suas cartas, sinto muito.”"
+    ]
+   ]
+  }
+ ],
+ "loose": [
+  [
+   "星期日我休息。",
+   "Xīngqīrì wǒ xiūxi.",
+   "No domingo eu descanso."
+  ],
+  [
+   "这个数很大。",
+   "Zhège shù hěn dà.",
+   "Este número é grande."
+  ],
+  [
+   "他是我的介绍人。",
+   "Tā shì wǒ de jièshàorén.",
+   "Ele é a pessoa que me apresentou."
+  ],
+  [
+   "你找钱了吗？",
+   "Nǐ zhǎo qián le ma?",
+   "Você já deu o troco?"
+  ],
+  [
+   "你找我五块钱。",
+   "Nǐ zhǎo wǒ wǔ kuài qián.",
+   "Você me deve cinco yuans de troco."
+  ],
+  [
+   "给你五块钱，不用找钱了。",
+   "Gěi nǐ wǔ kuài qián, bú yòng zhǎo qián le.",
+   "Aqui estão cinco yuans, pode ficar com o troco."
+  ],
+  [
+   "我给你钱了。",
+   "Wǒ gěi nǐ qián le.",
+   "Eu já te dei o dinheiro."
+  ]
+ ],
+ "ids": [
+  "58679844-5f4a-5916-abfd-2b1115d8cfce",
+  "47df8ecc-6fd1-52c0-845b-3f89716d8213",
+  "cbc0feb1-8070-51de-92d0-ddbf1522bb49",
+  "0fcb677b-6aca-5d21-b183-9706735fb798",
+  "4c03838d-c209-5337-a2f1-29a1975baedc",
+  "72f743f0-ef10-5601-b109-692193f0e55d",
+  "8ceababc-ee0b-5cd3-a39d-93328f80b7c6",
+  "6e0be409-182f-5b37-8414-7e261dd6a1dc",
+  "5425e1ae-8848-5c26-8574-fc2a8c2056cc",
+  "710b3ece-c68f-54ec-8523-5c0b3c504521",
+  "3f4ecc04-d809-54ef-82cb-a14a4db9270c",
+  "cf7b81ef-8db9-5c4d-8993-50f297822aac",
+  "36e8aea0-96ee-569b-97cc-01dbc639ff8a",
+  "7a56cc85-924d-56cb-a1fb-856a7a1e8738",
+  "88570875-26af-5d39-b0a2-72ec7bea6204",
+  "5a54c622-815a-5f92-9749-beba929c00cd",
+  "4988be93-e375-5944-8a89-1bb39ea4b7e6",
+  "5238ac2c-6dba-5fd4-a77d-9c4d223b903a",
+  "1426f554-9c5a-5903-9718-fa46c25ed123",
+  "0730f2ad-aa02-5c78-a868-6f61f5b05468",
+  "a8d29fd9-a37e-527e-adc1-479040ed8e60",
+  "2e67ffd9-bb7b-572e-9ca8-ceda0c4ed4e6",
+  "bd8152d5-c7bc-51bd-bf99-ea37c51e3987",
+  "bd0c9f06-1bcc-5755-8b06-c1a931b2a8a8",
+  "7a13e982-5f42-5c0a-825a-194d06e69b1c",
+  "3a06c938-6d56-52a0-9122-db6680c070ae",
+  "917d0de5-df8e-5af2-be61-294eb903081d",
+  "5bf8bb2f-13ab-586c-a41b-6219695b79f8",
+  "86afa2a8-484c-5d44-9332-c30968fefbc8",
+  "5a061d63-8fd5-53b5-9651-a3256a54da2d",
+  "4d1d68aa-d6fd-5e08-b9d0-20b3d5a85bcc",
+  "4b31c3ec-6e70-5a65-8bcf-67c6993b0200",
+  "8dcb5c3c-d519-5ede-a0a3-e1dcc656a470",
+  "1b0e4e87-209b-5e06-83e8-ea85123420fe",
+  "56ade6cf-c837-5e53-bf2b-ecab45eddac2",
+  "3d3f5cf6-1c20-5692-96f1-a4d880092505",
+  "cd5f70d3-0725-5c14-a67f-f3b7b1eadbc8",
+  "260c2304-a080-51c8-9b78-f5e78ac1f29a",
+  "ea4126f0-a3b8-575b-b35b-3c9df4bc0382",
+  "9cd500b0-ac83-5145-a4fd-a4250cc9cdce",
+  "184d49d3-50e8-5fc4-bed1-d57f0267ec8f",
+  "957111a8-c250-5ef4-a372-0d34e3d592a4",
+  "246e6de8-d4f6-5465-8c8d-5ccc8399179e"
+ ]
+}
